@@ -1,17 +1,26 @@
 # NAME: Whatsapp
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 12:14:32
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 4
+# DOMAIN-SUFFIX: 13
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 15
-# TOTAL: 21
+# TOTAL: 30
 DOMAIN,graph.facebook.com
 DOMAIN-SUFFIX,bintray.com
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp-plus.info
+DOMAIN-SUFFIX,whatsapp-plus.me
+DOMAIN-SUFFIX,whatsapp-plus.net
 DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.cc
 DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.info
 DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsapp.tv
+DOMAIN-SUFFIX,whatsappbrand.com
 DOMAIN-KEYWORD,whatsapp
 IP-CIDR,108.168.0.0/16
 IP-CIDR,158.85.224.160/27

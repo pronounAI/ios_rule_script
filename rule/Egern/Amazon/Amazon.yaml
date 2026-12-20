@@ -1,15 +1,15 @@
 # NAME: Amazon
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 231
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 234
 # DOMAIN-KEYWORD: 1
 # DOMAIN-WILDCARD: 5
 # DOMAIN-REGEX: 3
 # IP-CIDR: 15
 # USER-AGENT: 2
 # URL-REGEX: 1
-# TOTAL: 258
+# TOTAL: 261
 no_resolve: true
 domain_suffix_set:
   - a2z.com
@@ -26,6 +26,7 @@ domain_suffix_set:
   - aboutamazon.it
   - aboutamazon.jp
   - aboutamazon.pl
+  - aboutamazon.sg
   - acmvalidations.com
   - acmvalidationsaws.com
   - aesworkshops.com
@@ -51,11 +52,13 @@ domain_suffix_set:
   - amazon.com.au
   - amazon.com.be
   - amazon.com.br
+  - amazon.com.co
   - amazon.com.mx
   - amazon.com.ng
   - amazon.com.tr
   - amazon.de
   - amazon.dev
+  - amazon.eg
   - amazon.es
   - amazon.fr
   - amazon.ie

@@ -1,9 +1,12 @@
 # NAME: Mozilla
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 71
-# TOTAL: 71
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 72
+# TOTAL: 74
+DOMAIN,mozilla-ohttp.fastly-edge.com
+DOMAIN,mozilla.map.fastly.net
 DOMAIN-SUFFIX,allizom.net
 DOMAIN-SUFFIX,allizom.org
 DOMAIN-SUFFIX,bugzilla.org
@@ -50,6 +53,7 @@ DOMAIN-SUFFIX,mozilla.lt
 DOMAIN-SUFFIX,mozilla.net
 DOMAIN-SUFFIX,mozilla.org
 DOMAIN-SUFFIX,mozilla.org.uk
+DOMAIN-SUFFIX,mozilla.pe
 DOMAIN-SUFFIX,mozilla.pt
 DOMAIN-SUFFIX,mozilla.ro
 DOMAIN-SUFFIX,mozillabd.org

@@ -1,9 +1,13 @@
 # NAME: Mozilla
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 71
-# TOTAL: 71
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 72
+# TOTAL: 74
+domain_set:
+  - mozilla-ohttp.fastly-edge.com
+  - mozilla.map.fastly.net
 domain_suffix_set:
   - allizom.net
   - allizom.org
@@ -51,6 +55,7 @@ domain_suffix_set:
   - mozilla.net
   - mozilla.org
   - mozilla.org.uk
+  - mozilla.pe
   - mozilla.pt
   - mozilla.ro
   - mozillabd.org

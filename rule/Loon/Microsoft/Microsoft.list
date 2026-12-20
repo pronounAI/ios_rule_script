@@ -1,13 +1,14 @@
 # NAME: Microsoft
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 656
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 713
 # DOMAIN-KEYWORD: 49
 # PROCESS-NAME: 2
 # USER-AGENT: 3
-# TOTAL: 711
+# TOTAL: 769
+DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
@@ -39,12 +40,32 @@ DOMAIN-SUFFIX,aria.ms
 DOMAIN-SUFFIX,asp.net
 DOMAIN-SUFFIX,aspnetcdn.com
 DOMAIN-SUFFIX,assets-yammer.com
+DOMAIN-SUFFIX,azchcdna.com
+DOMAIN-SUFFIX,azchcdnb.com
+DOMAIN-SUFFIX,azchcdnc.com
+DOMAIN-SUFFIX,azchcdnd.com
+DOMAIN-SUFFIX,azchcdne.com
+DOMAIN-SUFFIX,azchcdnf.com
+DOMAIN-SUFFIX,azchcdng.com
+DOMAIN-SUFFIX,azchcdnh.com
+DOMAIN-SUFFIX,azchcdni.com
+DOMAIN-SUFFIX,azchcdnj.com
+DOMAIN-SUFFIX,azchcdnk.com
+DOMAIN-SUFFIX,azchcdnl.com
+DOMAIN-SUFFIX,azchcdnm.com
+DOMAIN-SUFFIX,azchcdnn.com
+DOMAIN-SUFFIX,azchcdno.com
+DOMAIN-SUFFIX,azchcdnp.com
+DOMAIN-SUFFIX,azchcdnq.com
+DOMAIN-SUFFIX,azchcdnr.com
+DOMAIN-SUFFIX,azchcdns.com
 DOMAIN-SUFFIX,azcrmc-test.cn
 DOMAIN-SUFFIX,azcrmc.cn
 DOMAIN-SUFFIX,azk8s.cn
 DOMAIN-SUFFIX,aznbcontent.cn
 DOMAIN-SUFFIX,aztask.cn
 DOMAIN-SUFFIX,azure-api.cn
+DOMAIN-SUFFIX,azure-api.net
 DOMAIN-SUFFIX,azure-apihub.cn
 DOMAIN-SUFFIX,azure-apim.net
 DOMAIN-SUFFIX,azure-automation.cn
@@ -54,11 +75,22 @@ DOMAIN-SUFFIX,azure-devices-int.net
 DOMAIN-SUFFIX,azure-devices-provisioning.cn
 DOMAIN-SUFFIX,azure-devices.cn
 DOMAIN-SUFFIX,azure-devices.net
+DOMAIN-SUFFIX,azure-dns-1.cn
+DOMAIN-SUFFIX,azure-dns-10.cn
+DOMAIN-SUFFIX,azure-dns-2.cn
+DOMAIN-SUFFIX,azure-dns-3.cn
+DOMAIN-SUFFIX,azure-dns-4.cn
+DOMAIN-SUFFIX,azure-dns-5.cn
+DOMAIN-SUFFIX,azure-dns-6.cn
+DOMAIN-SUFFIX,azure-dns-7.cn
+DOMAIN-SUFFIX,azure-dns-8.cn
+DOMAIN-SUFFIX,azure-dns-9.cn
 DOMAIN-SUFFIX,azure-dns.cn
 DOMAIN-SUFFIX,azure-dns.com
 DOMAIN-SUFFIX,azure-dns.info
 DOMAIN-SUFFIX,azure-dns.net
 DOMAIN-SUFFIX,azure-dns.org
+DOMAIN-SUFFIX,azure-mobile.cn
 DOMAIN-SUFFIX,azure-mobile.net
 DOMAIN-SUFFIX,azure-sphere.com
 DOMAIN-SUFFIX,azure-test.net
@@ -83,6 +115,7 @@ DOMAIN-SUFFIX,azuredns-prd.info
 DOMAIN-SUFFIX,azuredns-prd.org
 DOMAIN-SUFFIX,azureedge-test.net
 DOMAIN-SUFFIX,azureedge.net
+DOMAIN-SUFFIX,azureedge.us
 DOMAIN-SUFFIX,azurefd.net
 DOMAIN-SUFFIX,azurefd.us
 DOMAIN-SUFFIX,azurehdinsight.cn
@@ -100,6 +133,7 @@ DOMAIN-SUFFIX,azuresandbox.cn
 DOMAIN-SUFFIX,azureserviceprofiler.com
 DOMAIN-SUFFIX,azuresmartspaces.net
 DOMAIN-SUFFIX,azurestackvalidation.com
+DOMAIN-SUFFIX,azurestaticapps.net
 DOMAIN-SUFFIX,azurewebsites.net
 DOMAIN-SUFFIX,b.akamaiedge.net
 DOMAIN-SUFFIX,b2clogin.cn
@@ -128,10 +162,12 @@ DOMAIN-SUFFIX,binginternal.com
 DOMAIN-SUFFIX,bingit.net
 DOMAIN-SUFFIX,bingiton.com
 DOMAIN-SUFFIX,bingj.com
+DOMAIN-SUFFIX,bingparachute.com
 DOMAIN-SUFFIX,bingpix.com
 DOMAIN-SUFFIX,bingpk.com
 DOMAIN-SUFFIX,bings.com
 DOMAIN-SUFFIX,bingsandbox.com
+DOMAIN-SUFFIX,bingstatic.com
 DOMAIN-SUFFIX,bingtoolbar.com
 DOMAIN-SUFFIX,bingtranslator.com
 DOMAIN-SUFFIX,bingvisualsearch.com
@@ -158,9 +194,12 @@ DOMAIN-SUFFIX,chinacloud-mobile.cn
 DOMAIN-SUFFIX,chinacloudapi.cn
 DOMAIN-SUFFIX,chinacloudapp.cn
 DOMAIN-SUFFIX,chinacloudsites.cn
+DOMAIN-SUFFIX,clarity.ms
 DOMAIN-SUFFIX,cloudapp.net
 DOMAIN-SUFFIX,cloudappsecurity.com
 DOMAIN-SUFFIX,codethemicrobit.com
+DOMAIN-SUFFIX,copilot-stg.com
+DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,cortana.ai
 DOMAIN-SUFFIX,cortanaanalytics.com
 DOMAIN-SUFFIX,cortanaskills.com
@@ -195,6 +234,7 @@ DOMAIN-SUFFIX,femalefounderscomp.com
 DOMAIN-SUFFIX,flipwithsurface.com
 DOMAIN-SUFFIX,fluidpreview.com
 DOMAIN-SUFFIX,footprintdns.com
+DOMAIN-SUFFIX,forza.net
 DOMAIN-SUFFIX,forzamotorsport.net
 DOMAIN-SUFFIX,forzaracingchampionship.com
 DOMAIN-SUFFIX,forzarc.com
@@ -243,6 +283,7 @@ DOMAIN-SUFFIX,joinmva.com
 DOMAIN-SUFFIX,jwt.ms
 DOMAIN-SUFFIX,kidgrid.tv
 DOMAIN-SUFFIX,kumo.com
+DOMAIN-SUFFIX,l-msedge.net
 DOMAIN-SUFFIX,latampartneruniversity.com
 DOMAIN-SUFFIX,live.cn
 DOMAIN-SUFFIX,live.com
@@ -402,7 +443,9 @@ DOMAIN-SUFFIX,microsofttranslator-int.cn
 DOMAIN-SUFFIX,microsofttranslator.com
 DOMAIN-SUFFIX,microsoftusercontent.com
 DOMAIN-SUFFIX,microsoftuwp.com
+DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraftservices.com
 DOMAIN-SUFFIX,minecraftshop.com
 DOMAIN-SUFFIX,mmais.com.cn
 DOMAIN-SUFFIX,mmdnn.com
@@ -438,9 +481,12 @@ DOMAIN-SUFFIX,msftcloudes.cn
 DOMAIN-SUFFIX,msftconnecttest.com
 DOMAIN-SUFFIX,msfteducation.ca
 DOMAIN-SUFFIX,msftidentity.com
+DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,msftnet.org
+DOMAIN-SUFFIX,msftstatic.com
 DOMAIN-SUFFIX,msgamesresearch.com
 DOMAIN-SUFFIX,msgamestudios.com
+DOMAIN-SUFFIX,mshome.net
 DOMAIN-SUFFIX,msidentity.cn
 DOMAIN-SUFFIX,msidentity.com
 DOMAIN-SUFFIX,msidlabpbmc.cn
@@ -477,6 +523,7 @@ DOMAIN-SUFFIX,msxiaona.cn
 DOMAIN-SUFFIX,mwf-service.akamaized.net
 DOMAIN-SUFFIX,myhomemsn.com
 DOMAIN-SUFFIX,mymicrosoft.com
+DOMAIN-SUFFIX,nelreports.net
 DOMAIN-SUFFIX,nextechafrica.net
 DOMAIN-SUFFIX,nuget.org
 DOMAIN-SUFFIX,nugettest.org
@@ -527,7 +574,9 @@ DOMAIN-SUFFIX,passport.net
 DOMAIN-SUFFIX,pbiwebcontent.cn
 DOMAIN-SUFFIX,phonefactor.net
 DOMAIN-SUFFIX,pixapp.net
+DOMAIN-SUFFIX,playfab.com
 DOMAIN-SUFFIX,playfabapi.cn
+DOMAIN-SUFFIX,playfabapi.com
 DOMAIN-SUFFIX,playfabcn.com
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,powerapps.cn
@@ -548,6 +597,7 @@ DOMAIN-SUFFIX,reactorms.com.cn
 DOMAIN-SUFFIX,renlifang.com
 DOMAIN-SUFFIX,renovacionoffice.com
 DOMAIN-SUFFIX,renovacionxboxlive.com
+DOMAIN-SUFFIX,s-dc-msedge.net
 DOMAIN-SUFFIX,s-microsoft.com
 DOMAIN-SUFFIX,s-msedge.net
 DOMAIN-SUFFIX,s-msft.com
@@ -567,6 +617,11 @@ DOMAIN-SUFFIX,skype.net
 DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypeassets.net
 DOMAIN-SUFFIX,skypeforbusiness.com
+DOMAIN-SUFFIX,sovcloud-mx.cn
+DOMAIN-SUFFIX,sovcloud-static.cn
+DOMAIN-SUFFIX,sovcloud-usercontent.cn
+DOMAIN-SUFFIX,sovcloud.cn
+DOMAIN-SUFFIX,spo-msedge.net
 DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
@@ -584,6 +639,7 @@ DOMAIN-SUFFIX,sway-extensions.com
 DOMAIN-SUFFIX,sway.com
 DOMAIN-SUFFIX,syncshop.cn
 DOMAIN-SUFFIX,sysinternals.com
+DOMAIN-SUFFIX,t-msedge.net
 DOMAIN-SUFFIX,tailwindtraders.com
 DOMAIN-SUFFIX,techhub.ms
 DOMAIN-SUFFIX,tellmewhygame.com
@@ -618,6 +674,8 @@ DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,vscode-unpkg.net
 DOMAIN-SUFFIX,vscode-webview.net
 DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vscodeedu.app
+DOMAIN-SUFFIX,vscodeedu.com
 DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,what-fan.net
 DOMAIN-SUFFIX,windows-int.net

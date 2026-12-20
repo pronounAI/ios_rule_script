@@ -1,15 +1,18 @@
 # NAME: YouTube
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 178
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 179
 # DOMAIN-KEYWORD: 1
 # DOMAIN-WILDCARD: 3
 # IP-CIDR: 2
 # IP-CIDR6: 1
 # USER-AGENT: 7
-# TOTAL: 192
+# TOTAL: 194
 no_resolve: true
+domain_set:
+  - yt3.googleusercontent.com
 domain_suffix_set:
   - ggpht.cn
   - ggpht.com
@@ -17,6 +20,7 @@ domain_suffix_set:
   - gvt1.com
   - gvt2.com
   - video.google.com
+  - wide-youtube.l.google.com
   - withyoutube.com
   - youtu.be
   - youtube-3rd-party.com

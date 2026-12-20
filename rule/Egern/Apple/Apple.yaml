@@ -1,7 +1,7 @@
 # NAME: Apple
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 12:14:32
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 1551
 # DOMAIN-KEYWORD: 9
@@ -18,8 +18,8 @@ domain_set:
   - beatselectronicsllc.tt.omtrdc.net
   - e16991.b.akamaiedge.net
   - edge.apple
-  - icons.axm-usercontent-apple.com
-  - lookup-api.apple.com.edgekey.net
+  - notary-submissions-prod.s3-accelerate.amazonaws.com
+  - notary-submissions-prod.s3.us-west-2.amazonaws.com
   - p-events-delivery.akamaized.net
 domain_suffix_set:
   - 100beatscheap.com
@@ -120,6 +120,7 @@ domain_suffix_set:
   - apple-store.cn
   - apple-store.net
   - apple-store.wang
+  - apple-studies.com
   - apple-usa.net
   - apple-watch.com.ru
   - apple.ae
@@ -151,6 +152,7 @@ domain_suffix_set:
   - apple.com.co
   - apple.com.de
   - apple.com.do
+  - apple.com.edgekey.net
   - apple.com.gr
   - apple.com.gy
   - apple.com.jm
@@ -444,6 +446,7 @@ domain_suffix_set:
   - auricularesbeatsbaratosshop.com
   - auricularesbeatsmarkt.com
   - ausbeatsbydrdre.com
+  - axm-usercontent-apple.com
   - bag-glasses1.com
   - bandgirlz.com
   - baxsound.com
@@ -977,7 +980,6 @@ domain_suffix_set:
   - gobeatsye.com
   - gobuyonlinestore.net
   - goodsdunk.net
-  - gsp4-cn.ls.apple.com.edgekey.net
   - headphonepubs.com
   - headphones-cool.com
   - headphones-dre.com
@@ -1493,7 +1495,6 @@ domain_suffix_set:
   - specialtyheadphones.com
   - spektral.cc
   - spiritclubs.com
-  - store.apple.com.edgekey.net
   - straightouttasomewhere.com
   - studiobeatsbydrdre.com
   - sulwerphoto.com
@@ -1553,7 +1554,6 @@ domain_suffix_set:
   - wuxiapple.com
   - wwapple.net
   - www-sms-apple.com
-  - www.apple.com.edgekey.net
   - wwwapple.com
   - wwwapple.net
   - wwwapplemusic.com

@@ -1,13 +1,14 @@
 # NAME: Microsoft
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 1
-# HOST-SUFFIX: 656
+# UPDATED: 2026-12-20 12:14:32
+# HOST: 2
+# HOST-SUFFIX: 713
 # HOST-KEYWORD: 49
 # HOST-WILDCARD: 2
 # USER-AGENT: 3
-# TOTAL: 711
+# TOTAL: 769
+HOST,aurora-customization-usw2.lithium.com,Microsoft
 HOST,vsmarketplacebadge.apphb.com,Microsoft
 HOST-SUFFIX,1drv.com,Microsoft
 HOST-SUFFIX,1drv.ms,Microsoft
@@ -39,12 +40,32 @@ HOST-SUFFIX,aria.ms,Microsoft
 HOST-SUFFIX,asp.net,Microsoft
 HOST-SUFFIX,aspnetcdn.com,Microsoft
 HOST-SUFFIX,assets-yammer.com,Microsoft
+HOST-SUFFIX,azchcdna.com,Microsoft
+HOST-SUFFIX,azchcdnb.com,Microsoft
+HOST-SUFFIX,azchcdnc.com,Microsoft
+HOST-SUFFIX,azchcdnd.com,Microsoft
+HOST-SUFFIX,azchcdne.com,Microsoft
+HOST-SUFFIX,azchcdnf.com,Microsoft
+HOST-SUFFIX,azchcdng.com,Microsoft
+HOST-SUFFIX,azchcdnh.com,Microsoft
+HOST-SUFFIX,azchcdni.com,Microsoft
+HOST-SUFFIX,azchcdnj.com,Microsoft
+HOST-SUFFIX,azchcdnk.com,Microsoft
+HOST-SUFFIX,azchcdnl.com,Microsoft
+HOST-SUFFIX,azchcdnm.com,Microsoft
+HOST-SUFFIX,azchcdnn.com,Microsoft
+HOST-SUFFIX,azchcdno.com,Microsoft
+HOST-SUFFIX,azchcdnp.com,Microsoft
+HOST-SUFFIX,azchcdnq.com,Microsoft
+HOST-SUFFIX,azchcdnr.com,Microsoft
+HOST-SUFFIX,azchcdns.com,Microsoft
 HOST-SUFFIX,azcrmc-test.cn,Microsoft
 HOST-SUFFIX,azcrmc.cn,Microsoft
 HOST-SUFFIX,azk8s.cn,Microsoft
 HOST-SUFFIX,aznbcontent.cn,Microsoft
 HOST-SUFFIX,aztask.cn,Microsoft
 HOST-SUFFIX,azure-api.cn,Microsoft
+HOST-SUFFIX,azure-api.net,Microsoft
 HOST-SUFFIX,azure-apihub.cn,Microsoft
 HOST-SUFFIX,azure-apim.net,Microsoft
 HOST-SUFFIX,azure-automation.cn,Microsoft
@@ -54,11 +75,22 @@ HOST-SUFFIX,azure-devices-int.net,Microsoft
 HOST-SUFFIX,azure-devices-provisioning.cn,Microsoft
 HOST-SUFFIX,azure-devices.cn,Microsoft
 HOST-SUFFIX,azure-devices.net,Microsoft
+HOST-SUFFIX,azure-dns-1.cn,Microsoft
+HOST-SUFFIX,azure-dns-10.cn,Microsoft
+HOST-SUFFIX,azure-dns-2.cn,Microsoft
+HOST-SUFFIX,azure-dns-3.cn,Microsoft
+HOST-SUFFIX,azure-dns-4.cn,Microsoft
+HOST-SUFFIX,azure-dns-5.cn,Microsoft
+HOST-SUFFIX,azure-dns-6.cn,Microsoft
+HOST-SUFFIX,azure-dns-7.cn,Microsoft
+HOST-SUFFIX,azure-dns-8.cn,Microsoft
+HOST-SUFFIX,azure-dns-9.cn,Microsoft
 HOST-SUFFIX,azure-dns.cn,Microsoft
 HOST-SUFFIX,azure-dns.com,Microsoft
 HOST-SUFFIX,azure-dns.info,Microsoft
 HOST-SUFFIX,azure-dns.net,Microsoft
 HOST-SUFFIX,azure-dns.org,Microsoft
+HOST-SUFFIX,azure-mobile.cn,Microsoft
 HOST-SUFFIX,azure-mobile.net,Microsoft
 HOST-SUFFIX,azure-sphere.com,Microsoft
 HOST-SUFFIX,azure-test.net,Microsoft
@@ -83,6 +115,7 @@ HOST-SUFFIX,azuredns-prd.info,Microsoft
 HOST-SUFFIX,azuredns-prd.org,Microsoft
 HOST-SUFFIX,azureedge-test.net,Microsoft
 HOST-SUFFIX,azureedge.net,Microsoft
+HOST-SUFFIX,azureedge.us,Microsoft
 HOST-SUFFIX,azurefd.net,Microsoft
 HOST-SUFFIX,azurefd.us,Microsoft
 HOST-SUFFIX,azurehdinsight.cn,Microsoft
@@ -100,6 +133,7 @@ HOST-SUFFIX,azuresandbox.cn,Microsoft
 HOST-SUFFIX,azureserviceprofiler.com,Microsoft
 HOST-SUFFIX,azuresmartspaces.net,Microsoft
 HOST-SUFFIX,azurestackvalidation.com,Microsoft
+HOST-SUFFIX,azurestaticapps.net,Microsoft
 HOST-SUFFIX,azurewebsites.net,Microsoft
 HOST-SUFFIX,b.akamaiedge.net,Microsoft
 HOST-SUFFIX,b2clogin.cn,Microsoft
@@ -128,10 +162,12 @@ HOST-SUFFIX,binginternal.com,Microsoft
 HOST-SUFFIX,bingit.net,Microsoft
 HOST-SUFFIX,bingiton.com,Microsoft
 HOST-SUFFIX,bingj.com,Microsoft
+HOST-SUFFIX,bingparachute.com,Microsoft
 HOST-SUFFIX,bingpix.com,Microsoft
 HOST-SUFFIX,bingpk.com,Microsoft
 HOST-SUFFIX,bings.com,Microsoft
 HOST-SUFFIX,bingsandbox.com,Microsoft
+HOST-SUFFIX,bingstatic.com,Microsoft
 HOST-SUFFIX,bingtoolbar.com,Microsoft
 HOST-SUFFIX,bingtranslator.com,Microsoft
 HOST-SUFFIX,bingvisualsearch.com,Microsoft
@@ -158,9 +194,12 @@ HOST-SUFFIX,chinacloud-mobile.cn,Microsoft
 HOST-SUFFIX,chinacloudapi.cn,Microsoft
 HOST-SUFFIX,chinacloudapp.cn,Microsoft
 HOST-SUFFIX,chinacloudsites.cn,Microsoft
+HOST-SUFFIX,clarity.ms,Microsoft
 HOST-SUFFIX,cloudapp.net,Microsoft
 HOST-SUFFIX,cloudappsecurity.com,Microsoft
 HOST-SUFFIX,codethemicrobit.com,Microsoft
+HOST-SUFFIX,copilot-stg.com,Microsoft
+HOST-SUFFIX,copilot.com,Microsoft
 HOST-SUFFIX,cortana.ai,Microsoft
 HOST-SUFFIX,cortanaanalytics.com,Microsoft
 HOST-SUFFIX,cortanaskills.com,Microsoft
@@ -195,6 +234,7 @@ HOST-SUFFIX,femalefounderscomp.com,Microsoft
 HOST-SUFFIX,flipwithsurface.com,Microsoft
 HOST-SUFFIX,fluidpreview.com,Microsoft
 HOST-SUFFIX,footprintdns.com,Microsoft
+HOST-SUFFIX,forza.net,Microsoft
 HOST-SUFFIX,forzamotorsport.net,Microsoft
 HOST-SUFFIX,forzaracingchampionship.com,Microsoft
 HOST-SUFFIX,forzarc.com,Microsoft
@@ -243,6 +283,7 @@ HOST-SUFFIX,joinmva.com,Microsoft
 HOST-SUFFIX,jwt.ms,Microsoft
 HOST-SUFFIX,kidgrid.tv,Microsoft
 HOST-SUFFIX,kumo.com,Microsoft
+HOST-SUFFIX,l-msedge.net,Microsoft
 HOST-SUFFIX,latampartneruniversity.com,Microsoft
 HOST-SUFFIX,live.cn,Microsoft
 HOST-SUFFIX,live.com,Microsoft
@@ -402,7 +443,9 @@ HOST-SUFFIX,microsofttranslator-int.cn,Microsoft
 HOST-SUFFIX,microsofttranslator.com,Microsoft
 HOST-SUFFIX,microsoftusercontent.com,Microsoft
 HOST-SUFFIX,microsoftuwp.com,Microsoft
+HOST-SUFFIX,minecraft-services.net,Microsoft
 HOST-SUFFIX,minecraft.net,Microsoft
+HOST-SUFFIX,minecraftservices.com,Microsoft
 HOST-SUFFIX,minecraftshop.com,Microsoft
 HOST-SUFFIX,mmais.com.cn,Microsoft
 HOST-SUFFIX,mmdnn.com,Microsoft
@@ -438,9 +481,12 @@ HOST-SUFFIX,msftcloudes.cn,Microsoft
 HOST-SUFFIX,msftconnecttest.com,Microsoft
 HOST-SUFFIX,msfteducation.ca,Microsoft
 HOST-SUFFIX,msftidentity.com,Microsoft
+HOST-SUFFIX,msftncsi.com,Microsoft
 HOST-SUFFIX,msftnet.org,Microsoft
+HOST-SUFFIX,msftstatic.com,Microsoft
 HOST-SUFFIX,msgamesresearch.com,Microsoft
 HOST-SUFFIX,msgamestudios.com,Microsoft
+HOST-SUFFIX,mshome.net,Microsoft
 HOST-SUFFIX,msidentity.cn,Microsoft
 HOST-SUFFIX,msidentity.com,Microsoft
 HOST-SUFFIX,msidlabpbmc.cn,Microsoft
@@ -477,6 +523,7 @@ HOST-SUFFIX,msxiaona.cn,Microsoft
 HOST-SUFFIX,mwf-service.akamaized.net,Microsoft
 HOST-SUFFIX,myhomemsn.com,Microsoft
 HOST-SUFFIX,mymicrosoft.com,Microsoft
+HOST-SUFFIX,nelreports.net,Microsoft
 HOST-SUFFIX,nextechafrica.net,Microsoft
 HOST-SUFFIX,nuget.org,Microsoft
 HOST-SUFFIX,nugettest.org,Microsoft
@@ -527,7 +574,9 @@ HOST-SUFFIX,passport.net,Microsoft
 HOST-SUFFIX,pbiwebcontent.cn,Microsoft
 HOST-SUFFIX,phonefactor.net,Microsoft
 HOST-SUFFIX,pixapp.net,Microsoft
+HOST-SUFFIX,playfab.com,Microsoft
 HOST-SUFFIX,playfabapi.cn,Microsoft
+HOST-SUFFIX,playfabapi.com,Microsoft
 HOST-SUFFIX,playfabcn.com,Microsoft
 HOST-SUFFIX,poshtestgallery.com,Microsoft
 HOST-SUFFIX,powerapps.cn,Microsoft
@@ -548,6 +597,7 @@ HOST-SUFFIX,reactorms.com.cn,Microsoft
 HOST-SUFFIX,renlifang.com,Microsoft
 HOST-SUFFIX,renovacionoffice.com,Microsoft
 HOST-SUFFIX,renovacionxboxlive.com,Microsoft
+HOST-SUFFIX,s-dc-msedge.net,Microsoft
 HOST-SUFFIX,s-microsoft.com,Microsoft
 HOST-SUFFIX,s-msedge.net,Microsoft
 HOST-SUFFIX,s-msft.com,Microsoft
@@ -567,6 +617,11 @@ HOST-SUFFIX,skype.net,Microsoft
 HOST-SUFFIX,skypeassets.com,Microsoft
 HOST-SUFFIX,skypeassets.net,Microsoft
 HOST-SUFFIX,skypeforbusiness.com,Microsoft
+HOST-SUFFIX,sovcloud-mx.cn,Microsoft
+HOST-SUFFIX,sovcloud-static.cn,Microsoft
+HOST-SUFFIX,sovcloud-usercontent.cn,Microsoft
+HOST-SUFFIX,sovcloud.cn,Microsoft
+HOST-SUFFIX,spo-msedge.net,Microsoft
 HOST-SUFFIX,spoprod-a.akamaihd.net,Microsoft
 HOST-SUFFIX,sprinklesapp.com,Microsoft
 HOST-SUFFIX,sqlserveronlinux.com,Microsoft
@@ -584,6 +639,7 @@ HOST-SUFFIX,sway-extensions.com,Microsoft
 HOST-SUFFIX,sway.com,Microsoft
 HOST-SUFFIX,syncshop.cn,Microsoft
 HOST-SUFFIX,sysinternals.com,Microsoft
+HOST-SUFFIX,t-msedge.net,Microsoft
 HOST-SUFFIX,tailwindtraders.com,Microsoft
 HOST-SUFFIX,techhub.ms,Microsoft
 HOST-SUFFIX,tellmewhygame.com,Microsoft
@@ -618,6 +674,8 @@ HOST-SUFFIX,vscode-cdn.net,Microsoft
 HOST-SUFFIX,vscode-unpkg.net,Microsoft
 HOST-SUFFIX,vscode-webview.net,Microsoft
 HOST-SUFFIX,vscode.dev,Microsoft
+HOST-SUFFIX,vscodeedu.app,Microsoft
+HOST-SUFFIX,vscodeedu.com,Microsoft
 HOST-SUFFIX,wbd.ms,Microsoft
 HOST-SUFFIX,what-fan.net,Microsoft
 HOST-SUFFIX,windows-int.net,Microsoft

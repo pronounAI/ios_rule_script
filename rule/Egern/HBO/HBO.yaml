@@ -1,10 +1,10 @@
 # NAME: HBO
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 88
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 89
 # USER-AGENT: 2
-# TOTAL: 90
+# TOTAL: 91
 domain_suffix_set:
   - bcbolthboa-a.akamaihd.net
   - beforeigners.com
@@ -56,6 +56,7 @@ domain_suffix_set:
   - hbogoasia.com
   - hbogoasia.hk
   - hbogoasia.id
+  - hbogoasia.my
   - hbogoasia.ph
   - hbogoasia.sg
   - hbogoasia.tw

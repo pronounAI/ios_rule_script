@@ -1,12 +1,13 @@
 # NAME: Reddit
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 14
-# TOTAL: 14
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
 DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.app.link
 DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,reddit.map.fastly.net
 DOMAIN-SUFFIX,redditblog.com
 DOMAIN-SUFFIX,reddithelp.com
 DOMAIN-SUFFIX,redditinc.com

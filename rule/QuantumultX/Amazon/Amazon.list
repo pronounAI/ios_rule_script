@@ -1,14 +1,14 @@
 # NAME: Amazon
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 231
+# UPDATED: 2026-12-20 12:14:32
+# HOST-SUFFIX: 234
 # HOST-KEYWORD: 1
 # HOST-WILDCARD: 5
 # IP-CIDR: 15
 # USER-AGENT: 2
 # URL-REGEX: 1
-# TOTAL: 255
+# TOTAL: 258
 HOST-SUFFIX,a2z.com,Amazon
 HOST-SUFFIX,a2z.org.cn,Amazon
 HOST-SUFFIX,aboutamazon.cn,Amazon
@@ -23,6 +23,7 @@ HOST-SUFFIX,aboutamazon.in,Amazon
 HOST-SUFFIX,aboutamazon.it,Amazon
 HOST-SUFFIX,aboutamazon.jp,Amazon
 HOST-SUFFIX,aboutamazon.pl,Amazon
+HOST-SUFFIX,aboutamazon.sg,Amazon
 HOST-SUFFIX,acmvalidations.com,Amazon
 HOST-SUFFIX,acmvalidationsaws.com,Amazon
 HOST-SUFFIX,aesworkshops.com,Amazon
@@ -48,11 +49,13 @@ HOST-SUFFIX,amazon.com,Amazon
 HOST-SUFFIX,amazon.com.au,Amazon
 HOST-SUFFIX,amazon.com.be,Amazon
 HOST-SUFFIX,amazon.com.br,Amazon
+HOST-SUFFIX,amazon.com.co,Amazon
 HOST-SUFFIX,amazon.com.mx,Amazon
 HOST-SUFFIX,amazon.com.ng,Amazon
 HOST-SUFFIX,amazon.com.tr,Amazon
 HOST-SUFFIX,amazon.de,Amazon
 HOST-SUFFIX,amazon.dev,Amazon
+HOST-SUFFIX,amazon.eg,Amazon
 HOST-SUFFIX,amazon.es,Amazon
 HOST-SUFFIX,amazon.fr,Amazon
 HOST-SUFFIX,amazon.ie,Amazon

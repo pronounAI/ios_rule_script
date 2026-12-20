@@ -1,11 +1,11 @@
 # NAME: HBO
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 88
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 89
 # PROCESS-NAME: 1
 # USER-AGENT: 2
-# TOTAL: 91
+# TOTAL: 92
 DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
@@ -56,6 +56,7 @@ DOMAIN-SUFFIX,hbogo.sk
 DOMAIN-SUFFIX,hbogoasia.com
 DOMAIN-SUFFIX,hbogoasia.hk
 DOMAIN-SUFFIX,hbogoasia.id
+DOMAIN-SUFFIX,hbogoasia.my
 DOMAIN-SUFFIX,hbogoasia.ph
 DOMAIN-SUFFIX,hbogoasia.sg
 DOMAIN-SUFFIX,hbogoasia.tw

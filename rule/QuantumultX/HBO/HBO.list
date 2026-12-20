@@ -1,10 +1,10 @@
 # NAME: HBO
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 88
+# UPDATED: 2026-12-20 12:14:32
+# HOST-SUFFIX: 89
 # USER-AGENT: 2
-# TOTAL: 90
+# TOTAL: 91
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,HBO
 HOST-SUFFIX,beforeigners.com,HBO
 HOST-SUFFIX,brightline.tv,HBO
@@ -55,6 +55,7 @@ HOST-SUFFIX,hbogo.sk,HBO
 HOST-SUFFIX,hbogoasia.com,HBO
 HOST-SUFFIX,hbogoasia.hk,HBO
 HOST-SUFFIX,hbogoasia.id,HBO
+HOST-SUFFIX,hbogoasia.my,HBO
 HOST-SUFFIX,hbogoasia.ph,HBO
 HOST-SUFFIX,hbogoasia.sg,HBO
 HOST-SUFFIX,hbogoasia.tw,HBO

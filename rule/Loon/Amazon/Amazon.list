@@ -1,14 +1,14 @@
 # NAME: Amazon
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 231
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 234
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 15
 # PROCESS-NAME: 1
 # USER-AGENT: 2
 # URL-REGEX: 1
-# TOTAL: 251
+# TOTAL: 254
 DOMAIN-SUFFIX,a2z.com
 DOMAIN-SUFFIX,a2z.org.cn
 DOMAIN-SUFFIX,aboutamazon.cn
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,aboutamazon.in
 DOMAIN-SUFFIX,aboutamazon.it
 DOMAIN-SUFFIX,aboutamazon.jp
 DOMAIN-SUFFIX,aboutamazon.pl
+DOMAIN-SUFFIX,aboutamazon.sg
 DOMAIN-SUFFIX,acmvalidations.com
 DOMAIN-SUFFIX,acmvalidationsaws.com
 DOMAIN-SUFFIX,aesworkshops.com
@@ -48,11 +49,13 @@ DOMAIN-SUFFIX,amazon.com
 DOMAIN-SUFFIX,amazon.com.au
 DOMAIN-SUFFIX,amazon.com.be
 DOMAIN-SUFFIX,amazon.com.br
+DOMAIN-SUFFIX,amazon.com.co
 DOMAIN-SUFFIX,amazon.com.mx
 DOMAIN-SUFFIX,amazon.com.ng
 DOMAIN-SUFFIX,amazon.com.tr
 DOMAIN-SUFFIX,amazon.de
 DOMAIN-SUFFIX,amazon.dev
+DOMAIN-SUFFIX,amazon.eg
 DOMAIN-SUFFIX,amazon.es
 DOMAIN-SUFFIX,amazon.fr
 DOMAIN-SUFFIX,amazon.ie

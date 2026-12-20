@@ -1,17 +1,22 @@
 # NAME: Steam
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 56
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 57
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 12
-# TOTAL: 72
+# TOTAL: 77
 no_resolve: true
 domain_set:
+  - a4e8s8k3.map2.ssl.hwcdn.net
   - lv.queniujq.cn
+  - steamcloudsweden.blob.core.windows.net
+  - steamcommunity-a.akamaihd.net.edgesuite.net
+  - steamugcquincy.blob.core.windows.net
 domain_suffix_set:
   - client-update.queniuqe.com
+  - csgo.com.cn
   - csgo.wmsj.cn
   - dl.steam.clngaa.com
   - dl.steam.ksyna.com

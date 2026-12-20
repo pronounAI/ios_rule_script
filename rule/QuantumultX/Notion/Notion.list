@@ -1,11 +1,13 @@
 # NAME: Notion
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 5
-# TOTAL: 5
+# UPDATED: 2026-12-20 12:14:32
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,notion-static.com,Notion
+HOST-SUFFIX,notion-status.com,Notion
 HOST-SUFFIX,notion.com,Notion
 HOST-SUFFIX,notion.new,Notion
 HOST-SUFFIX,notion.site,Notion
 HOST-SUFFIX,notion.so,Notion
+HOST-SUFFIX,notionusercontent.com,Notion

@@ -1,14 +1,15 @@
 # NAME: Microsoft
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 656
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 713
 # DOMAIN-KEYWORD: 49
 # DOMAIN-WILDCARD: 2
 # USER-AGENT: 3
-# TOTAL: 711
+# TOTAL: 769
 domain_set:
+  - aurora-customization-usw2.lithium.com
   - vsmarketplacebadge.apphb.com
 domain_suffix_set:
   - 1drv.com
@@ -41,12 +42,32 @@ domain_suffix_set:
   - asp.net
   - aspnetcdn.com
   - assets-yammer.com
+  - azchcdna.com
+  - azchcdnb.com
+  - azchcdnc.com
+  - azchcdnd.com
+  - azchcdne.com
+  - azchcdnf.com
+  - azchcdng.com
+  - azchcdnh.com
+  - azchcdni.com
+  - azchcdnj.com
+  - azchcdnk.com
+  - azchcdnl.com
+  - azchcdnm.com
+  - azchcdnn.com
+  - azchcdno.com
+  - azchcdnp.com
+  - azchcdnq.com
+  - azchcdnr.com
+  - azchcdns.com
   - azcrmc-test.cn
   - azcrmc.cn
   - azk8s.cn
   - aznbcontent.cn
   - aztask.cn
   - azure-api.cn
+  - azure-api.net
   - azure-apihub.cn
   - azure-apim.net
   - azure-automation.cn
@@ -56,11 +77,22 @@ domain_suffix_set:
   - azure-devices-provisioning.cn
   - azure-devices.cn
   - azure-devices.net
+  - azure-dns-1.cn
+  - azure-dns-10.cn
+  - azure-dns-2.cn
+  - azure-dns-3.cn
+  - azure-dns-4.cn
+  - azure-dns-5.cn
+  - azure-dns-6.cn
+  - azure-dns-7.cn
+  - azure-dns-8.cn
+  - azure-dns-9.cn
   - azure-dns.cn
   - azure-dns.com
   - azure-dns.info
   - azure-dns.net
   - azure-dns.org
+  - azure-mobile.cn
   - azure-mobile.net
   - azure-sphere.com
   - azure-test.net
@@ -85,6 +117,7 @@ domain_suffix_set:
   - azuredns-prd.org
   - azureedge-test.net
   - azureedge.net
+  - azureedge.us
   - azurefd.net
   - azurefd.us
   - azurehdinsight.cn
@@ -102,6 +135,7 @@ domain_suffix_set:
   - azureserviceprofiler.com
   - azuresmartspaces.net
   - azurestackvalidation.com
+  - azurestaticapps.net
   - azurewebsites.net
   - b.akamaiedge.net
   - b2clogin.cn
@@ -130,10 +164,12 @@ domain_suffix_set:
   - bingit.net
   - bingiton.com
   - bingj.com
+  - bingparachute.com
   - bingpix.com
   - bingpk.com
   - bings.com
   - bingsandbox.com
+  - bingstatic.com
   - bingtoolbar.com
   - bingtranslator.com
   - bingvisualsearch.com
@@ -160,9 +196,12 @@ domain_suffix_set:
   - chinacloudapi.cn
   - chinacloudapp.cn
   - chinacloudsites.cn
+  - clarity.ms
   - cloudapp.net
   - cloudappsecurity.com
   - codethemicrobit.com
+  - copilot-stg.com
+  - copilot.com
   - cortana.ai
   - cortanaanalytics.com
   - cortanaskills.com
@@ -197,6 +236,7 @@ domain_suffix_set:
   - flipwithsurface.com
   - fluidpreview.com
   - footprintdns.com
+  - forza.net
   - forzamotorsport.net
   - forzaracingchampionship.com
   - forzarc.com
@@ -245,6 +285,7 @@ domain_suffix_set:
   - jwt.ms
   - kidgrid.tv
   - kumo.com
+  - l-msedge.net
   - latampartneruniversity.com
   - live.cn
   - live.com
@@ -404,7 +445,9 @@ domain_suffix_set:
   - microsofttranslator.com
   - microsoftusercontent.com
   - microsoftuwp.com
+  - minecraft-services.net
   - minecraft.net
+  - minecraftservices.com
   - minecraftshop.com
   - mmais.com.cn
   - mmdnn.com
@@ -440,9 +483,12 @@ domain_suffix_set:
   - msftconnecttest.com
   - msfteducation.ca
   - msftidentity.com
+  - msftncsi.com
   - msftnet.org
+  - msftstatic.com
   - msgamesresearch.com
   - msgamestudios.com
+  - mshome.net
   - msidentity.cn
   - msidentity.com
   - msidlabpbmc.cn
@@ -479,6 +525,7 @@ domain_suffix_set:
   - mwf-service.akamaized.net
   - myhomemsn.com
   - mymicrosoft.com
+  - nelreports.net
   - nextechafrica.net
   - nuget.org
   - nugettest.org
@@ -529,7 +576,9 @@ domain_suffix_set:
   - pbiwebcontent.cn
   - phonefactor.net
   - pixapp.net
+  - playfab.com
   - playfabapi.cn
+  - playfabapi.com
   - playfabcn.com
   - poshtestgallery.com
   - powerapps.cn
@@ -550,6 +599,7 @@ domain_suffix_set:
   - renlifang.com
   - renovacionoffice.com
   - renovacionxboxlive.com
+  - s-dc-msedge.net
   - s-microsoft.com
   - s-msedge.net
   - s-msft.com
@@ -569,6 +619,11 @@ domain_suffix_set:
   - skypeassets.com
   - skypeassets.net
   - skypeforbusiness.com
+  - sovcloud-mx.cn
+  - sovcloud-static.cn
+  - sovcloud-usercontent.cn
+  - sovcloud.cn
+  - spo-msedge.net
   - spoprod-a.akamaihd.net
   - sprinklesapp.com
   - sqlserveronlinux.com
@@ -586,6 +641,7 @@ domain_suffix_set:
   - sway.com
   - syncshop.cn
   - sysinternals.com
+  - t-msedge.net
   - tailwindtraders.com
   - techhub.ms
   - tellmewhygame.com
@@ -620,6 +676,8 @@ domain_suffix_set:
   - vscode-unpkg.net
   - vscode-webview.net
   - vscode.dev
+  - vscodeedu.app
+  - vscodeedu.com
   - wbd.ms
   - what-fan.net
   - windows-int.net

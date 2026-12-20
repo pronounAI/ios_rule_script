@@ -1,10 +1,51 @@
 # NAME: Claude
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 1
-# HOST-SUFFIX: 2
-# TOTAL: 3
+# UPDATED: 2026-12-20 12:14:32
+# HOST: 8
+# HOST-SUFFIX: 27
+# HOST-KEYWORD: 2
+# IP-CIDR: 1
+# IP6-CIDR: 1
+# IP-ASN: 1
+# TOTAL: 40
+HOST,anthropic-com.ghost.io,Claude
+HOST,anthropic.auth0.com,Claude
+HOST,anthropic.com.cdn.cloudflare.net,Claude
+HOST,browser-intake-us5-datadoghq.com,Claude
+HOST,cdn.growthbook.io,Claude
 HOST,cdn.usefathom.com,Claude
+HOST,http-intake.logs.us5.datadoghq.com,Claude
+HOST,servd-anthropic-website.b-cdn.net,Claude
+HOST-SUFFIX,ant.dev,Claude
 HOST-SUFFIX,anthropic.com,Claude
+HOST-SUFFIX,anthropic.com.cn,Claude
+HOST-SUFFIX,anthropic.team,Claude
+HOST-SUFFIX,antspace.dev,Claude
+HOST-SUFFIX,chatbotclaude.com,Claude
+HOST-SUFFIX,clau.de,Claude
 HOST-SUFFIX,claude.ai,Claude
+HOST-SUFFIX,claude.app,Claude
+HOST-SUFFIX,claude.com,Claude
+HOST-SUFFIX,claude.dev,Claude
+HOST-SUFFIX,claude.new,Claude
+HOST-SUFFIX,claude.site,Claude
+HOST-SUFFIX,claudeacademy.com,Claude
+HOST-SUFFIX,claudemcpclient.com,Claude
+HOST-SUFFIX,claudemcpcontent.com,Claude
+HOST-SUFFIX,claudepages.dev,Claude
+HOST-SUFFIX,claudestudio.com,Claude
+HOST-SUFFIX,claudeusercontent.com,Claude
+HOST-SUFFIX,intercom.io,Claude
+HOST-SUFFIX,intercomcdn.com,Claude
+HOST-SUFFIX,modelcontextprotocol.com,Claude
+HOST-SUFFIX,modelcontextprotocol.io,Claude
+HOST-SUFFIX,modelcontextprotocol.net,Claude
+HOST-SUFFIX,modelcontextprotocol.org,Claude
+HOST-SUFFIX,sentry.io,Claude
+HOST-SUFFIX,statsigapi.net,Claude
+HOST-KEYWORD,datadog,Claude
+HOST-KEYWORD,sift,Claude
+IP-CIDR,160.79.104.0/21,Claude
+IP6-CIDR,2607:6bc0::/32,Claude
+IP-ASN,399358,Claude

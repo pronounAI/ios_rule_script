@@ -1,12 +1,58 @@
 # NAME: Claude
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 2
-# TOTAL: 3
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 27
+# DOMAIN-KEYWORD: 2
+# IP-CIDR: 1
+# IP-CIDR6: 1
+# IP-ASN: 1
+# TOTAL: 40
+no_resolve: true
 domain_set:
+  - anthropic-com.ghost.io
+  - anthropic.auth0.com
+  - anthropic.com.cdn.cloudflare.net
+  - browser-intake-us5-datadoghq.com
+  - cdn.growthbook.io
   - cdn.usefathom.com
+  - http-intake.logs.us5.datadoghq.com
+  - servd-anthropic-website.b-cdn.net
 domain_suffix_set:
+  - ant.dev
   - anthropic.com
+  - anthropic.com.cn
+  - anthropic.team
+  - antspace.dev
+  - chatbotclaude.com
+  - clau.de
   - claude.ai
+  - claude.app
+  - claude.com
+  - claude.dev
+  - claude.new
+  - claude.site
+  - claudeacademy.com
+  - claudemcpclient.com
+  - claudemcpcontent.com
+  - claudepages.dev
+  - claudestudio.com
+  - claudeusercontent.com
+  - intercom.io
+  - intercomcdn.com
+  - modelcontextprotocol.com
+  - modelcontextprotocol.io
+  - modelcontextprotocol.net
+  - modelcontextprotocol.org
+  - sentry.io
+  - statsigapi.net
+domain_keyword_set:
+  - datadog
+  - sift
+ip_cidr_set:
+  - 160.79.104.0/21
+ip_cidr6_set:
+  - 2607:6bc0::/32
+asn_set:
+  - 399358

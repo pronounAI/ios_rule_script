@@ -1,12 +1,15 @@
 # NAME: Adobe
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 1
+# UPDATED: 2026-12-20 12:14:32
+# HOST: 4
 # HOST-SUFFIX: 139
 # HOST-KEYWORD: 1
-# TOTAL: 141
+# TOTAL: 144
+HOST,adobeereg.com,Adobe
 HOST,cc-ext-prod-pkgs.s3.amazonaws.com,Adobe
+HOST,crl.versign.net,Adobe
+HOST,ood.opsource.net,Adobe
 HOST-SUFFIX,10xfotolia.com,Adobe
 HOST-SUFFIX,2o7.net,Adobe
 HOST-SUFFIX,acrobat.com,Adobe

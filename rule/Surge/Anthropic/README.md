@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,13 +8,18 @@ Anthropic 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 12:14:32
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 1 |
-| DOMAIN-SUFFIX | 2 |
-| TOTAL | 3 |
+| DOMAIN | 8 |
+| DOMAIN-SUFFIX | 27 |
+| DOMAIN-KEYWORD | 2 |
+| IP-CIDR | 1 |
+| IP-CIDR6 | 1 |
+| IP-ASN | 1 |
+| PROCESS-NAME | 5 |
+| TOTAL | 45 |
 
 ## Surge
 
@@ -32,7 +37,9 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/An
 
 ## 数据来源
 
-《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/anthropic.yaml
+- https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/master/Anthropic.yaml
 - https://rules.kr328.app/anthropic.yaml
 

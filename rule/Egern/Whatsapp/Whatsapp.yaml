@@ -1,20 +1,29 @@
 # NAME: Whatsapp
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 12:14:32
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 4
+# DOMAIN-SUFFIX: 13
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 15
-# TOTAL: 21
+# TOTAL: 30
 no_resolve: true
 domain_set:
   - graph.facebook.com
 domain_suffix_set:
   - bintray.com
+  - wa.me
+  - whatsapp-plus.info
+  - whatsapp-plus.me
+  - whatsapp-plus.net
   - whatsapp.biz
+  - whatsapp.cc
   - whatsapp.com
+  - whatsapp.info
   - whatsapp.net
+  - whatsapp.org
+  - whatsapp.tv
+  - whatsappbrand.com
 domain_keyword_set:
   - whatsapp
 ip_cidr_set:

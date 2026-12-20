@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,14 +8,14 @@ Twitter 规则由同步脚本自动生成，数据来自互联网公开的开源
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 12:14:32
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN-SUFFIX | 26 |
+| DOMAIN-SUFFIX | 27 |
 | DOMAIN-KEYWORD | 1 |
 | IP-CIDR | 8 |
-| TOTAL | 35 |
+| TOTAL | 36 |
 
 ## Surge
 
@@ -35,8 +35,9 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/Tw
 
 ## 数据来源
 
-《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/twitter.yaml
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Twitter/Twitter.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Twitter.list

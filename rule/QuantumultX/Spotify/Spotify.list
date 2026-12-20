@@ -1,14 +1,17 @@
 # NAME: Spotify
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 2
-# HOST-SUFFIX: 22
+# UPDATED: 2026-12-20 12:14:32
+# HOST: 5
+# HOST-SUFFIX: 23
 # HOST-KEYWORD: 4
 # IP-CIDR: 1
 # USER-AGENT: 1
-# TOTAL: 30
+# TOTAL: 34
+HOST,audio4-ak-spotify-com.akamaized.net,Spotify
 HOST,cdn-spotify-experiments.conductrics.com,Spotify
+HOST,heads-ak-spotify-com.akamaized.net,Spotify
+HOST,spotify.map.fastly.net,Spotify
 HOST,spotify.map.fastlylb.net,Spotify
 HOST-SUFFIX,audio-ak-spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,byspotify.com,Spotify
@@ -21,6 +24,7 @@ HOST-SUFFIX,spotify-com.akamaized.net,Spotify
 HOST-SUFFIX,spotify-everywhere.com,Spotify
 HOST-SUFFIX,spotify.app.link,Spotify
 HOST-SUFFIX,spotify.com,Spotify
+HOST-SUFFIX,spotify.com.edgesuite.net,Spotify
 HOST-SUFFIX,spotify.design,Spotify
 HOST-SUFFIX,spotify.link,Spotify
 HOST-SUFFIX,spotifycdn.com,Spotify

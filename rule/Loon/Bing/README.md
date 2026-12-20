@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,12 +8,13 @@ Bing 规则由同步脚本自动生成，数据来自互联网公开的开源规
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 12:14:32
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN-SUFFIX | 9 |
-| TOTAL | 9 |
+| DOMAIN | 1 |
+| DOMAIN-SUFFIX | 33 |
+| TOTAL | 34 |
 
 ## Loon
 
@@ -30,5 +31,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/Bin
 
 ## 数据来源
 
-该分类在原版中无公开上游来源，暂保留原版数据，待补充来源后自动更新。
+《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/bing.yaml
 

@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,16 +8,17 @@ Twitch 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 12:14:32
 
 | 类型 | 数量(条) |
 | ---- | ---- |
+| DOMAIN | 27 |
 | DOMAIN-SUFFIX | 9 |
 | DOMAIN-KEYWORD | 1 |
 | IP-CIDR | 11 |
 | IP-CIDR6 | 1 |
 | PROCESS-NAME | 1 |
-| TOTAL | 23 |
+| TOTAL | 50 |
 
 ## Loon
 
@@ -36,8 +37,9 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/Twi
 
 ## 数据来源
 
-《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/twitch.yaml
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Twitch.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Twitch.yaml
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitch.list

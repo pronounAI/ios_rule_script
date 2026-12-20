@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,18 +8,18 @@ Google 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 12:14:32
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 1 |
-| DOMAIN-SUFFIX | 709 |
+| DOMAIN | 3 |
+| DOMAIN-SUFFIX | 714 |
 | DOMAIN-KEYWORD | 7 |
 | DOMAIN-REGEX | 2 |
 | IP-CIDR | 2 |
 | PROCESS-NAME | 8 |
 | USER-AGENT | 3 |
-| TOTAL | 732 |
+| TOTAL | 739 |
 
 ## Loon
 
@@ -51,8 +51,9 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/Goo
 
 ## 数据来源
 
-《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
+- https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/google.yaml
 - https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Google/Google.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list

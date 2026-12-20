@@ -1,12 +1,13 @@
 # NAME: Disney
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 185
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 234
 # DOMAIN-REGEX: 1
 # USER-AGENT: 1
-# TOTAL: 187
+# TOTAL: 236
 domain_suffix_set:
+  - 112263.com
   - 20thcenturystudios.com
   - 20thcenturystudios.com.au
   - 20thcenturystudios.com.br
@@ -24,6 +25,7 @@ domain_suffix_set:
   - bamtech.net
   - beautyandthebeastmusical.co.uk
   - braze.com
+  - callhulu.com
   - cdn.optimizely.com
   - conviva.com
   - d9.flashtalking.com
@@ -141,15 +143,55 @@ domain_suffix_set:
   - espndotcom.tt.omtrdc.net
   - espnqa.com
   - execute-api.us-east-1.amazonaws.com
+  - findyourlimits.com
   - freeform.com
+  - freehulu.com
+  - fxnetwork.com
+  - fxnetworks.com
   - go-disneyworldgo.com
   - go.com
   - hongkongdisneyland.com
+  - hooloo.tv
+  - hoolu.com
+  - hoolu.tv
   - hotstar-cdn.net
   - hotstar-labs.com
   - hotstar.com
   - hotstarext.com
   - hsprepack.akamaized.net
+  - hu1u.com
+  - huloo.cc
+  - huloo.tv
+  - hulu.com
+  - hulu.jp
+  - hulu.tv
+  - hulu.us
+  - huluaction.com
+  - huluad.com
+  - huluapp.com
+  - huluasks.com
+  - hulucall.com
+  - hulufree.com
+  - hulugans.com
+  - hulugermany.com
+  - hulugo.com
+  - huluim.com
+  - huluinstantmessenger.com
+  - huluitaly.com
+  - hulunet.com
+  - hulunetwork.com
+  - huluplus.com
+  - hulupremium.com
+  - hulupurchase.com
+  - huluqa.com
+  - hulurussia.com
+  - huluspain.com
+  - hulusports.com
+  - hulustream.com
+  - huluteam.com
+  - hulutv.com
+  - huluusa.com
+  - joinmaidez.com
   - js-agent.newrelic.com
   - lucasfilm.com
   - marvel.com
@@ -163,13 +205,18 @@ domain_suffix_set:
   - marvelsuperwar.com
   - mickey.tv
   - moviesanywhere.com
+  - mushymush.tv
+  - myhulu.com
   - natgeomaps.com
   - nationalgeographic.com
   - nationalgeographicpartners.com
   - ngeo.com
   - nomadlandmovie.ch
+  - originalhulu.com
+  - payhulu.com
   - pixar.com
   - playmation.com
+  - registerhulu.com
   - searchlightpictures.com
   - shanghaidisneyresort.com
   - shopdisney.com
@@ -184,6 +231,7 @@ domain_suffix_set:
   - starwarsgalacticstarcruiser.com
   - starwarskids.com
   - streamingdisney.net
+  - thehulubraintrust.com
   - themarvelexperiencetour.com
   - thestationbymaker.com
   - thewaltdisneycompany.com
@@ -192,6 +240,7 @@ domain_suffix_set:
   - waltdisneystudios.com
   - watchdisneyfe.com
   - watchespn.com
+  - wwwhuluplus.com
 domain_regex_set:
   - ^hses[1-7]?\.akamaized\.net$
 user_agent_set:

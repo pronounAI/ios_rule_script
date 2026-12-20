@@ -1,13 +1,16 @@
 # NAME: Adobe
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 4
 # DOMAIN-SUFFIX: 139
 # DOMAIN-KEYWORD: 1
-# TOTAL: 141
+# TOTAL: 144
 domain_set:
+  - adobeereg.com
   - cc-ext-prod-pkgs.s3.amazonaws.com
+  - crl.versign.net
+  - ood.opsource.net
 domain_suffix_set:
   - 10xfotolia.com
   - 2o7.net

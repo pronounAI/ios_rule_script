@@ -1,13 +1,15 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 1
-# HOST-SUFFIX: 709
+# UPDATED: 2026-12-20 12:14:32
+# HOST: 3
+# HOST-SUFFIX: 714
 # HOST-KEYWORD: 7
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 722
+# TOTAL: 729
+HOST,antigravity.static.usercontent.goog,Google
+HOST,google-ohttp-relay-safebrowsing.fastly-edge.com,Google
 HOST,voice.telephony.goog,Google
 HOST-SUFFIX,0emm.com,Google
 HOST-SUFFIX,1e100.net,Google
@@ -25,6 +27,7 @@ HOST-SUFFIX,admob.com,Google
 HOST-SUFFIX,adsense.com,Google
 HOST-SUFFIX,adsensecustomsearchads.com,Google
 HOST-SUFFIX,adsenseformobileapps.com,Google
+HOST-SUFFIX,adtrafficquality.google,Google
 HOST-SUFFIX,advertisercommunity.com,Google
 HOST-SUFFIX,advertiserscommunity.com,Google
 HOST-SUFFIX,adwords-community.com,Google
@@ -167,7 +170,6 @@ HOST-SUFFIX,chromium.org,Google
 HOST-SUFFIX,chronicle.security,Google
 HOST-SUFFIX,chroniclesec.com,Google
 HOST-SUFFIX,clickserve.cc-dt.com,Google
-HOST-SUFFIX,clickserver.googleads.com,Google
 HOST-SUFFIX,cloudburstresearch.com,Google
 HOST-SUFFIX,cloudfunctions.net,Google
 HOST-SUFFIX,cloudproxy.app,Google
@@ -301,6 +303,7 @@ HOST-SUFFIX,google.ci,Google
 HOST-SUFFIX,google.cl,Google
 HOST-SUFFIX,google.cm,Google
 HOST-SUFFIX,google.cn,Google
+HOST-SUFFIX,google.co,Google
 HOST-SUFFIX,google.co.ao,Google
 HOST-SUFFIX,google.co.bw,Google
 HOST-SUFFIX,google.co.ck,Google
@@ -471,8 +474,11 @@ HOST-SUFFIX,google.vu,Google
 HOST-SUFFIX,google.ws,Google
 HOST-SUFFIX,googleacquisitionmigration.com,Google
 HOST-SUFFIX,googleadapis.com,Google
+HOST-SUFFIX,googleads-cn.com,Google
+HOST-SUFFIX,googleads.com,Google
 HOST-SUFFIX,googleadservices-cn.com,Google
 HOST-SUFFIX,googleadservices.com,Google
+HOST-SUFFIX,googleadsserving.cn,Google
 HOST-SUFFIX,googleanalytics.com,Google
 HOST-SUFFIX,googleapis-cn.com,Google
 HOST-SUFFIX,googleapis.cn,Google
@@ -658,6 +664,7 @@ HOST-SUFFIX,stxmosquitoproject.net,Google
 HOST-SUFFIX,stxmosquitoproject.org,Google
 HOST-SUFFIX,synergyse.com,Google
 HOST-SUFFIX,teachparentstech.org,Google
+HOST-SUFFIX,tenor.com,Google
 HOST-SUFFIX,tensorflow.org,Google
 HOST-SUFFIX,tfhub.dev,Google
 HOST-SUFFIX,thecleversense.com,Google

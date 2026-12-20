@@ -1,17 +1,19 @@
 # NAME: Pinterest
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 52
+# TOTAL: 52
 domain_suffix_set:
   - pin.it
   - pinimg.com
+  - pinimg.com.cdn.cloudflare.net
   - pinterest.at
   - pinterest.be
   - pinterest.ca
   - pinterest.ch
   - pinterest.cl
+  - pinterest.co
   - pinterest.co.at
   - pinterest.co.in
   - pinterest.co.kr
@@ -19,9 +21,16 @@ domain_suffix_set:
   - pinterest.co.uk
   - pinterest.com
   - pinterest.com.au
+  - pinterest.com.bo
+  - pinterest.com.ec
   - pinterest.com.mx
+  - pinterest.com.pe
+  - pinterest.com.py
+  - pinterest.com.uy
+  - pinterest.com.vn
   - pinterest.de
   - pinterest.dk
+  - pinterest.ec
   - pinterest.engineering
   - pinterest.es
   - pinterest.fr
@@ -33,13 +42,18 @@ domain_suffix_set:
   - pinterest.it
   - pinterest.jp
   - pinterest.kr
+  - pinterest.map.fastly.net
+  - pinterest.mx
   - pinterest.net
   - pinterest.nl
   - pinterest.nz
+  - pinterest.pe
   - pinterest.ph
   - pinterest.pt
   - pinterest.ru
   - pinterest.se
   - pinterest.th
+  - pinterest.tw
   - pinterest.uk
+  - pinterest.vn
   - pinterestmail.com

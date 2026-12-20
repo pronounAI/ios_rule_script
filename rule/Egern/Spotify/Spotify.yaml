@@ -1,16 +1,19 @@
 # NAME: Spotify
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 22
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 23
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 1
 # USER-AGENT: 1
-# TOTAL: 30
+# TOTAL: 34
 no_resolve: true
 domain_set:
+  - audio4-ak-spotify-com.akamaized.net
   - cdn-spotify-experiments.conductrics.com
+  - heads-ak-spotify-com.akamaized.net
+  - spotify.map.fastly.net
   - spotify.map.fastlylb.net
 domain_suffix_set:
   - audio-ak-spotify-com.akamaized.net
@@ -24,6 +27,7 @@ domain_suffix_set:
   - spotify-everywhere.com
   - spotify.app.link
   - spotify.com
+  - spotify.com.edgesuite.net
   - spotify.design
   - spotify.link
   - spotifycdn.com

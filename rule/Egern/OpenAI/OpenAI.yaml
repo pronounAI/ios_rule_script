@@ -1,53 +1,67 @@
 # NAME: OpenAI
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 7
-# DOMAIN-SUFFIX: 26
-# DOMAIN-KEYWORD: 1
-# IP-CIDR: 2
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 30
+# DOMAIN-KEYWORD: 3
+# DOMAIN-REGEX: 1
+# IP-CIDR: 3
+# IP-CIDR6: 1
 # IP-ASN: 1
-# TOTAL: 37
+# TOTAL: 47
 no_resolve: true
 domain_set:
   - browser-intake-datadoghq.com
-  - chat.openai.com.cdn.cloudflare.net
   - openai-api.arkoselabs.com
+  - openai.qualtrics.com
+  - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - openaicom.imgix.net
   - openaicomproductionae4b.blob.core.windows.net
   - production-openaicom-storage.azureedge.net
-  - static.cloudflareinsights.com
 domain_suffix_set:
   - ai.com
-  - algolia.net
   - api.statsig.com
   - auth0.com
   - challenges.cloudflare.com
+  - chat.com
   - chatgpt.com
   - chatgpt.livekit.cloud
+  - chatgpt.site
   - client-api.arkoselabs.com
+  - crixet.com
   - events.statsigapi.net
   - featuregates.org
   - host.livekit.cloud
   - identrust.com
   - intercom.io
   - intercomcdn.com
-  - launchdarkly.com
   - oaistatic.com
+  - oaistatsig.com
   - oaiusercontent.com
-  - observeit.net
   - openai.com
+  - openai.com.cdn.cloudflare.net
+  - openai.org
   - openaiapi-site.azureedge.net
-  - openaicom.imgix.net
-  - segment.io
+  - openaifoundation.org
+  - openaimerge.com
+  - searchgpt.com
   - sentry.io
   - sora.com
   - stripe.com
   - turn.livekit.cloud
 domain_keyword_set:
+  - chatgpt
+  - codex
   - openai
+domain_regex_set:
+  - ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 ip_cidr_set:
+  - 199.47.142.0/23
   - 24.199.123.28/32
   - 64.23.132.171/32
+ip_cidr6_set:
+  - 2604:f20::/32
 asn_set:
-  - 20473
+  - 401518

@@ -1,10 +1,11 @@
 # NAME: Disney
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 185
+# UPDATED: 2026-12-20 12:14:32
+# HOST-SUFFIX: 234
 # USER-AGENT: 1
-# TOTAL: 186
+# TOTAL: 235
+HOST-SUFFIX,112263.com,Disney
 HOST-SUFFIX,20thcenturystudios.com,Disney
 HOST-SUFFIX,20thcenturystudios.com.au,Disney
 HOST-SUFFIX,20thcenturystudios.com.br,Disney
@@ -22,6 +23,7 @@ HOST-SUFFIX,bamgrid.com,Disney
 HOST-SUFFIX,bamtech.net,Disney
 HOST-SUFFIX,beautyandthebeastmusical.co.uk,Disney
 HOST-SUFFIX,braze.com,Disney
+HOST-SUFFIX,callhulu.com,Disney
 HOST-SUFFIX,cdn.optimizely.com,Disney
 HOST-SUFFIX,conviva.com,Disney
 HOST-SUFFIX,d9.flashtalking.com,Disney
@@ -139,15 +141,55 @@ HOST-SUFFIX,espncdn.com,Disney
 HOST-SUFFIX,espndotcom.tt.omtrdc.net,Disney
 HOST-SUFFIX,espnqa.com,Disney
 HOST-SUFFIX,execute-api.us-east-1.amazonaws.com,Disney
+HOST-SUFFIX,findyourlimits.com,Disney
 HOST-SUFFIX,freeform.com,Disney
+HOST-SUFFIX,freehulu.com,Disney
+HOST-SUFFIX,fxnetwork.com,Disney
+HOST-SUFFIX,fxnetworks.com,Disney
 HOST-SUFFIX,go-disneyworldgo.com,Disney
 HOST-SUFFIX,go.com,Disney
 HOST-SUFFIX,hongkongdisneyland.com,Disney
+HOST-SUFFIX,hooloo.tv,Disney
+HOST-SUFFIX,hoolu.com,Disney
+HOST-SUFFIX,hoolu.tv,Disney
 HOST-SUFFIX,hotstar-cdn.net,Disney
 HOST-SUFFIX,hotstar-labs.com,Disney
 HOST-SUFFIX,hotstar.com,Disney
 HOST-SUFFIX,hotstarext.com,Disney
 HOST-SUFFIX,hsprepack.akamaized.net,Disney
+HOST-SUFFIX,hu1u.com,Disney
+HOST-SUFFIX,huloo.cc,Disney
+HOST-SUFFIX,huloo.tv,Disney
+HOST-SUFFIX,hulu.com,Disney
+HOST-SUFFIX,hulu.jp,Disney
+HOST-SUFFIX,hulu.tv,Disney
+HOST-SUFFIX,hulu.us,Disney
+HOST-SUFFIX,huluaction.com,Disney
+HOST-SUFFIX,huluad.com,Disney
+HOST-SUFFIX,huluapp.com,Disney
+HOST-SUFFIX,huluasks.com,Disney
+HOST-SUFFIX,hulucall.com,Disney
+HOST-SUFFIX,hulufree.com,Disney
+HOST-SUFFIX,hulugans.com,Disney
+HOST-SUFFIX,hulugermany.com,Disney
+HOST-SUFFIX,hulugo.com,Disney
+HOST-SUFFIX,huluim.com,Disney
+HOST-SUFFIX,huluinstantmessenger.com,Disney
+HOST-SUFFIX,huluitaly.com,Disney
+HOST-SUFFIX,hulunet.com,Disney
+HOST-SUFFIX,hulunetwork.com,Disney
+HOST-SUFFIX,huluplus.com,Disney
+HOST-SUFFIX,hulupremium.com,Disney
+HOST-SUFFIX,hulupurchase.com,Disney
+HOST-SUFFIX,huluqa.com,Disney
+HOST-SUFFIX,hulurussia.com,Disney
+HOST-SUFFIX,huluspain.com,Disney
+HOST-SUFFIX,hulusports.com,Disney
+HOST-SUFFIX,hulustream.com,Disney
+HOST-SUFFIX,huluteam.com,Disney
+HOST-SUFFIX,hulutv.com,Disney
+HOST-SUFFIX,huluusa.com,Disney
+HOST-SUFFIX,joinmaidez.com,Disney
 HOST-SUFFIX,js-agent.newrelic.com,Disney
 HOST-SUFFIX,lucasfilm.com,Disney
 HOST-SUFFIX,marvel.com,Disney
@@ -161,13 +203,18 @@ HOST-SUFFIX,marvelsuperheroseptember.com,Disney
 HOST-SUFFIX,marvelsuperwar.com,Disney
 HOST-SUFFIX,mickey.tv,Disney
 HOST-SUFFIX,moviesanywhere.com,Disney
+HOST-SUFFIX,mushymush.tv,Disney
+HOST-SUFFIX,myhulu.com,Disney
 HOST-SUFFIX,natgeomaps.com,Disney
 HOST-SUFFIX,nationalgeographic.com,Disney
 HOST-SUFFIX,nationalgeographicpartners.com,Disney
 HOST-SUFFIX,ngeo.com,Disney
 HOST-SUFFIX,nomadlandmovie.ch,Disney
+HOST-SUFFIX,originalhulu.com,Disney
+HOST-SUFFIX,payhulu.com,Disney
 HOST-SUFFIX,pixar.com,Disney
 HOST-SUFFIX,playmation.com,Disney
+HOST-SUFFIX,registerhulu.com,Disney
 HOST-SUFFIX,searchlightpictures.com,Disney
 HOST-SUFFIX,shanghaidisneyresort.com,Disney
 HOST-SUFFIX,shopdisney.com,Disney
@@ -182,6 +229,7 @@ HOST-SUFFIX,starwars.com,Disney
 HOST-SUFFIX,starwarsgalacticstarcruiser.com,Disney
 HOST-SUFFIX,starwarskids.com,Disney
 HOST-SUFFIX,streamingdisney.net,Disney
+HOST-SUFFIX,thehulubraintrust.com,Disney
 HOST-SUFFIX,themarvelexperiencetour.com,Disney
 HOST-SUFFIX,thestationbymaker.com,Disney
 HOST-SUFFIX,thewaltdisneycompany.com,Disney
@@ -190,4 +238,5 @@ HOST-SUFFIX,tokyodisneyresort.jp,Disney
 HOST-SUFFIX,waltdisneystudios.com,Disney
 HOST-SUFFIX,watchdisneyfe.com,Disney
 HOST-SUFFIX,watchespn.com,Disney
+HOST-SUFFIX,wwwhuluplus.com,Disney
 USER-AGENT,Disney+*,Disney

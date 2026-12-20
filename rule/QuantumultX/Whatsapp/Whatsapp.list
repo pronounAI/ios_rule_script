@@ -1,17 +1,26 @@
 # NAME: Whatsapp
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 12:14:32
 # HOST: 1
-# HOST-SUFFIX: 4
+# HOST-SUFFIX: 13
 # HOST-KEYWORD: 1
 # IP-CIDR: 15
-# TOTAL: 21
+# TOTAL: 30
 HOST,graph.facebook.com,Whatsapp
 HOST-SUFFIX,bintray.com,Whatsapp
+HOST-SUFFIX,wa.me,Whatsapp
+HOST-SUFFIX,whatsapp-plus.info,Whatsapp
+HOST-SUFFIX,whatsapp-plus.me,Whatsapp
+HOST-SUFFIX,whatsapp-plus.net,Whatsapp
 HOST-SUFFIX,whatsapp.biz,Whatsapp
+HOST-SUFFIX,whatsapp.cc,Whatsapp
 HOST-SUFFIX,whatsapp.com,Whatsapp
+HOST-SUFFIX,whatsapp.info,Whatsapp
 HOST-SUFFIX,whatsapp.net,Whatsapp
+HOST-SUFFIX,whatsapp.org,Whatsapp
+HOST-SUFFIX,whatsapp.tv,Whatsapp
+HOST-SUFFIX,whatsappbrand.com,Whatsapp
 HOST-KEYWORD,whatsapp,Whatsapp
 IP-CIDR,108.168.0.0/16,Whatsapp
 IP-CIDR,158.85.224.160/27,Whatsapp

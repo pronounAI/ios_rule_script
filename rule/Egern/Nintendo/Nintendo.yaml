@@ -1,9 +1,9 @@
 # NAME: Nintendo
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 125
-# TOTAL: 125
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN-SUFFIX: 127
+# TOTAL: 127
 domain_suffix_set:
   - 100classicbooks.com
   - ac-pocketcamp.com
@@ -37,6 +37,7 @@ domain_suffix_set:
   - miitomo.com
   - miitomo.com.cn
   - miiverse.com
+  - nentindo.net
   - newsupermariobrosu.com
   - nintendo-europe-sales.com
   - nintendo-europe.com
@@ -86,6 +87,7 @@ domain_suffix_set:
   - pokemon-moon.com
   - pokemon-sun.com
   - pokemon-sunmoon.com
+  - pokemon-unitepgame.com
   - pokemon.com
   - pokemonbank.com
   - pokemonblackwhite.com

@@ -1,16 +1,18 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 709
+# UPDATED: 2026-12-20 12:14:32
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 714
 # DOMAIN-KEYWORD: 7
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 724
+# TOTAL: 731
 no_resolve: true
 domain_set:
+  - antigravity.static.usercontent.goog
+  - google-ohttp-relay-safebrowsing.fastly-edge.com
   - voice.telephony.goog
 domain_suffix_set:
   - 0emm.com
@@ -29,6 +31,7 @@ domain_suffix_set:
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
+  - adtrafficquality.google
   - advertisercommunity.com
   - advertiserscommunity.com
   - adwords-community.com
@@ -171,7 +174,6 @@ domain_suffix_set:
   - chronicle.security
   - chroniclesec.com
   - clickserve.cc-dt.com
-  - clickserver.googleads.com
   - cloudburstresearch.com
   - cloudfunctions.net
   - cloudproxy.app
@@ -305,6 +307,7 @@ domain_suffix_set:
   - google.cl
   - google.cm
   - google.cn
+  - google.co
   - google.co.ao
   - google.co.bw
   - google.co.ck
@@ -475,8 +478,11 @@ domain_suffix_set:
   - google.ws
   - googleacquisitionmigration.com
   - googleadapis.com
+  - googleads-cn.com
+  - googleads.com
   - googleadservices-cn.com
   - googleadservices.com
+  - googleadsserving.cn
   - googleanalytics.com
   - googleapis-cn.com
   - googleapis.cn
@@ -662,6 +668,7 @@ domain_suffix_set:
   - stxmosquitoproject.org
   - synergyse.com
   - teachparentstech.org
+  - tenor.com
   - tensorflow.org
   - tfhub.dev
   - thecleversense.com
