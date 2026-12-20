@@ -338,9 +338,9 @@ def legacy_rules(cat):
 
 
 def fetch_url(url):
-    """Fetch one source; internal blackmatrix7 paths read from this repo."""
+    """Fetch one source; internal repo paths read from this repo."""
     m = re.match(
-        r"https://raw\.githubusercontent\.com/blackmatrix7/ios_rule_script/master/(.+)",
+        r"https://raw\.githubusercontent\.com/(?:blackmatrix7|pronounAI)/ios_rule_script/master/(.+)",
         url,
     )
     if m:

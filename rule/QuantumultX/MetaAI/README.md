@@ -32,5 +32,5 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Quantumu
 
 《MetaAI》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
-- https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/MetaAI/MetaAI.list
+- https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/source/rule/MetaAI/MetaAI.list
 
