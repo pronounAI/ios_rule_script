@@ -1,4 +1,4 @@
-# DiscoveryPlus
+# ## 前言
 
 ## 前言
 
@@ -8,7 +8,7 @@ DiscoveryPlus 规则由同步脚本自动生成，数据来自互联网公开的
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:06:43
+最后更新时间：2026-12-20 11:36:26
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/Dis
 
 ## 数据来源
 
-《DiscoveryPlus》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/DiscoveryPlus.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DiscoveryPlus.list

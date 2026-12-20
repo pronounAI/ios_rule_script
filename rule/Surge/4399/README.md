@@ -1,4 +1,4 @@
-# 4399
+# ## 前言
 
 ## 前言
 
@@ -8,7 +8,7 @@
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:06:43
+最后更新时间：2026-12-20 11:36:26
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/43
 
 ## 数据来源
 
-《4399》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/4399.list
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/4399.list

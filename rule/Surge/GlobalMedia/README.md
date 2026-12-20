@@ -1,4 +1,4 @@
-# GlobalMedia
+# ## 前言
 
 ## 前言
 
@@ -8,7 +8,7 @@ GlobalMedia 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:06:43
+最后更新时间：2026-12-20 11:36:26
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -58,7 +58,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/Gl
 
 ## 数据来源
 
-《GlobalMedia》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list
 - https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list

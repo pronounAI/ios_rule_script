@@ -1,4 +1,4 @@
-# DNS Filter Direct
+# Filter Direct
 
 ## 前言
 
@@ -8,7 +8,7 @@ Direct 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:31:27
+最后更新时间：2026-12-20 11:36:26
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -31,7 +31,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/Ad
 
 ## 数据来源
 
-《DNS Filter Direct》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《Filter Direct》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 
