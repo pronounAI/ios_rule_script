@@ -23,3 +23,6 @@ IP-CIDR,54.162.243.80/32,Proxy,no-resolve
 IP-CIDR,54.173.34.141/32,Proxy,no-resolve
 IP-CIDR,54.235.23.242/32,Proxy,no-resolve
 IP-CIDR,169.45.248.118/32,Proxy,no-resolve
+DOMAIN-SUFFIX,meta.ai,Proxy,force-remote-dns
+DOMAIN-SUFFIX,muse.ai,Proxy,force-remote-dns
+DOMAIN-SUFFIX,threads.net,Proxy,force-remote-dns

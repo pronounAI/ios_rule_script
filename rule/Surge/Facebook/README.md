@@ -1,4 +1,4 @@
-# Facebook
+# ## 前言
 
 ## 前言
 
@@ -8,15 +8,15 @@ Facebook 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:06:43
+最后更新时间：2026-12-20 11:25:35
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN-SUFFIX | 548 |
+| DOMAIN-SUFFIX | 551 |
 | DOMAIN-KEYWORD | 2 |
 | IP-CIDR | 33 |
 | IP-ASN | 1 |
-| TOTAL | 584 |
+| TOTAL | 587 |
 
 ## Surge
 
@@ -36,7 +36,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/Fa
 
 ## 数据来源
 
-《Facebook》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《## 前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/rule/Facebook/Facebook.list
 - https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list

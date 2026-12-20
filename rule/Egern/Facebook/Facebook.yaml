@@ -1,12 +1,12 @@
 # NAME: Facebook
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 548
+# UPDATED: 2026-12-20 11:25:35
+# DOMAIN-SUFFIX: 551
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 33
 # IP-ASN: 1
-# TOTAL: 584
+# TOTAL: 587
 no_resolve: true
 domain_suffix_set:
   - aboutfacebook.com
@@ -478,10 +478,12 @@ domain_suffix_set:
   - mcrouter.org
   - messenger.com
   - messengerdevelopers.com
+  - meta.ai
   - meta.com
   - midentsolutions.com
   - mobilefacebook.com
   - moneywithfacebook.com
+  - muse.ai
   - myfbfans.com
   - nbabot.net
   - newsfeed.com
@@ -530,6 +532,7 @@ domain_suffix_set:
   - thefacebook.net
   - thefind.com
   - theinstagramhack.com
+  - threads.net
   - toplayerserver.com
   - viewpointsfromfacebook.com
   - wa.me
