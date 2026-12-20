@@ -1,0 +1,40 @@
+# MetaAI: metaai+museai merged rules (Meta AI + Muse), verified 2026-12-20
+# Core
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,meta.ai
+DOMAIN,meta.graph.meta.com
+# Feature-triggered: products, relay, realtime
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,hatch.club
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,genai-hatch-realtime.facebook.com
+DOMAIN,meta-ai-realtime.facebook.com
+DOMAIN,shortwave.facebook.com
+DOMAIN,ar-genai.graph.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN,ai.meta.com
+DOMAIN,aidemos.meta.com
+# Auth
+DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,ar.graph.meta.com
+DOMAIN,graph.facebook.com
+DOMAIN,b-graph.facebook.com
+DOMAIN,www.facebook.com
+# Meta AI / Llama
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,vibes.ai
+DOMAIN,developer.meta.com
+DOMAIN,ai.developer.meta.com
+DOMAIN,llama.developer.meta.com
+# Media CDN
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,cdninstagram.com

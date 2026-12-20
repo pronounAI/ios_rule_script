@@ -233,6 +233,12 @@ AGGREGATE_PARENTS = {"Cloud", "Assassin'sCreed"}
 # Categories that take the @@ exception rules from an AdGuard filter
 # instead of the blocking rules (whitelist placed before the parent).
 EXCEPTION_CATS = {"AdGuardSDNSFilter/Direct"}
+# Per-category self-description kept in the generated README preface.
+CATEGORY_NOTES = {
+    "MetaAI": "本分类为 metaai+museai 合并规则：Meta AI 与 Muse 两个服务的域名，"
+              "经 DNS 域名服务器、解析地址与公开规则表多方核对，"
+              "不含 facebook.com、meta.com 整域后缀，避免社交服务连坐。",
+}
 
 
 def cat_name(cat_id):
@@ -561,7 +567,7 @@ def write_if_changed(path, lines):
 def render_readme(cat, chinese, rules, sources, included, excluded, now,
                   client, files, cat_id=None):
     cat_id = cat_id or cat
-    title = chinese or cat
+    title = chinese if chinese and not chinese.startswith("#") else cat
     lines = [
         f"# {title}",
         "",
@@ -574,6 +580,10 @@ def render_readme(cat, chinese, rules, sources, included, excluded, now,
         "分流规则是互联网公共服务的域名和 IP 地址汇总，所有数据均收集自互联网公开信息，"
         "不代表我们支持或使用这些服务。请在符合当地法律法规的前提下使用。",
         "",
+    ]
+    if cat in CATEGORY_NOTES:
+        lines += [CATEGORY_NOTES[cat], ""]
+    lines += [
         "## 规则统计",
         "",
         f"最后更新时间：{now}",
