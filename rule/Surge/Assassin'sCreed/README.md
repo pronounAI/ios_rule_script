@@ -1,4 +1,4 @@
-# Assassin'sCreed
+# 前言
 
 ## 前言
 
@@ -8,11 +8,12 @@ Assassin'sCreed 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:06:43
+最后更新时间：2026-12-20 11:31:27
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| TOTAL | 0 |
+| IP-CIDR | 25 |
+| TOTAL | 25 |
 
 ## Surge
 
@@ -26,7 +27,16 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/As
 
 ## 子规则/排除规则
 
-当前分流规则，未包含其他子规则。
+当前分流规则已包含以下子规则，除非特殊需求否则不建议重复引用：
+
+| 子规则 |
+| ---- |
+| Assassin'sCreed/Assassin'sCreed-Odyssey |
+| Assassin'sCreed/Assassin'sCreed-Origins |
+| Assassin'sCreed/Assassin'sCreed-Odyssey |
+| Assassin'sCreed/Assassin'sCreed-Origins |
+| Assassin'sCreed/Assassin'sCreed-Odyssey |
+| Assassin'sCreed/Assassin'sCreed-Origins |
 
 ## 数据来源
 
