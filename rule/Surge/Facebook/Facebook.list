@@ -1,12 +1,16 @@
 # NAME: Facebook
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:25:35
-# DOMAIN-SUFFIX: 551
+# UPDATED: 2026-12-20 11:46:51
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 563
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 33
 # IP-ASN: 1
-# TOTAL: 587
+# TOTAL: 602
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,node.hatch.one
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com
@@ -22,6 +26,7 @@ DOMAIN-SUFFIX,askfacebook.org
 DOMAIN-SUFFIX,atdmt2.com
 DOMAIN-SUFFIX,atlasdmt.com
 DOMAIN-SUFFIX,atlasonepoint.com
+DOMAIN-SUFFIX,atmeta.com
 DOMAIN-SUFFIX,atscaleconference.com
 DOMAIN-SUFFIX,binoculus.com
 DOMAIN-SUFFIX,bookstagram.com
@@ -45,6 +50,8 @@ DOMAIN-SUFFIX,dlfacebook.com
 DOMAIN-SUFFIX,dotfacebook.com
 DOMAIN-SUFFIX,dotfacebook.net
 DOMAIN-SUFFIX,draftjs.org
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,ecto1usercontent.com
 DOMAIN-SUFFIX,expresswifi.com
 DOMAIN-SUFFIX,f8.com
 DOMAIN-SUFFIX,faacebok.com
@@ -396,6 +403,7 @@ DOMAIN-SUFFIX,hackerfacebook.com
 DOMAIN-SUFFIX,hackfacebook.com
 DOMAIN-SUFFIX,hackfacebookid.com
 DOMAIN-SUFFIX,hacklang.org
+DOMAIN-SUFFIX,hatch.club
 DOMAIN-SUFFIX,hhvm.com
 DOMAIN-SUFFIX,hifacebook.info
 DOMAIN-SUFFIX,howtohackfacebook-account.com
@@ -467,6 +475,8 @@ DOMAIN-SUFFIX,kingstagram.com
 DOMAIN-SUFFIX,klik.me
 DOMAIN-SUFFIX,liverail.com
 DOMAIN-SUFFIX,liverail.tv
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,lnstagram-help.com
 DOMAIN-SUFFIX,login-account.net
 DOMAIN-SUFFIX,m.me
@@ -476,12 +486,16 @@ DOMAIN-SUFFIX,mcrouter.net
 DOMAIN-SUFFIX,mcrouter.org
 DOMAIN-SUFFIX,messenger.com
 DOMAIN-SUFFIX,messengerdevelopers.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,metaaivm.com
 DOMAIN-SUFFIX,midentsolutions.com
 DOMAIN-SUFFIX,mobilefacebook.com
 DOMAIN-SUFFIX,moneywithfacebook.com
 DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
 DOMAIN-SUFFIX,myfbfans.com
 DOMAIN-SUFFIX,nbabot.net
 DOMAIN-SUFFIX,newsfeed.com
@@ -530,8 +544,10 @@ DOMAIN-SUFFIX,thefacebook.com
 DOMAIN-SUFFIX,thefacebook.net
 DOMAIN-SUFFIX,thefind.com
 DOMAIN-SUFFIX,theinstagramhack.com
+DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
 DOMAIN-SUFFIX,toplayerserver.com
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,viewpointsfromfacebook.com
 DOMAIN-SUFFIX,wa.me
 DOMAIN-SUFFIX,web-instagram.net

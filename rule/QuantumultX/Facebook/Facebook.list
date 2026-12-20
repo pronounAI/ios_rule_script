@@ -1,12 +1,16 @@
 # NAME: Facebook
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:25:35
-# HOST-SUFFIX: 551
+# UPDATED: 2026-12-20 11:46:51
+# HOST: 3
+# HOST-SUFFIX: 563
 # HOST-KEYWORD: 2
 # IP-CIDR: 33
 # IP-ASN: 1
-# TOTAL: 587
+# TOTAL: 602
+HOST,meta-ohttp-config-prod.fastly-edge.com,Facebook
+HOST,meta-ohttp-relay-prod.fastly-edge.com,Facebook
+HOST,node.hatch.one,Facebook
 HOST-SUFFIX,aboutfacebook.com,Facebook
 HOST-SUFFIX,accessfacebookfromschool.com,Facebook
 HOST-SUFFIX,accountkit.com,Facebook
@@ -22,6 +26,7 @@ HOST-SUFFIX,askfacebook.org,Facebook
 HOST-SUFFIX,atdmt2.com,Facebook
 HOST-SUFFIX,atlasdmt.com,Facebook
 HOST-SUFFIX,atlasonepoint.com,Facebook
+HOST-SUFFIX,atmeta.com,Facebook
 HOST-SUFFIX,atscaleconference.com,Facebook
 HOST-SUFFIX,binoculus.com,Facebook
 HOST-SUFFIX,bookstagram.com,Facebook
@@ -45,6 +50,8 @@ HOST-SUFFIX,dlfacebook.com,Facebook
 HOST-SUFFIX,dotfacebook.com,Facebook
 HOST-SUFFIX,dotfacebook.net,Facebook
 HOST-SUFFIX,draftjs.org,Facebook
+HOST-SUFFIX,ecto1.ai,Facebook
+HOST-SUFFIX,ecto1usercontent.com,Facebook
 HOST-SUFFIX,expresswifi.com,Facebook
 HOST-SUFFIX,f8.com,Facebook
 HOST-SUFFIX,faacebok.com,Facebook
@@ -396,6 +403,7 @@ HOST-SUFFIX,hackerfacebook.com,Facebook
 HOST-SUFFIX,hackfacebook.com,Facebook
 HOST-SUFFIX,hackfacebookid.com,Facebook
 HOST-SUFFIX,hacklang.org,Facebook
+HOST-SUFFIX,hatch.club,Facebook
 HOST-SUFFIX,hhvm.com,Facebook
 HOST-SUFFIX,hifacebook.info,Facebook
 HOST-SUFFIX,howtohackfacebook-account.com,Facebook
@@ -467,6 +475,8 @@ HOST-SUFFIX,kingstagram.com,Facebook
 HOST-SUFFIX,klik.me,Facebook
 HOST-SUFFIX,liverail.com,Facebook
 HOST-SUFFIX,liverail.tv,Facebook
+HOST-SUFFIX,llama.com,Facebook
+HOST-SUFFIX,llamameta.net,Facebook
 HOST-SUFFIX,lnstagram-help.com,Facebook
 HOST-SUFFIX,login-account.net,Facebook
 HOST-SUFFIX,m.me,Facebook
@@ -476,12 +486,16 @@ HOST-SUFFIX,mcrouter.net,Facebook
 HOST-SUFFIX,mcrouter.org,Facebook
 HOST-SUFFIX,messenger.com,Facebook
 HOST-SUFFIX,messengerdevelopers.com,Facebook
+HOST-SUFFIX,meta-agents-apps.workers.dev,Facebook
 HOST-SUFFIX,meta.ai,Facebook
 HOST-SUFFIX,meta.com,Facebook
+HOST-SUFFIX,metaaiusercontent.com,Facebook
+HOST-SUFFIX,metaaivm.com,Facebook
 HOST-SUFFIX,midentsolutions.com,Facebook
 HOST-SUFFIX,mobilefacebook.com,Facebook
 HOST-SUFFIX,moneywithfacebook.com,Facebook
 HOST-SUFFIX,muse.ai,Facebook
+HOST-SUFFIX,museai.com,Facebook
 HOST-SUFFIX,myfbfans.com,Facebook
 HOST-SUFFIX,nbabot.net,Facebook
 HOST-SUFFIX,newsfeed.com,Facebook
@@ -530,8 +544,10 @@ HOST-SUFFIX,thefacebook.com,Facebook
 HOST-SUFFIX,thefacebook.net,Facebook
 HOST-SUFFIX,thefind.com,Facebook
 HOST-SUFFIX,theinstagramhack.com,Facebook
+HOST-SUFFIX,threads.com,Facebook
 HOST-SUFFIX,threads.net,Facebook
 HOST-SUFFIX,toplayerserver.com,Facebook
+HOST-SUFFIX,vibes.ai,Facebook
 HOST-SUFFIX,viewpointsfromfacebook.com,Facebook
 HOST-SUFFIX,wa.me,Facebook
 HOST-SUFFIX,web-instagram.net,Facebook

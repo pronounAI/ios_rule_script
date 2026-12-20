@@ -1,13 +1,18 @@
 # NAME: Facebook
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:25:35
-# DOMAIN-SUFFIX: 551
+# UPDATED: 2026-12-20 11:46:51
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 563
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 33
 # IP-ASN: 1
-# TOTAL: 587
+# TOTAL: 602
 no_resolve: true
+domain_set:
+  - meta-ohttp-config-prod.fastly-edge.com
+  - meta-ohttp-relay-prod.fastly-edge.com
+  - node.hatch.one
 domain_suffix_set:
   - aboutfacebook.com
   - accessfacebookfromschool.com
@@ -24,6 +29,7 @@ domain_suffix_set:
   - atdmt2.com
   - atlasdmt.com
   - atlasonepoint.com
+  - atmeta.com
   - atscaleconference.com
   - binoculus.com
   - bookstagram.com
@@ -47,6 +53,8 @@ domain_suffix_set:
   - dotfacebook.com
   - dotfacebook.net
   - draftjs.org
+  - ecto1.ai
+  - ecto1usercontent.com
   - expresswifi.com
   - f8.com
   - faacebok.com
@@ -398,6 +406,7 @@ domain_suffix_set:
   - hackfacebook.com
   - hackfacebookid.com
   - hacklang.org
+  - hatch.club
   - hhvm.com
   - hifacebook.info
   - howtohackfacebook-account.com
@@ -469,6 +478,8 @@ domain_suffix_set:
   - klik.me
   - liverail.com
   - liverail.tv
+  - llama.com
+  - llamameta.net
   - lnstagram-help.com
   - login-account.net
   - m.me
@@ -478,12 +489,16 @@ domain_suffix_set:
   - mcrouter.org
   - messenger.com
   - messengerdevelopers.com
+  - meta-agents-apps.workers.dev
   - meta.ai
   - meta.com
+  - metaaiusercontent.com
+  - metaaivm.com
   - midentsolutions.com
   - mobilefacebook.com
   - moneywithfacebook.com
   - muse.ai
+  - museai.com
   - myfbfans.com
   - nbabot.net
   - newsfeed.com
@@ -532,8 +547,10 @@ domain_suffix_set:
   - thefacebook.net
   - thefind.com
   - theinstagramhack.com
+  - threads.com
   - threads.net
   - toplayerserver.com
+  - vibes.ai
   - viewpointsfromfacebook.com
   - wa.me
   - web-instagram.net
