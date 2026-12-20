@@ -1,16 +1,20 @@
 # NAME: Game
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 5
-# HOST-SUFFIX: 546
+# UPDATED: 2026-12-20 16:17:39
+# HOST: 9
+# HOST-SUFFIX: 549
 # HOST-KEYWORD: 4
 # IP-CIDR: 57
-# TOTAL: 612
+# TOTAL: 619
+HOST,a4e8s8k3.map2.ssl.hwcdn.net,Game
 HOST,eaasserts-a.akamaihd.net,Game
 HOST,gog-cdn-lumen.secure2.footprint.net,Game
 HOST,lv.queniujq.cn,Game
 HOST,originasserts.akamaized.net,Game
+HOST,steamcloudsweden.blob.core.windows.net,Game
+HOST,steamcommunity-a.akamaihd.net.edgesuite.net,Game
+HOST,steamugcquincy.blob.core.windows.net,Game
 HOST,xz.pphimalayanrt.com,Game
 HOST-SUFFIX,100classicbooks.com,Game
 HOST-SUFFIX,ac-pocketcamp.com,Game
@@ -82,6 +86,7 @@ HOST-SUFFIX,commandandconquer.com,Game
 HOST-SUFFIX,conquerwithcharacter.com,Game
 HOST-SUFFIX,convrgencegame.com,Game
 HOST-SUFFIX,crysis.jp,Game
+HOST-SUFFIX,csgo.com.cn,Game
 HOST-SUFFIX,csgo.wmsj.cn,Game
 HOST-SUFFIX,daoc.net,Game
 HOST-SUFFIX,darkageofcamelot.com,Game
@@ -283,6 +288,7 @@ HOST-SUFFIX,needforspeedtakedown.com,Game
 HOST-SUFFIX,needforspeedtherun.com,Game
 HOST-SUFFIX,needforspeedtimeattack.com,Game
 HOST-SUFFIX,needforspeedundergroundeast.com,Game
+HOST-SUFFIX,nentindo.net,Game
 HOST-SUFFIX,newsupermariobrosu.com,Game
 HOST-SUFFIX,nfsworld.com,Game
 HOST-SUFFIX,nintendo-europe-sales.com,Game
@@ -356,6 +362,7 @@ HOST-SUFFIX,pokedex3d.com,Game
 HOST-SUFFIX,pokemon-moon.com,Game
 HOST-SUFFIX,pokemon-sun.com,Game
 HOST-SUFFIX,pokemon-sunmoon.com,Game
+HOST-SUFFIX,pokemon-unitepgame.com,Game
 HOST-SUFFIX,pokemon.com,Game
 HOST-SUFFIX,pokemonbank.com,Game
 HOST-SUFFIX,pokemonblackwhite.com,Game

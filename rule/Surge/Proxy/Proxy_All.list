@@ -1,14 +1,14 @@
 # NAME: Proxy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 7385
+# DOMAIN-SUFFIX: 7377
 # DOMAIN-KEYWORD: 32
 # IP-CIDR: 90
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 7533
+# TOTAL: 7525
 DOMAIN,api.groq.com
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
@@ -1114,8 +1114,6 @@ DOMAIN-SUFFIX,chaoex.com
 DOMAIN-SUFFIX,chaos.social
 DOMAIN-SUFFIX,chapm25.com
 DOMAIN-SUFFIX,character.ai
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,chatnook.com
 DOMAIN-SUFFIX,chatpdf.com
 DOMAIN-SUFFIX,chaturbate.com
@@ -1262,11 +1260,6 @@ DOMAIN-SUFFIX,cl.ly
 DOMAIN-SUFFIX,clarionproject.org
 DOMAIN-SUFFIX,clashyun.com
 DOMAIN-SUFFIX,classicalguitarblog.net
-DOMAIN-SUFFIX,clau.de
-DOMAIN-SUFFIX,claude.app
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudemcpcontent.com
-DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clb.org.hk
 DOMAIN-SUFFIX,cleansite.biz
 DOMAIN-SUFFIX,cleansite.info
@@ -1403,7 +1396,6 @@ DOMAIN-SUFFIX,creativelab5.com
 DOMAIN-SUFFIX,crisp.chat
 DOMAIN-SUFFIX,cristyli.com
 DOMAIN-SUFFIX,crittercism.com
-DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,crocotube.com
 DOMAIN-SUFFIX,crossfire.co.kr
 DOMAIN-SUFFIX,crossthewall.net

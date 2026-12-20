@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115438
+# DOMAIN-SUFFIX: 115440
 # DOMAIN-KEYWORD: 249
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8290
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134093
+# TOTAL: 134095
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -49564,6 +49564,7 @@ domain_suffix_set:
   - huashen-group.com
   - huashen6.com
   - huasheng-automation.com
+  - huasheng.cn
   - huasheng100.com
   - huashengchn.com
   - huashengdaili.com
@@ -95675,6 +95676,7 @@ domain_suffix_set:
   - updeals.com
   - updf.com
   - updownstream.xyz
+  - updream.cn
   - updrv.com
   - upe.net
   - upeaoktc.com

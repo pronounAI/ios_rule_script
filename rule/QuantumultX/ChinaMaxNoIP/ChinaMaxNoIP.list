@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # HOST: 502
-# HOST-SUFFIX: 115438
+# HOST-SUFFIX: 115440
 # HOST-KEYWORD: 249
 # HOST-WILDCARD: 1
 # IP-CIDR: 8290
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134093
+# TOTAL: 134095
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoIP
 HOST,14033.live.streamtheworld.com,ChinaMaxNoIP
 HOST,156zy.suyunbo.tv,ChinaMaxNoIP
@@ -49561,6 +49561,7 @@ HOST-SUFFIX,huashen-edu.com,ChinaMaxNoIP
 HOST-SUFFIX,huashen-group.com,ChinaMaxNoIP
 HOST-SUFFIX,huashen6.com,ChinaMaxNoIP
 HOST-SUFFIX,huasheng-automation.com,ChinaMaxNoIP
+HOST-SUFFIX,huasheng.cn,ChinaMaxNoIP
 HOST-SUFFIX,huasheng100.com,ChinaMaxNoIP
 HOST-SUFFIX,huashengchn.com,ChinaMaxNoIP
 HOST-SUFFIX,huashengdaili.com,ChinaMaxNoIP
@@ -95672,6 +95673,7 @@ HOST-SUFFIX,update8.com,ChinaMaxNoIP
 HOST-SUFFIX,updeals.com,ChinaMaxNoIP
 HOST-SUFFIX,updf.com,ChinaMaxNoIP
 HOST-SUFFIX,updownstream.xyz,ChinaMaxNoIP
+HOST-SUFFIX,updream.cn,ChinaMaxNoIP
 HOST-SUFFIX,updrv.com,ChinaMaxNoIP
 HOST-SUFFIX,upe.net,ChinaMaxNoIP
 HOST-SUFFIX,upeaoktc.com,ChinaMaxNoIP

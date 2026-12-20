@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 46305
-# TOTAL: 46305
+# UPDATED: 2026-12-20 16:17:39
+# DOMAIN-SUFFIX: 46306
+# TOTAL: 46306
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -12450,6 +12450,7 @@ DOMAIN-SUFFIX,doublestat.info
 DOMAIN-SUFFIX,douyucdn.cn
 DOMAIN-SUFFIX,downeconomywp.advancedtech.com
 DOMAIN-SUFFIX,download-staging.planify.io
+DOMAIN-SUFFIX,download.amd.com
 DOMAIN-SUFFIX,download.backpackergame.com
 DOMAIN-SUFFIX,download.bonnti.com
 DOMAIN-SUFFIX,download.coinseed.co

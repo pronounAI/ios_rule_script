@@ -1,14 +1,14 @@
 # NAME: ProxyLite
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 11
-# DOMAIN-SUFFIX: 752
+# DOMAIN-SUFFIX: 749
 # DOMAIN-KEYWORD: 24
 # IP-CIDR: 88
 # IP-CIDR6: 4
 # USER-AGENT: 6
-# TOTAL: 885
+# TOTAL: 882
 DOMAIN,api.groq.com
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
@@ -121,9 +121,6 @@ DOMAIN-SUFFIX,chaturbate.com
 DOMAIN-SUFFIX,chinadigitaltimes.net
 DOMAIN-SUFFIX,chinatimes.com
 DOMAIN-SUFFIX,cl.ly
-DOMAIN-SUFFIX,clau.de
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clien.net
 DOMAIN-SUFFIX,cloud.cupronickel.goog
 DOMAIN-SUFFIX,cloudcone.com

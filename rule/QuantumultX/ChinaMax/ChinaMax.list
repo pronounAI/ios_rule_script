@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # HOST: 395
-# HOST-SUFFIX: 113694
+# HOST-SUFFIX: 113676
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8290
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132240
+# TOTAL: 132222
 HOST,1-fss24-s0.streamhoster.com,ChinaMax
 HOST,156zy.suyunbo.tv,ChinaMax
 HOST,1hdru-hls-otcnet.cdnvideo.ru,ChinaMax
@@ -13800,25 +13800,6 @@ HOST-SUFFIX,ayzzxx.com,ChinaMax
 HOST-SUFFIX,az009.com,ChinaMax
 HOST-SUFFIX,azad.asia,ChinaMax
 HOST-SUFFIX,azbq.org,ChinaMax
-HOST-SUFFIX,azchcdna.com,ChinaMax
-HOST-SUFFIX,azchcdnb.com,ChinaMax
-HOST-SUFFIX,azchcdnc.com,ChinaMax
-HOST-SUFFIX,azchcdnd.com,ChinaMax
-HOST-SUFFIX,azchcdne.com,ChinaMax
-HOST-SUFFIX,azchcdnf.com,ChinaMax
-HOST-SUFFIX,azchcdng.com,ChinaMax
-HOST-SUFFIX,azchcdnh.com,ChinaMax
-HOST-SUFFIX,azchcdni.com,ChinaMax
-HOST-SUFFIX,azchcdnj.com,ChinaMax
-HOST-SUFFIX,azchcdnk.com,ChinaMax
-HOST-SUFFIX,azchcdnl.com,ChinaMax
-HOST-SUFFIX,azchcdnm.com,ChinaMax
-HOST-SUFFIX,azchcdnn.com,ChinaMax
-HOST-SUFFIX,azchcdno.com,ChinaMax
-HOST-SUFFIX,azchcdnp.com,ChinaMax
-HOST-SUFFIX,azchcdnq.com,ChinaMax
-HOST-SUFFIX,azchcdnr.com,ChinaMax
-HOST-SUFFIX,azchcdns.com,ChinaMax
 HOST-SUFFIX,azetac.com,ChinaMax
 HOST-SUFFIX,azf010.com,ChinaMax
 HOST-SUFFIX,azhai.de,ChinaMax
@@ -26513,7 +26494,6 @@ HOST-SUFFIX,csgjhzzx.com,ChinaMax
 HOST-SUFFIX,csgjjt.com,ChinaMax
 HOST-SUFFIX,csgkjt.com,ChinaMax
 HOST-SUFFIX,csgky.net,ChinaMax
-HOST-SUFFIX,csgo.com.cn,ChinaMax
 HOST-SUFFIX,csgo2.wiki,ChinaMax
 HOST-SUFFIX,csgocn.net,ChinaMax
 HOST-SUFFIX,csgongshui.com,ChinaMax
@@ -48685,6 +48665,7 @@ HOST-SUFFIX,huashen-edu.com,ChinaMax
 HOST-SUFFIX,huashen-group.com,ChinaMax
 HOST-SUFFIX,huashen6.com,ChinaMax
 HOST-SUFFIX,huasheng-automation.com,ChinaMax
+HOST-SUFFIX,huasheng.cn,ChinaMax
 HOST-SUFFIX,huasheng100.com,ChinaMax
 HOST-SUFFIX,huashengchn.com,ChinaMax
 HOST-SUFFIX,huashengdaili.com,ChinaMax
@@ -94092,6 +94073,7 @@ HOST-SUFFIX,update8.com,ChinaMax
 HOST-SUFFIX,updeals.com,ChinaMax
 HOST-SUFFIX,updf.com,ChinaMax
 HOST-SUFFIX,updownstream.xyz,ChinaMax
+HOST-SUFFIX,updream.cn,ChinaMax
 HOST-SUFFIX,updrv.com,ChinaMax
 HOST-SUFFIX,upe.net,ChinaMax
 HOST-SUFFIX,upeaoktc.com,ChinaMax

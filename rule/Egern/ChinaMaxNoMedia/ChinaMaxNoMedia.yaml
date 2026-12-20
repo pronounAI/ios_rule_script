@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115208
+# DOMAIN-SUFFIX: 115205
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8300
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133841
+# TOTAL: 133838
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -16505,7 +16505,6 @@ domain_suffix_set:
   - bilibilihelper.com
   - bilibiliq.com
   - bilibilitoy.com
-  - bilicomic.com
   - biligx.com
   - bilimanga.net
   - bilinl.com
@@ -66358,7 +66357,6 @@ domain_suffix_set:
   - maodou.com
   - maodouapp.com
   - maodouketang.com
-  - maoer.com
   - maoflag.net
   - maogang.com
   - maogepingbeauty.com
@@ -68236,7 +68234,6 @@ domain_suffix_set:
   - misrm.com
   - misrm.com.cn
   - misrm.net
-  - missevan.com
   - missfresh.net
   - misshachina.com
   - misshcl.com

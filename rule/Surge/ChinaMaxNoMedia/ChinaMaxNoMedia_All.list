@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115208
+# DOMAIN-SUFFIX: 115205
 # DOMAIN-KEYWORD: 247
 # IP-CIDR: 8300
 # IP-CIDR6: 4284
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133854
+# TOTAL: 133851
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -16502,7 +16502,6 @@ DOMAIN-SUFFIX,bilibili996.com
 DOMAIN-SUFFIX,bilibilihelper.com
 DOMAIN-SUFFIX,bilibiliq.com
 DOMAIN-SUFFIX,bilibilitoy.com
-DOMAIN-SUFFIX,bilicomic.com
 DOMAIN-SUFFIX,biligx.com
 DOMAIN-SUFFIX,bilimanga.net
 DOMAIN-SUFFIX,bilinl.com
@@ -66355,7 +66354,6 @@ DOMAIN-SUFFIX,maobugames.com
 DOMAIN-SUFFIX,maodou.com
 DOMAIN-SUFFIX,maodouapp.com
 DOMAIN-SUFFIX,maodouketang.com
-DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,maoflag.net
 DOMAIN-SUFFIX,maogang.com
 DOMAIN-SUFFIX,maogepingbeauty.com
@@ -68233,7 +68231,6 @@ DOMAIN-SUFFIX,misrm.cn
 DOMAIN-SUFFIX,misrm.com
 DOMAIN-SUFFIX,misrm.com.cn
 DOMAIN-SUFFIX,misrm.net
-DOMAIN-SUFFIX,missevan.com
 DOMAIN-SUFFIX,missfresh.net
 DOMAIN-SUFFIX,misshachina.com
 DOMAIN-SUFFIX,misshcl.com

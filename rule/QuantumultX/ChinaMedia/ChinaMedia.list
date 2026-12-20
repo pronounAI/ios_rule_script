@@ -1,14 +1,14 @@
 # NAME: ChinaMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # HOST: 67
-# HOST-SUFFIX: 259
+# HOST-SUFFIX: 264
 # HOST-KEYWORD: 2
 # IP-CIDR: 55
 # IP6-CIDR: 29
 # USER-AGENT: 36
-# TOTAL: 448
+# TOTAL: 453
 HOST,00713915daab0be43def5c338c02c80b.dlied1.cdntips.net,ChinaMedia
 HOST,0gr4uqmtt8y41hcjsgrzdrc31.ourdvsss.com,ChinaMedia
 HOST,0gr4uqmtt8y41hcjsgrzdrc3s.ourdvsss.com,ChinaMedia
@@ -136,6 +136,7 @@ HOST-SUFFIX,bilicdn2.com,ChinaMedia
 HOST-SUFFIX,bilicdn3.com,ChinaMedia
 HOST-SUFFIX,bilicdn4.com,ChinaMedia
 HOST-SUFFIX,bilicdn5.com,ChinaMedia
+HOST-SUFFIX,bilicomic.com,ChinaMedia
 HOST-SUFFIX,bilicomics.com,ChinaMedia
 HOST-SUFFIX,biligame.cn,ChinaMedia
 HOST-SUFFIX,biligame.co,ChinaMedia
@@ -202,6 +203,7 @@ HOST-SUFFIX,hdslb.net,ChinaMedia
 HOST-SUFFIX,hdslb.org,ChinaMedia
 HOST-SUFFIX,hifuntv.com,ChinaMedia
 HOST-SUFFIX,hitv.com,ChinaMedia
+HOST-SUFFIX,huasheng.cn,ChinaMedia
 HOST-SUFFIX,hunaniptv.com,ChinaMedia
 HOST-SUFFIX,hunantv.com,ChinaMedia
 HOST-SUFFIX,i.qq.com,ChinaMedia
@@ -236,12 +238,14 @@ HOST-SUFFIX,le.com,ChinaMedia
 HOST-SUFFIX,letv.com,ChinaMedia
 HOST-SUFFIX,livechina.cn,ChinaMedia
 HOST-SUFFIX,livechina.com,ChinaMedia
+HOST-SUFFIX,maoer.com,ChinaMedia
 HOST-SUFFIX,maoercdn.com,ChinaMedia
 HOST-SUFFIX,mcbbs.net,ChinaMedia
 HOST-SUFFIX,mgtv.com,ChinaMedia
 HOST-SUFFIX,migu.cn,ChinaMedia
 HOST-SUFFIX,miguvideo.com,ChinaMedia
 HOST-SUFFIX,mincdn.com,ChinaMedia
+HOST-SUFFIX,missevan.com,ChinaMedia
 HOST-SUFFIX,mmstat.com,ChinaMedia
 HOST-SUFFIX,music.126.net,ChinaMedia
 HOST-SUFFIX,music.163.com,ChinaMedia
@@ -289,6 +293,7 @@ HOST-SUFFIX,tudou.com,ChinaMedia
 HOST-SUFFIX,tvcc.cn,ChinaMedia
 HOST-SUFFIX,tvcc.com.cn,ChinaMedia
 HOST-SUFFIX,ukoo.com.cn,ChinaMedia
+HOST-SUFFIX,updream.cn,ChinaMedia
 HOST-SUFFIX,upos-bstar-mirrorakam.akamaized.net,ChinaMedia
 HOST-SUFFIX,upos-bstar1-mirrorakam.akamaized.net,ChinaMedia
 HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,ChinaMedia

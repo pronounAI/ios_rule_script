@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 46305
-# TOTAL: 46305
+# UPDATED: 2026-12-20 16:17:39
+# DOMAIN-SUFFIX: 46306
+# TOTAL: 46306
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -12451,6 +12451,7 @@ domain_suffix_set:
   - douyucdn.cn
   - downeconomywp.advancedtech.com
   - download-staging.planify.io
+  - download.amd.com
   - download.backpackergame.com
   - download.bonnti.com
   - download.coinseed.co

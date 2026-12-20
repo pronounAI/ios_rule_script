@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 395
-# DOMAIN-SUFFIX: 113694
+# DOMAIN-SUFFIX: 113676
 # DOMAIN-KEYWORD: 247
 # IP-CIDR: 8290
 # IP-CIDR6: 4313
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132253
+# TOTAL: 132235
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,156zy.suyunbo.tv
 DOMAIN,1hdru-hls-otcnet.cdnvideo.ru
@@ -13800,25 +13800,6 @@ DOMAIN-SUFFIX,ayzzxx.com
 DOMAIN-SUFFIX,az009.com
 DOMAIN-SUFFIX,azad.asia
 DOMAIN-SUFFIX,azbq.org
-DOMAIN-SUFFIX,azchcdna.com
-DOMAIN-SUFFIX,azchcdnb.com
-DOMAIN-SUFFIX,azchcdnc.com
-DOMAIN-SUFFIX,azchcdnd.com
-DOMAIN-SUFFIX,azchcdne.com
-DOMAIN-SUFFIX,azchcdnf.com
-DOMAIN-SUFFIX,azchcdng.com
-DOMAIN-SUFFIX,azchcdnh.com
-DOMAIN-SUFFIX,azchcdni.com
-DOMAIN-SUFFIX,azchcdnj.com
-DOMAIN-SUFFIX,azchcdnk.com
-DOMAIN-SUFFIX,azchcdnl.com
-DOMAIN-SUFFIX,azchcdnm.com
-DOMAIN-SUFFIX,azchcdnn.com
-DOMAIN-SUFFIX,azchcdno.com
-DOMAIN-SUFFIX,azchcdnp.com
-DOMAIN-SUFFIX,azchcdnq.com
-DOMAIN-SUFFIX,azchcdnr.com
-DOMAIN-SUFFIX,azchcdns.com
 DOMAIN-SUFFIX,azetac.com
 DOMAIN-SUFFIX,azf010.com
 DOMAIN-SUFFIX,azhai.de
@@ -26513,7 +26494,6 @@ DOMAIN-SUFFIX,csgjhzzx.com
 DOMAIN-SUFFIX,csgjjt.com
 DOMAIN-SUFFIX,csgkjt.com
 DOMAIN-SUFFIX,csgky.net
-DOMAIN-SUFFIX,csgo.com.cn
 DOMAIN-SUFFIX,csgo2.wiki
 DOMAIN-SUFFIX,csgocn.net
 DOMAIN-SUFFIX,csgongshui.com
@@ -48685,6 +48665,7 @@ DOMAIN-SUFFIX,huashen-edu.com
 DOMAIN-SUFFIX,huashen-group.com
 DOMAIN-SUFFIX,huashen6.com
 DOMAIN-SUFFIX,huasheng-automation.com
+DOMAIN-SUFFIX,huasheng.cn
 DOMAIN-SUFFIX,huasheng100.com
 DOMAIN-SUFFIX,huashengchn.com
 DOMAIN-SUFFIX,huashengdaili.com
@@ -94092,6 +94073,7 @@ DOMAIN-SUFFIX,update8.com
 DOMAIN-SUFFIX,updeals.com
 DOMAIN-SUFFIX,updf.com
 DOMAIN-SUFFIX,updownstream.xyz
+DOMAIN-SUFFIX,updream.cn
 DOMAIN-SUFFIX,updrv.com
 DOMAIN-SUFFIX,upe.net
 DOMAIN-SUFFIX,upeaoktc.com

@@ -1,8 +1,8 @@
 # NAME: GlobalMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST: 30
+# UPDATED: 2026-12-20 16:17:39
+# HOST: 31
 # HOST-SUFFIX: 1258
 # HOST-KEYWORD: 29
 # HOST-WILDCARD: 10
@@ -10,7 +10,7 @@
 # IP6-CIDR: 6
 # USER-AGENT: 69
 # URL-REGEX: 1
-# TOTAL: 2321
+# TOTAL: 2322
 HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv,GlobalMedia
 HOST,api.okzy.tv,GlobalMedia
 HOST,apm-misaka.biliapi.net,GlobalMedia
@@ -41,6 +41,7 @@ HOST,play-edge.itunes.apple.com,GlobalMedia
 HOST,rpg.pic-imges.com,GlobalMedia
 HOST,rthklive2-lh.akamaihd.net,GlobalMedia
 HOST,uts-api.itunes.apple.com,GlobalMedia
+HOST,yt3.googleusercontent.com,GlobalMedia
 HOST-SUFFIX,112263.com,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.au,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.br,GlobalMedia

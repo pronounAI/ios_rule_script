@@ -1,4 +1,4 @@
-# ## 前言
+# 前言
 
 ## 前言
 
@@ -8,7 +8,7 @@ Assassin'sCreed 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 16:17:39
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -30,6 +30,8 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Egern/As
 
 | 子规则 |
 | ---- |
+| Assassin'sCreed/Assassin'sCreed-Odyssey |
+| Assassin'sCreed/Assassin'sCreed-Origins |
 | Assassin'sCreed/Assassin'sCreed-Odyssey |
 | Assassin'sCreed/Assassin'sCreed-Origins |
 | Assassin'sCreed/Assassin'sCreed-Odyssey |

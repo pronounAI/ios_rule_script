@@ -1,18 +1,22 @@
 # NAME: Game
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 546
+# UPDATED: 2026-12-20 16:17:39
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 549
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 57
-# TOTAL: 612
+# TOTAL: 619
 no_resolve: true
 domain_set:
+  - a4e8s8k3.map2.ssl.hwcdn.net
   - eaasserts-a.akamaihd.net
   - gog-cdn-lumen.secure2.footprint.net
   - lv.queniujq.cn
   - originasserts.akamaized.net
+  - steamcloudsweden.blob.core.windows.net
+  - steamcommunity-a.akamaihd.net.edgesuite.net
+  - steamugcquincy.blob.core.windows.net
   - xz.pphimalayanrt.com
 domain_suffix_set:
   - 100classicbooks.com
@@ -85,6 +89,7 @@ domain_suffix_set:
   - conquerwithcharacter.com
   - convrgencegame.com
   - crysis.jp
+  - csgo.com.cn
   - csgo.wmsj.cn
   - daoc.net
   - darkageofcamelot.com
@@ -286,6 +291,7 @@ domain_suffix_set:
   - needforspeedtherun.com
   - needforspeedtimeattack.com
   - needforspeedundergroundeast.com
+  - nentindo.net
   - newsupermariobrosu.com
   - nfsworld.com
   - nintendo-europe-sales.com
@@ -359,6 +365,7 @@ domain_suffix_set:
   - pokemon-moon.com
   - pokemon-sun.com
   - pokemon-sunmoon.com
+  - pokemon-unitepgame.com
   - pokemon.com
   - pokemonbank.com
   - pokemonblackwhite.com

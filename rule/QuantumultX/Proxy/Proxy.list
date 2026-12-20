@@ -1,14 +1,14 @@
 # NAME: Proxy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # HOST: 14
-# HOST-SUFFIX: 7385
+# HOST-SUFFIX: 7377
 # HOST-KEYWORD: 32
 # IP-CIDR: 90
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 7533
+# TOTAL: 7525
 HOST,api.groq.com,Proxy
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
@@ -1114,8 +1114,6 @@ HOST-SUFFIX,chaoex.com,Proxy
 HOST-SUFFIX,chaos.social,Proxy
 HOST-SUFFIX,chapm25.com,Proxy
 HOST-SUFFIX,character.ai,Proxy
-HOST-SUFFIX,chat.com,Proxy
-HOST-SUFFIX,chatgpt.site,Proxy
 HOST-SUFFIX,chatnook.com,Proxy
 HOST-SUFFIX,chatpdf.com,Proxy
 HOST-SUFFIX,chaturbate.com,Proxy
@@ -1262,11 +1260,6 @@ HOST-SUFFIX,cl.ly,Proxy
 HOST-SUFFIX,clarionproject.org,Proxy
 HOST-SUFFIX,clashyun.com,Proxy
 HOST-SUFFIX,classicalguitarblog.net,Proxy
-HOST-SUFFIX,clau.de,Proxy
-HOST-SUFFIX,claude.app,Proxy
-HOST-SUFFIX,claude.com,Proxy
-HOST-SUFFIX,claudemcpcontent.com,Proxy
-HOST-SUFFIX,claudeusercontent.com,Proxy
 HOST-SUFFIX,clb.org.hk,Proxy
 HOST-SUFFIX,cleansite.biz,Proxy
 HOST-SUFFIX,cleansite.info,Proxy
@@ -1403,7 +1396,6 @@ HOST-SUFFIX,creativelab5.com,Proxy
 HOST-SUFFIX,crisp.chat,Proxy
 HOST-SUFFIX,cristyli.com,Proxy
 HOST-SUFFIX,crittercism.com,Proxy
-HOST-SUFFIX,crixet.com,Proxy
 HOST-SUFFIX,crocotube.com,Proxy
 HOST-SUFFIX,crossfire.co.kr,Proxy
 HOST-SUFFIX,crossthewall.net,Proxy

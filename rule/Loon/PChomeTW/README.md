@@ -1,4 +1,4 @@
-# Online 網路家庭
+# 網路家庭
 
 ## 前言
 
@@ -8,7 +8,7 @@ PChomeTW 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 11:36:26
+最后更新时间：2026-12-20 16:17:39
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/PCh
 
 ## 数据来源
 
-《Online 網路家庭》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《網路家庭》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PChome.list
 

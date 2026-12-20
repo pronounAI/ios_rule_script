@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # HOST: 502
-# HOST-SUFFIX: 115208
+# HOST-SUFFIX: 115205
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8300
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133841
+# TOTAL: 133838
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -16502,7 +16502,6 @@ HOST-SUFFIX,bilibili996.com,ChinaMaxNoMedia
 HOST-SUFFIX,bilibilihelper.com,ChinaMaxNoMedia
 HOST-SUFFIX,bilibiliq.com,ChinaMaxNoMedia
 HOST-SUFFIX,bilibilitoy.com,ChinaMaxNoMedia
-HOST-SUFFIX,bilicomic.com,ChinaMaxNoMedia
 HOST-SUFFIX,biligx.com,ChinaMaxNoMedia
 HOST-SUFFIX,bilimanga.net,ChinaMaxNoMedia
 HOST-SUFFIX,bilinl.com,ChinaMaxNoMedia
@@ -66355,7 +66354,6 @@ HOST-SUFFIX,maobugames.com,ChinaMaxNoMedia
 HOST-SUFFIX,maodou.com,ChinaMaxNoMedia
 HOST-SUFFIX,maodouapp.com,ChinaMaxNoMedia
 HOST-SUFFIX,maodouketang.com,ChinaMaxNoMedia
-HOST-SUFFIX,maoer.com,ChinaMaxNoMedia
 HOST-SUFFIX,maoflag.net,ChinaMaxNoMedia
 HOST-SUFFIX,maogang.com,ChinaMaxNoMedia
 HOST-SUFFIX,maogepingbeauty.com,ChinaMaxNoMedia
@@ -68233,7 +68231,6 @@ HOST-SUFFIX,misrm.cn,ChinaMaxNoMedia
 HOST-SUFFIX,misrm.com,ChinaMaxNoMedia
 HOST-SUFFIX,misrm.com.cn,ChinaMaxNoMedia
 HOST-SUFFIX,misrm.net,ChinaMaxNoMedia
-HOST-SUFFIX,missevan.com,ChinaMaxNoMedia
 HOST-SUFFIX,missfresh.net,ChinaMaxNoMedia
 HOST-SUFFIX,misshachina.com,ChinaMaxNoMedia
 HOST-SUFFIX,misshcl.com,ChinaMaxNoMedia

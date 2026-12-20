@@ -1,14 +1,14 @@
 # NAME: ChinaMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-20 16:17:39
 # DOMAIN: 67
-# DOMAIN-SUFFIX: 259
+# DOMAIN-SUFFIX: 264
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 55
 # IP-CIDR6: 29
 # USER-AGENT: 36
-# TOTAL: 448
+# TOTAL: 453
 no_resolve: true
 domain_set:
   - 00713915daab0be43def5c338c02c80b.dlied1.cdntips.net
@@ -139,6 +139,7 @@ domain_suffix_set:
   - bilicdn3.com
   - bilicdn4.com
   - bilicdn5.com
+  - bilicomic.com
   - bilicomics.com
   - biligame.cn
   - biligame.co
@@ -205,6 +206,7 @@ domain_suffix_set:
   - hdslb.org
   - hifuntv.com
   - hitv.com
+  - huasheng.cn
   - hunaniptv.com
   - hunantv.com
   - i.qq.com
@@ -239,12 +241,14 @@ domain_suffix_set:
   - letv.com
   - livechina.cn
   - livechina.com
+  - maoer.com
   - maoercdn.com
   - mcbbs.net
   - mgtv.com
   - migu.cn
   - miguvideo.com
   - mincdn.com
+  - missevan.com
   - mmstat.com
   - music.126.net
   - music.163.com
@@ -292,6 +296,7 @@ domain_suffix_set:
   - tvcc.cn
   - tvcc.com.cn
   - ukoo.com.cn
+  - updream.cn
   - upos-bstar-mirrorakam.akamaized.net
   - upos-bstar1-mirrorakam.akamaized.net
   - upos-hz-mirrorakam.akamaized.net
