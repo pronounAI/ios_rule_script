@@ -228,11 +228,48 @@ def read_text(path):
         return f.read()
 
 
+# Parents with no rules of their own aggregate their nested subcategories.
+AGGREGATE_PARENTS = {"Cloud", "Assassin'sCreed"}
+# Categories that take the @@ exception rules from an AdGuard filter
+# instead of the blocking rules (whitelist placed before the parent).
+EXCEPTION_CATS = {"AdGuardSDNSFilter/Direct"}
+
+
+def cat_name(cat_id):
+    return cat_id.rsplit("/", 1)[-1]
+
+
 def category_names():
+    """Top-level categories plus nested subcategories (Parent/Sub)."""
     base = os.path.join(ROOT, "rule", "Surge")
-    return sorted(
-        d for d in os.listdir(base) if os.path.isdir(os.path.join(base, d))
-    )
+    ids = []
+    for entry in sorted(os.listdir(base)):
+        path = os.path.join(base, entry)
+        if not os.path.isdir(path):
+            continue
+        ids.append(entry)
+        for sub in sorted(os.listdir(path)):
+            sub_path = os.path.join(path, sub)
+            if os.path.isdir(sub_path) and (
+                os.path.isfile(os.path.join(sub_path, f"{sub}.list"))
+                or os.path.isfile(os.path.join(sub_path, "README.md"))
+            ):
+                ids.append(f"{entry}/{sub}")
+    return ids
+
+
+def parse_adguard_exceptions(text):
+    rules = set()
+    for line in text.splitlines():
+        line = line.strip()
+        m = re.match(r"^@@\|\|(\*\.)?([A-Za-z0-9.-]+)\^", line)
+        if not m:
+            continue
+        domain = m.group(2).lower().strip(".")
+        if not valid_domain(domain):
+            continue
+        rules.add(("DOMAIN-SUFFIX" if m.group(1) else "DOMAIN", domain))
+    return rules
 
 
 def parse_readme(cat):
@@ -271,11 +308,12 @@ def parse_readme(cat):
 
 def legacy_rules(cat):
     """Canonical rules from the files currently in the repo."""
+    name = cat_name(cat)
     rules = set()
     surge = os.path.join(ROOT, "rule", "Surge", cat)
-    all_file = os.path.join(surge, f"{cat}_All.list")
-    main_file = os.path.join(surge, f"{cat}.list")
-    domain_file = os.path.join(surge, f"{cat}_Domain.list")
+    all_file = os.path.join(surge, f"{name}_All.list")
+    main_file = os.path.join(surge, f"{name}.list")
+    domain_file = os.path.join(surge, f"{name}_Domain.list")
     if os.path.isfile(all_file):
         rules |= parse_text(read_text(all_file))
     elif os.path.isfile(main_file):
@@ -284,10 +322,10 @@ def legacy_rules(cat):
             rules |= parse_domainset(read_text(domain_file))
     # QuantumultX keeps HOST-WILDCARD, Loon keeps GEOIP: merge both.
     for client in ("QuantumultX", "Loon"):
-        path = os.path.join(ROOT, "rule", client, cat, f"{cat}.list")
+        path = os.path.join(ROOT, "rule", client, cat, f"{name}.list")
         if os.path.isfile(path):
             rules |= parse_text(read_text(path))
-        dpath = os.path.join(ROOT, "rule", client, cat, f"{cat}_Domain.list")
+        dpath = os.path.join(ROOT, "rule", client, cat, f"{name}_Domain.list")
         if os.path.isfile(dpath):
             rules |= parse_domainset(read_text(dpath))
     return rules
@@ -521,7 +559,8 @@ def write_if_changed(path, lines):
 
 
 def render_readme(cat, chinese, rules, sources, included, excluded, now,
-                  client, files):
+                  client, files, cat_id=None):
+    cat_id = cat_id or cat
     title = chinese or cat
     lines = [
         f"# {title}",
@@ -546,7 +585,7 @@ def render_readme(cat, chinese, rules, sources, included, excluded, now,
         lines.append(f"| {rule_type} | {count} |")
     lines += [f"| TOTAL | {len(rules)} |", "", f"## {client}", "", "#### 规则链接", ""]
     for filename in files:
-        lines.append(f"{RAW_BASE}/rule/{client}/{cat}/{filename}")
+        lines.append(f"{RAW_BASE}/rule/{client}/{cat_id}/{filename}")
         lines.append("")
     if client == "Surge":
         lines += [
@@ -602,17 +641,19 @@ def render_readme(cat, chinese, rules, sources, included, excluded, now,
 
 
 def existing_variants(client, cat):
+    name = cat_name(cat)
     directory = os.path.join(ROOT, "rule", client, cat)
     variants = []
     if os.path.isdir(directory):
         for filename in sorted(os.listdir(directory)):
-            if filename.startswith(cat) and filename.endswith(".list"):
-                variants.append(filename[len(cat):-len(".list")])
+            if filename.startswith(name) and filename.endswith(".list"):
+                variants.append(filename[len(name):-len(".list")])
     return variants
 
 
 def write_category(cat, meta, rules, now, dry_run):
     """Render one category for the four clients. Returns changed paths."""
+    name = cat_name(cat)
     sources, included, excluded, chinese = meta
     changed = []
     non_domain = {(t, v) for t, v in rules
@@ -631,39 +672,39 @@ def write_category(cat, meta, rules, now, dry_run):
         files = {}
         for variant in variants:
             if variant == "_Domain":
-                files[f"{cat}_Domain.list"] = render_domainset(cat, rules, now)
+                files[f"{name}_Domain.list"] = render_domainset(name, rules, now)
             elif variant == "_All":
-                files[f"{cat}_All.list"] = render_typed(
-                    cat, rules, now, no_resolve=False, drop_types=drop)
+                files[f"{name}_All.list"] = render_typed(
+                    name, rules, now, no_resolve=False, drop_types=drop)
             elif variant == "_All_No_Resolve":
-                files[f"{cat}_All_No_Resolve.list"] = render_typed(
-                    cat, rules, now, no_resolve=True, drop_types=drop)
+                files[f"{name}_All_No_Resolve.list"] = render_typed(
+                    name, rules, now, no_resolve=True, drop_types=drop)
             elif variant == "_Resolve":
                 base = non_domain if split else rules
-                files[f"{cat}_Resolve.list"] = render_typed(
-                    cat, base, now, no_resolve=False, drop_types=drop)
+                files[f"{name}_Resolve.list"] = render_typed(
+                    name, base, now, no_resolve=False, drop_types=drop)
             elif variant == "_No_IPv6":
                 base = non_domain_no_ipv6 if split else no_ipv6
-                files[f"{cat}_No_IPv6.list"] = render_typed(
-                    cat, base, now, no_resolve=True, drop_types=drop)
+                files[f"{name}_No_IPv6.list"] = render_typed(
+                    name, base, now, no_resolve=True, drop_types=drop)
             elif variant == "_No_IPv6_Resolve":
                 base = non_domain_no_ipv6 if split else no_ipv6
-                files[f"{cat}_No_IPv6_Resolve.list"] = render_typed(
-                    cat, base, now, no_resolve=False, drop_types=drop)
+                files[f"{name}_No_IPv6_Resolve.list"] = render_typed(
+                    name, base, now, no_resolve=False, drop_types=drop)
             elif variant == "":
                 base = non_domain if split else rules
-                files[f"{cat}.list"] = render_typed(
-                    cat, base, now, no_resolve=True, drop_types=drop)
+                files[f"{name}.list"] = render_typed(
+                    name, base, now, no_resolve=True, drop_types=drop)
         plans[client] = files
     qx_variants = existing_variants("QuantumultX", cat) or [""]
     qx_files = {}
     for variant in qx_variants:
         if variant == "_No_IPv6":
-            qx_files[f"{cat}_No_IPv6.list"] = render_qx(cat, no_ipv6, now)
+            qx_files[f"{name}_No_IPv6.list"] = render_qx(name, no_ipv6, now)
         elif variant == "":
-            qx_files[f"{cat}.list"] = render_qx(cat, rules, now)
+            qx_files[f"{name}.list"] = render_qx(name, rules, now)
     plans["QuantumultX"] = qx_files
-    plans["Egern"] = {f"{cat}.yaml": render_egern(cat, rules, now)}
+    plans["Egern"] = {f"{name}.yaml": render_egern(name, rules, now)}
 
     for client, files in plans.items():
         for filename, lines in files.items():
@@ -672,8 +713,8 @@ def write_category(cat, meta, rules, now, dry_run):
                 continue
             if write_if_changed(path, lines):
                 changed.append(os.path.relpath(path, ROOT))
-        readme = render_readme(cat, chinese, rules, sources, included,
-                               excluded, now, client, sorted(files))
+        readme = render_readme(name, chinese, rules, sources, included,
+                               excluded, now, client, sorted(files), cat_id=cat)
         path = os.path.join(ROOT, "rule", client, cat, "README.md")
         if not dry_run and write_if_changed(path, readme):
             changed.append(os.path.relpath(path, ROOT))
@@ -694,19 +735,29 @@ def main():
     cats = category_names()
     if args.only:
         wanted = {c.strip() for c in args.only.split(",") if c.strip()}
-        cats = [c for c in cats if c in wanted]
+        cats = [c for c in cats if c in wanted or cat_name(c) in wanted]
     meta = {cat: parse_readme(cat) for cat in category_names()}
+    for parent in AGGREGATE_PARENTS:
+        if parent in meta:
+            sources, included, excluded, chinese = meta[parent]
+            children = [c for c in meta if c.startswith(parent + "/")]
+            meta[parent] = (sources, included + children, excluded, chinese)
     legacy = {cat: legacy_rules(cat) for cat in category_names()}
 
     all_urls = sorted({url for cat in cats for url in meta[cat][0]})
     print(f"categories={len(cats)} unique_sources={len(all_urls)}")
-    fetched, failures = {}, {}
+    exception_urls = {url for cat in cats if cat in EXCEPTION_CATS
+                      for url in meta[cat][0]}
+    fetched, failures, raw_texts = {}, {}, {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         future_map = {pool.submit(fetch_url, url): url for url in all_urls}
         for future in concurrent.futures.as_completed(future_map):
             url = future_map[future]
             try:
-                fetched[url] = parse_text(future.result(), url)
+                text = future.result()
+                if url in exception_urls:
+                    raw_texts[url] = text
+                fetched[url] = parse_text(text, url)
             except Exception as e:  # noqa: BLE001
                 failures[url] = f"{type(e).__name__}: {e}"
     print(f"sources_ok={len(fetched)} sources_failed={len(failures)}")
@@ -723,13 +774,24 @@ def main():
         merged = set()
         failed = [u for u in sources if u in failures]
         for url in sources:
-            merged |= fetched.get(url, set())
+            if cat in EXCEPTION_CATS and url in raw_texts:
+                merged |= parse_adguard_exceptions(raw_texts[url])
+            else:
+                merged |= fetched.get(url, set())
         if failed:
             merged |= legacy[cat]
             notes[cat].append(f"{len(failed)} source(s) failed, legacy merged")
         base[cat] = merged
 
     final_cache, resolving = {}, set()
+    name_to_id = {}
+    for cat_id in sorted(legacy, key=lambda c: ("/" in c, c)):
+        name_to_id.setdefault(cat_name(cat_id), cat_id)
+
+    def resolve_id(sub):
+        if sub in legacy:
+            return sub
+        return name_to_id.get(sub)
 
     def resolve(cat):
         if cat in final_cache:
@@ -740,10 +802,12 @@ def main():
         rules = set(base[cat])
         _, included, excluded, _ = meta[cat]
         for sub in included:
-            if sub in base or sub in legacy:
+            sub = resolve_id(sub)
+            if sub and (sub in base or sub in legacy):
                 rules |= resolve(sub) if sub in base else set(legacy[sub])
         for sub in excluded:
-            if sub in base or sub in legacy:
+            sub = resolve_id(sub)
+            if sub and (sub in base or sub in legacy):
                 rules = subtract(
                     rules, resolve(sub) if sub in base else set(legacy[sub]))
         resolving.discard(cat)
