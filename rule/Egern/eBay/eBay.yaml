@@ -1,9 +1,9 @@
 # NAME: eBay
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 361
-# TOTAL: 361
+# UPDATED: 2026-12-21 06:20:41
+# DOMAIN-SUFFIX: 359
+# TOTAL: 359
 domain_suffix_set:
   - 21centuryaccess.com
   - 4ebaytraders.com
@@ -262,10 +262,8 @@ domain_suffix_set:
   - fairmarket.com
   - fragrancebay.com
   - francemail.com
-  - g9.co.kr
   - gittigidiyor.net
   - gittigidiyorsikayet.com
-  - gmarket.co.kr
   - half.com
   - half.com.cn
   - half.tv

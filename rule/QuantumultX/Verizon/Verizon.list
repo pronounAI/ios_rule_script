@@ -1,9 +1,9 @@
 # NAME: Verizon
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 197
-# TOTAL: 197
+# UPDATED: 2026-12-21 06:20:41
+# HOST-SUFFIX: 213
+# TOTAL: 213
 HOST-SUFFIX,advertising.com,Verizon
 HOST-SUFFIX,aol.co.uk,Verizon
 HOST-SUFFIX,aol.com,Verizon
@@ -17,8 +17,24 @@ HOST-SUFFIX,flic.kr,Verizon
 HOST-SUFFIX,flickr.com,Verizon
 HOST-SUFFIX,flickr.net,Verizon
 HOST-SUFFIX,flurry.com,Verizon
+HOST-SUFFIX,huffingtonpost.ca,Verizon
+HOST-SUFFIX,huffingtonpost.co.uk,Verizon
+HOST-SUFFIX,huffingtonpost.co.za,Verizon
 HOST-SUFFIX,huffingtonpost.com,Verizon
+HOST-SUFFIX,huffingtonpost.com.au,Verizon
+HOST-SUFFIX,huffingtonpost.com.mx,Verizon
+HOST-SUFFIX,huffingtonpost.de,Verizon
+HOST-SUFFIX,huffingtonpost.es,Verizon
+HOST-SUFFIX,huffingtonpost.fr,Verizon
+HOST-SUFFIX,huffingtonpost.gr,Verizon
+HOST-SUFFIX,huffingtonpost.in,Verizon
+HOST-SUFFIX,huffingtonpost.it,Verizon
+HOST-SUFFIX,huffingtonpost.jp,Verizon
+HOST-SUFFIX,huffingtonpost.kr,Verizon
 HOST-SUFFIX,huffpost.com,Verizon
+HOST-SUFFIX,huffpostarabi.com,Verizon
+HOST-SUFFIX,huffpostbrasil.com,Verizon
+HOST-SUFFIX,huffpostmaghreb.com,Verizon
 HOST-SUFFIX,intheknow.com,Verizon
 HOST-SUFFIX,maktoob.com,Verizon
 HOST-SUFFIX,myguide.hk,Verizon

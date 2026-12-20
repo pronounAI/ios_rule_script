@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
+# UPDATED: 2026-12-21 06:20:41
 # HOST: 502
-# HOST-SUFFIX: 115440
+# HOST-SUFFIX: 115456
 # HOST-KEYWORD: 249
 # HOST-WILDCARD: 1
-# IP-CIDR: 8290
+# IP-CIDR: 8291
 # IP6-CIDR: 4313
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134095
+# TOTAL: 134112
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoIP
 HOST,14033.live.streamtheworld.com,ChinaMaxNoIP
 HOST,156zy.suyunbo.tv,ChinaMaxNoIP
@@ -92459,15 +92459,27 @@ HOST-SUFFIX,tik-tokapi.com,ChinaMaxNoIP
 HOST-SUFFIX,tik2019.com,ChinaMaxNoIP
 HOST-SUFFIX,tikersport.com,ChinaMaxNoIP
 HOST-SUFFIX,tikmob.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktok-minis.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktok-row.net,ChinaMaxNoIP
 HOST-SUFFIX,tiktok.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokcdn-eu.com,ChinaMaxNoIP
 HOST-SUFFIX,tiktokcdn-us.com,ChinaMaxNoIP
 HOST-SUFFIX,tiktokcdn.com,ChinaMaxNoIP
 HOST-SUFFIX,tiktokd.net,ChinaMaxNoIP
 HOST-SUFFIX,tiktokd.org,ChinaMaxNoIP
+HOST-SUFFIX,tiktokeu-cdn.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokglobalshopv.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokminis.us,ChinaMaxNoIP
 HOST-SUFFIX,tiktoknewaccount.com,ChinaMaxNoIP
 HOST-SUFFIX,tiktokrow-cdn.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokshop.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokstaticb.com,ChinaMaxNoIP
 HOST-SUFFIX,tiktokv.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokv.eu,ChinaMaxNoIP
 HOST-SUFFIX,tiktokv.us,ChinaMaxNoIP
+HOST-SUFFIX,tiktokvapp.com,ChinaMaxNoIP
+HOST-SUFFIX,tiktokw.eu,ChinaMaxNoIP
+HOST-SUFFIX,tiktokw.us,ChinaMaxNoIP
 HOST-SUFFIX,tikv.org,ChinaMaxNoIP
 HOST-SUFFIX,tileywy.com,ChinaMaxNoIP
 HOST-SUFFIX,tillcn.com,ChinaMaxNoIP
@@ -94119,6 +94131,7 @@ HOST-SUFFIX,ttbyte.cn,ChinaMaxNoIP
 HOST-SUFFIX,ttbyte.com,ChinaMaxNoIP
 HOST-SUFFIX,ttbyte.net,ChinaMaxNoIP
 HOST-SUFFIX,ttcad.com,ChinaMaxNoIP
+HOST-SUFFIX,ttcdn-us.com,ChinaMaxNoIP
 HOST-SUFFIX,ttdnsa.com,ChinaMaxNoIP
 HOST-SUFFIX,ttdown.com,ChinaMaxNoIP
 HOST-SUFFIX,ttdsw.com,ChinaMaxNoIP
@@ -94146,6 +94159,7 @@ HOST-SUFFIX,ttjisu.com,ChinaMaxNoIP
 HOST-SUFFIX,ttkdex.com,ChinaMaxNoIP
 HOST-SUFFIX,ttkefu.com,ChinaMaxNoIP
 HOST-SUFFIX,ttkuan.com,ChinaMaxNoIP
+HOST-SUFFIX,ttlivecdn.com,ChinaMaxNoIP
 HOST-SUFFIX,ttlock.com,ChinaMaxNoIP
 HOST-SUFFIX,ttmark.com,ChinaMaxNoIP
 HOST-SUFFIX,ttmass.com,ChinaMaxNoIP
@@ -94161,6 +94175,7 @@ HOST-SUFFIX,ttnongli.com,ChinaMaxNoIP
 HOST-SUFFIX,ttnqh.com,ChinaMaxNoIP
 HOST-SUFFIX,ttoffice.net,ChinaMaxNoIP
 HOST-SUFFIX,ttongda.com,ChinaMaxNoIP
+HOST-SUFFIX,ttoverseaus.net,ChinaMaxNoIP
 HOST-SUFFIX,ttpaicdn.com,ChinaMaxNoIP
 HOST-SUFFIX,ttpaihang.com,ChinaMaxNoIP
 HOST-SUFFIX,ttpet.com,ChinaMaxNoIP
@@ -94205,6 +94220,7 @@ HOST-SUFFIX,ttvod.net,ChinaMaxNoIP
 HOST-SUFFIX,ttwanjia.com,ChinaMaxNoIP
 HOST-SUFFIX,ttwebview.com,ChinaMaxNoIP
 HOST-SUFFIX,ttwifi.net,ChinaMaxNoIP
+HOST-SUFFIX,ttwstatic.com,ChinaMaxNoIP
 HOST-SUFFIX,ttwx.com,ChinaMaxNoIP
 HOST-SUFFIX,ttwxh.com,ChinaMaxNoIP
 HOST-SUFFIX,ttxn.com,ChinaMaxNoIP
@@ -120237,6 +120253,7 @@ IP-CIDR,168.159.156.0/23,ChinaMaxNoIP
 IP-CIDR,168.159.158.0/24,ChinaMaxNoIP
 IP-CIDR,168.160.0.0/16,ChinaMaxNoIP
 IP-CIDR,168.230.0.0/24,ChinaMaxNoIP
+IP-CIDR,168.76.254.0/24,ChinaMaxNoIP
 IP-CIDR,169.40.208.0/22,ChinaMaxNoIP
 IP-CIDR,17.127.128.0/23,ChinaMaxNoIP
 IP-CIDR,17.127.130.0/24,ChinaMaxNoIP

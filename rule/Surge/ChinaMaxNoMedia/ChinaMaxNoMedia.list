@@ -1,15 +1,15 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN-KEYWORD: 247
-# IP-CIDR: 8300
+# IP-CIDR: 8301
 # IP-CIDR6: 4284
 # IP-ASN: 5231
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 18144
+# TOTAL: 18145
 DOMAIN-KEYWORD,-cn
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-KEYWORD,.tmall.com
@@ -4314,6 +4314,7 @@ IP-CIDR,168.159.156.0/23,no-resolve
 IP-CIDR,168.159.158.0/24,no-resolve
 IP-CIDR,168.160.0.0/16,no-resolve
 IP-CIDR,168.230.0.0/24,no-resolve
+IP-CIDR,168.76.254.0/24,no-resolve
 IP-CIDR,169.40.208.0/22,no-resolve
 IP-CIDR,17.127.128.0/23,no-resolve
 IP-CIDR,17.127.130.0/24,no-resolve

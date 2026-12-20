@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
-# HOST-SUFFIX: 46306
-# TOTAL: 46306
+# UPDATED: 2026-12-21 06:20:41
+# HOST-SUFFIX: 46308
+# TOTAL: 46308
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -5481,6 +5481,7 @@ HOST-SUFFIX,analytics-ssl.seton.co.uk,EasyPrivacy
 HOST-SUFFIX,analytics-stamp.confi.com.vc,EasyPrivacy
 HOST-SUFFIX,analytics-tracker.thescore.com,EasyPrivacy
 HOST-SUFFIX,analytics-tracking.meetup.com,EasyPrivacy
+HOST-SUFFIX,analytics-v2.eip.telegraph.co.uk,EasyPrivacy
 HOST-SUFFIX,analytics-wcms.joins.net,EasyPrivacy
 HOST-SUFFIX,analytics-zone-1.api.leadfamly.com,EasyPrivacy
 HOST-SUFFIX,analytics.1800contacts.com,EasyPrivacy
@@ -8354,6 +8355,7 @@ HOST-SUFFIX,bmoharris.com,EasyPrivacy
 HOST-SUFFIX,bmrg.reflected.net,EasyPrivacy
 HOST-SUFFIX,bmst.pw,EasyPrivacy
 HOST-SUFFIX,bmtrcs.com,EasyPrivacy
+HOST-SUFFIX,bmwblog.com,EasyPrivacy
 HOST-SUFFIX,bmwebm.org,EasyPrivacy
 HOST-SUFFIX,bmyudk.clarins.de,EasyPrivacy
 HOST-SUFFIX,bmzuyj.nifty.com,EasyPrivacy

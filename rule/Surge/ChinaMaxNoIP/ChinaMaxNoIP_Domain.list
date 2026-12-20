@@ -1,19 +1,19 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115440
+# DOMAIN-SUFFIX: 115456
 # DOMAIN-KEYWORD: 249
 # DOMAIN-WILDCARD: 1
-# IP-CIDR: 8290
+# IP-CIDR: 8291
 # IP-CIDR6: 4313
 # IP-ASN: 5231
 # GEOIP: 1
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134110
+# TOTAL: 134127
 .0.zone
 .00.net
 .000.link
@@ -91959,15 +91959,27 @@
 .tik2019.com
 .tikersport.com
 .tikmob.com
+.tiktok-minis.com
+.tiktok-row.net
 .tiktok.com
+.tiktokcdn-eu.com
 .tiktokcdn-us.com
 .tiktokcdn.com
 .tiktokd.net
 .tiktokd.org
+.tiktokeu-cdn.com
+.tiktokglobalshopv.com
+.tiktokminis.us
 .tiktoknewaccount.com
 .tiktokrow-cdn.com
+.tiktokshop.com
+.tiktokstaticb.com
 .tiktokv.com
+.tiktokv.eu
 .tiktokv.us
+.tiktokvapp.com
+.tiktokw.eu
+.tiktokw.us
 .tikv.org
 .tileywy.com
 .tillcn.com
@@ -93619,6 +93631,7 @@
 .ttbyte.com
 .ttbyte.net
 .ttcad.com
+.ttcdn-us.com
 .ttdnsa.com
 .ttdown.com
 .ttdsw.com
@@ -93646,6 +93659,7 @@
 .ttkdex.com
 .ttkefu.com
 .ttkuan.com
+.ttlivecdn.com
 .ttlock.com
 .ttmark.com
 .ttmass.com
@@ -93661,6 +93675,7 @@
 .ttnqh.com
 .ttoffice.net
 .ttongda.com
+.ttoverseaus.net
 .ttpaicdn.com
 .ttpaihang.com
 .ttpet.com
@@ -93705,6 +93720,7 @@
 .ttwanjia.com
 .ttwebview.com
 .ttwifi.net
+.ttwstatic.com
 .ttwx.com
 .ttwxh.com
 .ttxn.com

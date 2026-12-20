@@ -1,14 +1,24 @@
 # NAME: Migu
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 3
+# UPDATED: 2026-12-21 06:20:41
+# DOMAIN-SUFFIX: 13
 # USER-AGENT: 2
-# TOTAL: 5
+# TOTAL: 15
 domain_suffix_set:
+  - 12530.com
   - cmvideo.cn
+  - lovev.cn
+  - lovev.com
   - migu.cn
+  - migucc.cn
+  - migucdn.cn
+  - migucloud.com
+  - migufm.com
+  - migugk.com
+  - migutv.com
   - miguvideo.com
+  - miguvideo.com.cn
 user_agent_set:
   - '%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91'
   - MiguVideo*

@@ -1,15 +1,15 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29412
+# DOMAIN-SUFFIX: 29396
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
 # USER-AGENT: 46
-# TOTAL: 29634
+# TOTAL: 29618
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
@@ -24898,18 +24898,6 @@ DOMAIN-SUFFIX,tiffany-towers.com
 DOMAIN-SUFFIX,tig-ol-bitties.live
 DOMAIN-SUFFIX,tigerbrokers.nz
 DOMAIN-SUFFIX,tigervpn.com
-DOMAIN-SUFFIX,tiktok-minis.com
-DOMAIN-SUFFIX,tiktok-row.net
-DOMAIN-SUFFIX,tiktokcdn-eu.com
-DOMAIN-SUFFIX,tiktokeu-cdn.com
-DOMAIN-SUFFIX,tiktokglobalshopv.com
-DOMAIN-SUFFIX,tiktokminis.us
-DOMAIN-SUFFIX,tiktokshop.com
-DOMAIN-SUFFIX,tiktokstaticb.com
-DOMAIN-SUFFIX,tiktokv.eu
-DOMAIN-SUFFIX,tiktokvapp.com
-DOMAIN-SUFFIX,tiktokw.eu
-DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tilda.cc
 DOMAIN-SUFFIX,tilda.ru
 DOMAIN-SUFFIX,tilda.ws
@@ -25331,15 +25319,11 @@ DOMAIN-SUFFIX,tsuradou.noonvob.com
 DOMAIN-SUFFIX,tsyum.com
 DOMAIN-SUFFIX,tt-rss.org
 DOMAIN-SUFFIX,tt1069.com
-DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,tteshop.com
 DOMAIN-SUFFIX,ttl.com.tw
-DOMAIN-SUFFIX,ttlivecdn.com
-DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,tttan.com
 DOMAIN-SUFFIX,ttv.com.tw
 DOMAIN-SUFFIX,ttvnw.net
-DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,tu8964.com
 DOMAIN-SUFFIX,tubaholic.com
 DOMAIN-SUFFIX,tube-pornomovs.com

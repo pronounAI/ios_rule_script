@@ -1,9 +1,10 @@
 # NAME: LiTV
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-21 06:20:41
 # HOST: 1
-# HOST-SUFFIX: 1
-# TOTAL: 2
+# HOST-SUFFIX: 2
+# TOTAL: 3
 HOST,litvfreemobile-hichannel.cdn.hinet.net,LiTV
 HOST-SUFFIX,litv.tv,LiTV
+HOST-SUFFIX,ofiii.com,LiTV

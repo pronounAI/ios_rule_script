@@ -1,9 +1,9 @@
 # NAME: UC
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 38
-# TOTAL: 38
+# UPDATED: 2026-12-21 06:20:41
+# DOMAIN-SUFFIX: 39
+# TOTAL: 39
 domain_suffix_set:
   - appchaoshi.cn
   - appsmall.mobi
@@ -36,6 +36,7 @@ domain_suffix_set:
   - ucweb.cn
   - ucweb.com
   - ucweb.com.cn
+  - uczzd.cn
   - uflowx.com
   - xiaomengquan.cn
   - xmq123.cn

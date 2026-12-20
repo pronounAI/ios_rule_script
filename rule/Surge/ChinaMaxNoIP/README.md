@@ -8,22 +8,22 @@ ChinaMaxNoIP 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-21 06:20:41
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 502 |
-| DOMAIN-SUFFIX | 115440 |
+| DOMAIN-SUFFIX | 115456 |
 | DOMAIN-KEYWORD | 249 |
 | DOMAIN-WILDCARD | 1 |
-| IP-CIDR | 8290 |
+| IP-CIDR | 8291 |
 | IP-CIDR6 | 4313 |
 | IP-ASN | 5231 |
 | GEOIP | 1 |
 | PROCESS-NAME | 14 |
 | USER-AGENT | 68 |
 | URL-REGEX | 1 |
-| TOTAL | 134110 |
+| TOTAL | 134127 |
 
 ## Surge
 

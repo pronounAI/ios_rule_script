@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 714
-# DOMAIN-KEYWORD: 7
+# DOMAIN-SUFFIX: 731
+# DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
 # PROCESS-NAME: 8
 # USER-AGENT: 3
-# TOTAL: 737
+# TOTAL: 755
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN,voice.telephony.goog
@@ -61,6 +61,8 @@ DOMAIN-SUFFIX,area120.com
 DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,autodraw.com
 DOMAIN-SUFFIX,avail.googleflights.net
+DOMAIN-SUFFIX,azabu-u.ac.jp
+DOMAIN-SUFFIX,badad.googleplex.com
 DOMAIN-SUFFIX,bandpage.com
 DOMAIN-SUFFIX,baselinestudy.com
 DOMAIN-SUFFIX,baselinestudy.org
@@ -153,7 +155,6 @@ DOMAIN-SUFFIX,bumptop.net
 DOMAIN-SUFFIX,bumptop.org
 DOMAIN-SUFFIX,bumptunes.com
 DOMAIN-SUFFIX,c.gle
-DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,campuslondon.com
 DOMAIN-SUFFIX,capitalg.com
 DOMAIN-SUFFIX,certificate-transparency.dev
@@ -183,6 +184,7 @@ DOMAIN-SUFFIX,cookiechoices.org
 DOMAIN-SUFFIX,coova.com
 DOMAIN-SUFFIX,coova.net
 DOMAIN-SUFFIX,coova.org
+DOMAIN-SUFFIX,couchcoaster.jp
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crbug.com
 DOMAIN-SUFFIX,creativelab5.com
@@ -201,6 +203,7 @@ DOMAIN-SUFFIX,debug.com
 DOMAIN-SUFFIX,debugproject.com
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deja.com
+DOMAIN-SUFFIX,delivery.dmkt-sp.jp
 DOMAIN-SUFFIX,deps.dev
 DOMAIN-SUFFIX,deps.info
 DOMAIN-SUFFIX,devsitetest.how
@@ -210,10 +213,20 @@ DOMAIN-SUFFIX,digitalassetlinks.org
 DOMAIN-SUFFIX,digitalattackmap.com
 DOMAIN-SUFFIX,docs.new
 DOMAIN-SUFFIX,doubleclick-cn.net
+DOMAIN-SUFFIX,doubleclick-net.com
 DOMAIN-SUFFIX,doubleclick.cn
 DOMAIN-SUFFIX,doubleclick.com
 DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,doubleclick1.xyz
+DOMAIN-SUFFIX,doubleclick2.xyz
+DOMAIN-SUFFIX,doubleclick3.xyz
+DOMAIN-SUFFIX,doubleclick4.xyz
+DOMAIN-SUFFIX,doubleclick5.xyz
+DOMAIN-SUFFIX,doubleclick6.xyz
+DOMAIN-SUFFIX,doubleclickbygoogle.com
+DOMAIN-SUFFIX,doubleclicks.me
+DOMAIN-SUFFIX,ehg-youtube.hitbox.com
 DOMAIN-SUFFIX,episodic.com
 DOMAIN-SUFFIX,fastlane.ci
 DOMAIN-SUFFIX,fastlane.tools
@@ -250,7 +263,6 @@ DOMAIN-SUFFIX,get.rsvp
 DOMAIN-SUFFIX,getbumptop.com
 DOMAIN-SUFFIX,getmdl.io
 DOMAIN-SUFFIX,getoutline.org
-DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,ggoogle.com
 DOMAIN-SUFFIX,gipscorp.com
 DOMAIN-SUFFIX,gkecnapps.cn
@@ -481,6 +493,7 @@ DOMAIN-SUFFIX,googleadservices-cn.com
 DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googleadsserving.cn
 DOMAIN-SUFFIX,googleanalytics.com
+DOMAIN-SUFFIX,googleapi.club
 DOMAIN-SUFFIX,googleapis-cn.com
 DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,googleapis.com
@@ -514,6 +527,7 @@ DOMAIN-SUFFIX,googlephotos.com
 DOMAIN-SUFFIX,googleplay.com
 DOMAIN-SUFFIX,googleplus.com
 DOMAIN-SUFFIX,googlescholar.com
+DOMAIN-SUFFIX,googleseo.life
 DOMAIN-SUFFIX,googlesource.com
 DOMAIN-SUFFIX,googlestore.com
 DOMAIN-SUFFIX,googlesverige.com
@@ -562,7 +576,6 @@ DOMAIN-SUFFIX,iamremarkable.org
 DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,igoogle.com
 DOMAIN-SUFFIX,impermium.com
-DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,jibemobile.com
@@ -576,6 +589,7 @@ DOMAIN-SUFFIX,keytransparency.foo
 DOMAIN-SUFFIX,keytransparency.org
 DOMAIN-SUFFIX,lanternal.com
 DOMAIN-SUFFIX,like.com
+DOMAIN-SUFFIX,m-78.jp
 DOMAIN-SUFFIX,madewithcode.com
 DOMAIN-SUFFIX,material.io
 DOMAIN-SUFFIX,mdialog.com
@@ -587,6 +601,8 @@ DOMAIN-SUFFIX,near.by
 DOMAIN-SUFFIX,nest.com
 DOMAIN-SUFFIX,neverware.com
 DOMAIN-SUFFIX,new.day
+DOMAIN-SUFFIX,nichibenren.or.jp
+DOMAIN-SUFFIX,nicorette.co.kr
 DOMAIN-SUFFIX,nomulus.foo
 DOMAIN-SUFFIX,oasisfeng.com
 DOMAIN-SUFFIX,oauthz.com
@@ -651,6 +667,7 @@ DOMAIN-SUFFIX,sheets.new
 DOMAIN-SUFFIX,slides.new
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,solveforx.com
+DOMAIN-SUFFIX,ssl-youtube.2cnt.net
 DOMAIN-SUFFIX,stadia.dev
 DOMAIN-SUFFIX,staging-controlbe.floonet.goog
 DOMAIN-SUFFIX,staging-databe.floonet.goog
@@ -697,14 +714,12 @@ DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,web.dev
 DOMAIN-SUFFIX,webappfieldguide.com
 DOMAIN-SUFFIX,webmproject.org
-DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,weltweitwachsen.de
 DOMAIN-SUFFIX,whatbrowser.org
 DOMAIN-SUFFIX,whats.new
 DOMAIN-SUFFIX,widevine.com
-DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,womenwill.com
 DOMAIN-SUFFIX,womenwill.com.br
@@ -724,12 +739,15 @@ DOMAIN-SUFFIX,xn--gogl-1nd42e.com
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c
 DOMAIN-SUFFIX,xplr.co
+DOMAIN-SUFFIX,youtube.112.2o7.net
+DOMAIN-SUFFIX,youtube.2cnt.net
 DOMAIN-SUFFIX,zukunftswerkstatt.de
 DOMAIN-SUFFIX,zynamics.com
 DOMAIN-KEYWORD,appspot
 DOMAIN-KEYWORD,blogspot
 DOMAIN-KEYWORD,gmail
 DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,googlesource
 DOMAIN-KEYWORD,recaptcha
 DOMAIN-KEYWORD,www.google.

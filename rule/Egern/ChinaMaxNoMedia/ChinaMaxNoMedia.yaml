@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115205
+# DOMAIN-SUFFIX: 115221
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
-# IP-CIDR: 8300
+# IP-CIDR: 8301
 # IP-CIDR6: 4284
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133838
+# TOTAL: 133855
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -92271,15 +92271,27 @@ domain_suffix_set:
   - tik2019.com
   - tikersport.com
   - tikmob.com
+  - tiktok-minis.com
+  - tiktok-row.net
   - tiktok.com
+  - tiktokcdn-eu.com
   - tiktokcdn-us.com
   - tiktokcdn.com
   - tiktokd.net
   - tiktokd.org
+  - tiktokeu-cdn.com
+  - tiktokglobalshopv.com
+  - tiktokminis.us
   - tiktoknewaccount.com
   - tiktokrow-cdn.com
+  - tiktokshop.com
+  - tiktokstaticb.com
   - tiktokv.com
+  - tiktokv.eu
   - tiktokv.us
+  - tiktokvapp.com
+  - tiktokw.eu
+  - tiktokw.us
   - tikv.org
   - tileywy.com
   - tillcn.com
@@ -93931,6 +93943,7 @@ domain_suffix_set:
   - ttbyte.com
   - ttbyte.net
   - ttcad.com
+  - ttcdn-us.com
   - ttdnsa.com
   - ttdown.com
   - ttdsw.com
@@ -93958,6 +93971,7 @@ domain_suffix_set:
   - ttkdex.com
   - ttkefu.com
   - ttkuan.com
+  - ttlivecdn.com
   - ttlock.com
   - ttmark.com
   - ttmass.com
@@ -93973,6 +93987,7 @@ domain_suffix_set:
   - ttnqh.com
   - ttoffice.net
   - ttongda.com
+  - ttoverseaus.net
   - ttpaicdn.com
   - ttpaihang.com
   - ttpet.com
@@ -94017,6 +94032,7 @@ domain_suffix_set:
   - ttwanjia.com
   - ttwebview.com
   - ttwifi.net
+  - ttwstatic.com
   - ttwx.com
   - ttwxh.com
   - ttxn.com
@@ -120030,6 +120046,7 @@ ip_cidr_set:
   - 168.159.158.0/24
   - 168.160.0.0/16
   - 168.230.0.0/24
+  - 168.76.254.0/24
   - 169.40.208.0/22
   - 17.127.128.0/23
   - 17.127.130.0/24

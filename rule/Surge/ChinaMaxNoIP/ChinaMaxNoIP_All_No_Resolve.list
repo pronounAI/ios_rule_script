@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115440
+# DOMAIN-SUFFIX: 115456
 # DOMAIN-KEYWORD: 249
-# IP-CIDR: 8290
+# IP-CIDR: 8291
 # IP-CIDR6: 4313
 # IP-ASN: 5231
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134108
+# TOTAL: 134125
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -92459,15 +92459,27 @@ DOMAIN-SUFFIX,tik-tokapi.com
 DOMAIN-SUFFIX,tik2019.com
 DOMAIN-SUFFIX,tikersport.com
 DOMAIN-SUFFIX,tikmob.com
+DOMAIN-SUFFIX,tiktok-minis.com
+DOMAIN-SUFFIX,tiktok-row.net
 DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
 DOMAIN-SUFFIX,tiktokcdn.com
 DOMAIN-SUFFIX,tiktokd.net
 DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokeu-cdn.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
+DOMAIN-SUFFIX,tiktokminis.us
 DOMAIN-SUFFIX,tiktoknewaccount.com
 DOMAIN-SUFFIX,tiktokrow-cdn.com
+DOMAIN-SUFFIX,tiktokshop.com
+DOMAIN-SUFFIX,tiktokstaticb.com
 DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokvapp.com
+DOMAIN-SUFFIX,tiktokw.eu
+DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tikv.org
 DOMAIN-SUFFIX,tileywy.com
 DOMAIN-SUFFIX,tillcn.com
@@ -94119,6 +94131,7 @@ DOMAIN-SUFFIX,ttbyte.cn
 DOMAIN-SUFFIX,ttbyte.com
 DOMAIN-SUFFIX,ttbyte.net
 DOMAIN-SUFFIX,ttcad.com
+DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ttdnsa.com
 DOMAIN-SUFFIX,ttdown.com
 DOMAIN-SUFFIX,ttdsw.com
@@ -94146,6 +94159,7 @@ DOMAIN-SUFFIX,ttjisu.com
 DOMAIN-SUFFIX,ttkdex.com
 DOMAIN-SUFFIX,ttkefu.com
 DOMAIN-SUFFIX,ttkuan.com
+DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttlock.com
 DOMAIN-SUFFIX,ttmark.com
 DOMAIN-SUFFIX,ttmass.com
@@ -94161,6 +94175,7 @@ DOMAIN-SUFFIX,ttnongli.com
 DOMAIN-SUFFIX,ttnqh.com
 DOMAIN-SUFFIX,ttoffice.net
 DOMAIN-SUFFIX,ttongda.com
+DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ttpaicdn.com
 DOMAIN-SUFFIX,ttpaihang.com
 DOMAIN-SUFFIX,ttpet.com
@@ -94205,6 +94220,7 @@ DOMAIN-SUFFIX,ttvod.net
 DOMAIN-SUFFIX,ttwanjia.com
 DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwifi.net
+DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,ttwx.com
 DOMAIN-SUFFIX,ttwxh.com
 DOMAIN-SUFFIX,ttxn.com
@@ -120236,6 +120252,7 @@ IP-CIDR,168.159.156.0/23,no-resolve
 IP-CIDR,168.159.158.0/24,no-resolve
 IP-CIDR,168.160.0.0/16,no-resolve
 IP-CIDR,168.230.0.0/24,no-resolve
+IP-CIDR,168.76.254.0/24,no-resolve
 IP-CIDR,169.40.208.0/22,no-resolve
 IP-CIDR,17.127.128.0/23,no-resolve
 IP-CIDR,17.127.130.0/24,no-resolve

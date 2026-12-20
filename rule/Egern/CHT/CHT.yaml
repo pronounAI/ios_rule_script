@@ -1,9 +1,9 @@
 # NAME: CHT
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 7
-# TOTAL: 7
+# UPDATED: 2026-12-21 06:20:41
+# DOMAIN-SUFFIX: 8
+# TOTAL: 8
 domain_suffix_set:
   - cht.com.tw
   - chtf.org.tw
@@ -11,4 +11,5 @@ domain_suffix_set:
   - gtlsca.nat.gov.tw
   - hinet.net
   - litv.tv
+  - ofiii.com
   - xuite.net

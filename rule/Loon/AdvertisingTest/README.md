@@ -8,18 +8,18 @@ AdvertisingTest 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-21 06:20:41
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 1897 |
-| DOMAIN-SUFFIX | 340340 |
+| DOMAIN-SUFFIX | 340562 |
 | DOMAIN-KEYWORD | 128 |
 | IP-CIDR | 473 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 342855 |
+| TOTAL | 343077 |
 
 ## Loon
 

@@ -8,15 +8,15 @@ ChinaMax 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-21 06:20:41
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 395 |
-| DOMAIN-SUFFIX | 113676 |
+| DOMAIN-SUFFIX | 113675 |
 | DOMAIN-KEYWORD | 247 |
 | DOMAIN-WILDCARD | 1 |
-| IP-CIDR | 8290 |
+| IP-CIDR | 8291 |
 | IP-CIDR6 | 4313 |
 | IP-ASN | 5231 |
 | GEOIP | 1 |

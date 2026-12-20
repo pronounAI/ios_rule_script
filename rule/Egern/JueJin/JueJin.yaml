@@ -1,13 +1,12 @@
 # NAME: JueJin
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN-SUFFIX: 12
 # TOTAL: 12
 domain_suffix_set:
-  - b-gold-cdn.xitu.io
+  - juejin.cn
   - juejin.im
-  - mirror-gold-cdn.xitu.io
   - p1-juejin.byteimg.com
   - p2-juejin.byteimg.com
   - p3-juejin.byteimg.com
@@ -17,3 +16,4 @@ domain_suffix_set:
   - p7-juejin.byteimg.com
   - p8-juejin.byteimg.com
   - p9-juejin.byteimg.com
+  - xitu.io

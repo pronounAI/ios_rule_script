@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-21 06:20:41
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 714
-# DOMAIN-KEYWORD: 7
+# DOMAIN-SUFFIX: 731
+# DOMAIN-KEYWORD: 8
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 731
+# TOTAL: 749
 no_resolve: true
 domain_set:
   - antigravity.static.usercontent.goog
@@ -64,6 +64,8 @@ domain_suffix_set:
   - asp-cc.com
   - autodraw.com
   - avail.googleflights.net
+  - azabu-u.ac.jp
+  - badad.googleplex.com
   - bandpage.com
   - baselinestudy.com
   - baselinestudy.org
@@ -156,7 +158,6 @@ domain_suffix_set:
   - bumptop.org
   - bumptunes.com
   - c.gle
-  - calicolabs.com
   - campuslondon.com
   - capitalg.com
   - certificate-transparency.dev
@@ -186,6 +187,7 @@ domain_suffix_set:
   - coova.com
   - coova.net
   - coova.org
+  - couchcoaster.jp
   - crashlytics.com
   - crbug.com
   - creativelab5.com
@@ -204,6 +206,7 @@ domain_suffix_set:
   - debugproject.com
   - deepmind.com
   - deja.com
+  - delivery.dmkt-sp.jp
   - deps.dev
   - deps.info
   - devsitetest.how
@@ -213,10 +216,20 @@ domain_suffix_set:
   - digitalattackmap.com
   - docs.new
   - doubleclick-cn.net
+  - doubleclick-net.com
   - doubleclick.cn
   - doubleclick.com
   - doubleclick.ne.jp
   - doubleclick.net
+  - doubleclick1.xyz
+  - doubleclick2.xyz
+  - doubleclick3.xyz
+  - doubleclick4.xyz
+  - doubleclick5.xyz
+  - doubleclick6.xyz
+  - doubleclickbygoogle.com
+  - doubleclicks.me
+  - ehg-youtube.hitbox.com
   - episodic.com
   - fastlane.ci
   - fastlane.tools
@@ -253,7 +266,6 @@ domain_suffix_set:
   - getbumptop.com
   - getmdl.io
   - getoutline.org
-  - gfiber.com
   - ggoogle.com
   - gipscorp.com
   - gkecnapps.cn
@@ -484,6 +496,7 @@ domain_suffix_set:
   - googleadservices.com
   - googleadsserving.cn
   - googleanalytics.com
+  - googleapi.club
   - googleapis-cn.com
   - googleapis.cn
   - googleapis.com
@@ -517,6 +530,7 @@ domain_suffix_set:
   - googleplay.com
   - googleplus.com
   - googlescholar.com
+  - googleseo.life
   - googlesource.com
   - googlestore.com
   - googlesverige.com
@@ -565,7 +579,6 @@ domain_suffix_set:
   - idx.dev
   - igoogle.com
   - impermium.com
-  - isomorphiclabs.com
   - itasoftware.com
   - j2objc.org
   - jibemobile.com
@@ -579,6 +592,7 @@ domain_suffix_set:
   - keytransparency.org
   - lanternal.com
   - like.com
+  - m-78.jp
   - madewithcode.com
   - material.io
   - mdialog.com
@@ -590,6 +604,8 @@ domain_suffix_set:
   - nest.com
   - neverware.com
   - new.day
+  - nichibenren.or.jp
+  - nicorette.co.kr
   - nomulus.foo
   - oasisfeng.com
   - oauthz.com
@@ -654,6 +670,7 @@ domain_suffix_set:
   - slides.new
   - snapseed.com
   - solveforx.com
+  - ssl-youtube.2cnt.net
   - stadia.dev
   - staging-controlbe.floonet.goog
   - staging-databe.floonet.goog
@@ -700,14 +717,12 @@ domain_suffix_set:
   - web.dev
   - webappfieldguide.com
   - webmproject.org
-  - webpass.net
   - webpkgcache.com
   - webrtc.org
   - weltweitwachsen.de
   - whatbrowser.org
   - whats.new
   - widevine.com
-  - wing.com
   - withgoogle.com
   - womenwill.com
   - womenwill.com.br
@@ -727,6 +742,8 @@ domain_suffix_set:
   - xn--ngstr-lra8j.com
   - xn--p8j9a0d9c9a.xn--q9jyb4c
   - xplr.co
+  - youtube.112.2o7.net
+  - youtube.2cnt.net
   - zukunftswerkstatt.de
   - zynamics.com
 domain_keyword_set:
@@ -734,6 +751,7 @@ domain_keyword_set:
   - blogspot
   - gmail
   - google
+  - googleads
   - googlesource
   - recaptcha
   - www.google.

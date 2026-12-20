@@ -8,22 +8,22 @@ ChinaMaxNoMedia 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-21 06:20:41
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 502 |
-| DOMAIN-SUFFIX | 115205 |
+| DOMAIN-SUFFIX | 115221 |
 | DOMAIN-KEYWORD | 247 |
 | DOMAIN-WILDCARD | 1 |
-| IP-CIDR | 8300 |
+| IP-CIDR | 8301 |
 | IP-CIDR6 | 4284 |
 | IP-ASN | 5231 |
 | GEOIP | 1 |
 | PROCESS-NAME | 14 |
 | USER-AGENT | 67 |
 | URL-REGEX | 1 |
-| TOTAL | 133853 |
+| TOTAL | 133870 |
 
 ## Surge
 

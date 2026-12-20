@@ -8,15 +8,15 @@ Game 规则由同步脚本自动生成，数据来自互联网公开的开源规
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-21 06:20:41
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 9 |
-| DOMAIN-SUFFIX | 549 |
+| DOMAIN-SUFFIX | 570 |
 | DOMAIN-KEYWORD | 4 |
 | IP-CIDR | 57 |
-| TOTAL | 619 |
+| TOTAL | 640 |
 
 ## QuantumultX
 
