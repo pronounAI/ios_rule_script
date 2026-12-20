@@ -1,4 +1,4 @@
-# 前言
+# APKCombo
 
 ## 前言
 
@@ -8,7 +8,7 @@ APKCombo 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:17:39
+最后更新时间：2026-12-20 16:22:03
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -30,7 +30,7 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Loon/APK
 
 ## 数据来源
 
-《前言》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
+《APKCombo》的数据来自以下链接，感谢开源规则作者的辛勤付出（排名不分先后）：
 
 - https://rules.kr328.app/apkcombo.yaml
 
