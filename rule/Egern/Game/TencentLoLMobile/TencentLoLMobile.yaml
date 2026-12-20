@@ -1,0 +1,10 @@
+# NAME: TencentLoLMobile
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:29:25
+# DOMAIN-SUFFIX: 3
+# TOTAL: 3
+domain_suffix_set:
+  - riotcdn.net
+  - riotgames.com
+  - wr.pvp.net

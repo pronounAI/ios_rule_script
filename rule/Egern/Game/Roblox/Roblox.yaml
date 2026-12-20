@@ -1,0 +1,14 @@
+# NAME: Roblox
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:29:25
+# DOMAIN-SUFFIX: 1
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 1
+# TOTAL: 3
+domain_suffix_set:
+  - rbxcdn.com
+domain_keyword_set:
+  - roblox
+user_agent_set:
+  - Roblox*

@@ -1,0 +1,25 @@
+# NAME: GameDownloadCN
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:29:25
+# DOMAIN: 15
+# DOMAIN-SUFFIX: 1
+# TOTAL: 16
+domain_set:
+  - assets1.xboxlive.cn
+  - assets2.xboxlive.cn
+  - cdn-ali.content.steamchina.com
+  - cdn-qc.content.steamchina.com
+  - cdn-ws.content.steamchina.com
+  - dl.delivery.mp.microsoft.com
+  - dl.steam.clngaa.com
+  - epicgames-download1-1251447533.file.myqcloud.com
+  - st.dl.bscstorage.net
+  - st.dl.eccdnx.com
+  - steampipe.steamcontent.tnkjmec.com
+  - tlu.dl.delivery.mp.microsoft.com
+  - trts.baishancdnx.cn
+  - uplaypc-s-ubisoft.cdn.ubionline.com.cn
+  - xz.pphimalayanrt.com
+domain_suffix_set:
+  - pdl.wow.battlenet.com.cn
