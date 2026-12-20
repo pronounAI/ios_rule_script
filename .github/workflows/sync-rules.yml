@@ -1,0 +1,49 @@
+name: Sync rules
+
+on:
+  schedule:
+    # Daily 04:17 Asia/Tokyo (19:17 UTC)
+    - cron: "17 19 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/sync_rules.py"
+      - ".github/workflows/sync-rules.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-rules
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch upstream sources and regenerate rules
+        run: python3 tools/sync_rules.py | tee /tmp/sync-report.txt
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rule tools
+          if git diff --cached --quiet; then
+            echo "No rule changes."
+            exit 0
+          fi
+          git commit -m "sync rules $(date -u +%Y-%m-%d)"
+          git push
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo '## Rule sync report'
+            echo '```'
+            head -100 /tmp/sync-report.txt || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
