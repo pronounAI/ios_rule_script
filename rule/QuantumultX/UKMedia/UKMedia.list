@@ -1,12 +1,12 @@
 # NAME: UKMedia
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:02
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # HOST: 6
+# HOST-SUFFIX: 21
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 22
 # USER-AGENT: 3
-# TOTAL: 33
+# TOTAL: 32
 HOST,itvpnp.live.ott.irdeto.com,UKMedia
 HOST,itvpnp.stage.ott.irdeto.com,UKMedia
 HOST,itvpnpmobile-a.akamaihd.net,UKMedia
@@ -14,7 +14,6 @@ HOST,vod-dash-ww-live.akamaized.net,UKMedia
 HOST,vod-thumb-ww-live.akamaized.net,UKMedia
 HOST,vs-cmaf-pushb-ww-live.akamaized.net,UKMedia
 HOST-SUFFIX,bb-static.com,UKMedia
-HOST-SUFFIX,bbc,UKMedia
 HOST-SUFFIX,bbc-reporting-api.app,UKMedia
 HOST-SUFFIX,bbc.co,UKMedia
 HOST-SUFFIX,bbc.co.uk,UKMedia

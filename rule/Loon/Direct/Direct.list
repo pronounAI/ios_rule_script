@@ -1,12 +1,14 @@
 # NAME: Direct
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-08-12 02:08:14
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # DOMAIN: 56
-# DOMAIN-KEYWORD: 36
 # DOMAIN-SUFFIX: 139
+# DOMAIN-KEYWORD: 36
+# PROCESS-NAME: 36
 # USER-AGENT: 1
-# TOTAL: 232
+# URL-REGEX: 2
+# TOTAL: 270
 DOMAIN,ad.10010.com
 DOMAIN,ad.12306.cn
 DOMAIN,ain.bgm.tv
@@ -238,4 +240,42 @@ DOMAIN-KEYWORD,wb_ad
 DOMAIN-KEYWORD,weather-adge.apple.com
 DOMAIN-KEYWORD,weather-edge.apple.com
 DOMAIN-KEYWORD,westlawchina
+PROCESS-NAME,BaiduNetdisk_mac
+PROCESS-NAME,BitComet
+PROCESS-NAME,ClashX
+PROCESS-NAME,DownloadService
+PROCESS-NAME,Folx
+PROCESS-NAME,LocalSend
+PROCESS-NAME,LogiOptions
+PROCESS-NAME,LogiOptionsDaemon
+PROCESS-NAME,NetTransport
+PROCESS-NAME,SunloginClient_Desktop
+PROCESS-NAME,SunloginClient_Helper
+PROCESS-NAME,Thunder
+PROCESS-NAME,ThunderVIP
+PROCESS-NAME,Transmission
+PROCESS-NAME,UUBooster
+PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrentHelper
+PROCESS-NAME,amuled
+PROCESS-NAME,aria2c
+PROCESS-NAME,clash
+PROCESS-NAME,cloudflared
+PROCESS-NAME,fdm
+PROCESS-NAME,parsecd
+PROCESS-NAME,privoxy
+PROCESS-NAME,qBittorrent
+PROCESS-NAME,qbittorrent*
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,ss-local
+PROCESS-NAME,tailscaled
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,transmission-qt
+PROCESS-NAME,trojan
+PROCESS-NAME,trojan-go
+PROCESS-NAME,uTorrent
+PROCESS-NAME,v2ray
+PROCESS-NAME,xray
 USER-AGENT,%E8%BF%85%E9%9B%B7
+URL-REGEX,^https?:\/\/app\.bilibili\.com\/x\/v2\/splash\/brand\/set
+URL-REGEX,^https?:\/\/www\.didapinche\.com\/app\/adstat.*&ad_type=(ride_paid|benefits)

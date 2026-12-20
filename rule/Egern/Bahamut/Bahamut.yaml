@@ -1,0 +1,17 @@
+# NAME: Bahamut
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 6
+domain_set:
+  - bahamut.akamaized.net
+  - gamer-cds.cdn.hinet.net
+  - gamer2-cds.cdn.hinet.net
+domain_suffix_set:
+  - bahamut.com.tw
+  - gamer.com.tw
+user_agent_set:
+  - Anime*

@@ -1,10 +1,11 @@
 # NAME: XiaoMi
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-16 03:24:05
-# DOMAIN-SUFFIX: 148
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 153
 # IP-CIDR: 9
-# TOTAL: 157
+# PROCESS-NAME: 2
+# TOTAL: 164
 DOMAIN-SUFFIX,408399.com
 DOMAIN-SUFFIX,408399.net
 DOMAIN-SUFFIX,816798.net
@@ -50,6 +51,7 @@ DOMAIN-SUFFIX,mi-cache.com
 DOMAIN-SUFFIX,mi-cdn.com
 DOMAIN-SUFFIX,mi-customer.com
 DOMAIN-SUFFIX,mi-dun.com
+DOMAIN-SUFFIX,mi-fds.com
 DOMAIN-SUFFIX,mi-idc.com
 DOMAIN-SUFFIX,mi-img.com
 DOMAIN-SUFFIX,mi-img1.com
@@ -63,6 +65,7 @@ DOMAIN-SUFFIX,mi.com
 DOMAIN-SUFFIX,mi.com.cn
 DOMAIN-SUFFIX,mi0.cc
 DOMAIN-SUFFIX,mi1.cc
+DOMAIN-SUFFIX,miaibox.com
 DOMAIN-SUFFIX,miav-cse.avlyun.com
 DOMAIN-SUFFIX,micoce.com.cn
 DOMAIN-SUFFIX,micode.cn
@@ -114,6 +117,7 @@ DOMAIN-SUFFIX,thumb-yz69.kuaipandata.com
 DOMAIN-SUFFIX,thumb-yz96.kuaipandata.com
 DOMAIN-SUFFIX,timipc.com
 DOMAIN-SUFFIX,tj1-miui-bn-stage01.kscn
+DOMAIN-SUFFIX,tjqonline.cn
 DOMAIN-SUFFIX,wali.com
 DOMAIN-SUFFIX,xiaoaiassist.com
 DOMAIN-SUFFIX,xiaoaiscan.net
@@ -123,6 +127,7 @@ DOMAIN-SUFFIX,xiaomi.com
 DOMAIN-SUFFIX,xiaomi.net
 DOMAIN-SUFFIX,xiaomi.open.qingting.fm
 DOMAIN-SUFFIX,xiaomi.org
+DOMAIN-SUFFIX,xiaomiauto.com
 DOMAIN-SUFFIX,xiaomicache.com
 DOMAIN-SUFFIX,xiaomicorp.cn
 DOMAIN-SUFFIX,xiaomicorp.com
@@ -153,6 +158,7 @@ DOMAIN-SUFFIX,xlaomi.net
 DOMAIN-SUFFIX,youpin.cn
 DOMAIN-SUFFIX,youpin.com.cn
 DOMAIN-SUFFIX,zhutidasai.com
+DOMAIN-SUFFIX,zmifi.com
 IP-CIDR,110.43.63.242/32,no-resolve
 IP-CIDR,111.205.195.120/30,no-resolve
 IP-CIDR,111.205.195.124/31,no-resolve
@@ -162,3 +168,5 @@ IP-CIDR,120.133.33.222/32,no-resolve
 IP-CIDR,47.241.176.221/32,no-resolve
 IP-CIDR,58.220.58.152/31,no-resolve
 IP-CIDR,58.220.59.2/32,no-resolve
+PROCESS-NAME,com.xiaomi.mibrain.speech
+PROCESS-NAME,小米云服务.exe

@@ -1,10 +1,10 @@
 # NAME: Japonx
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:58
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 9
 # HOST-KEYWORD: 2
-# HOST-SUFFIX: 8
-# TOTAL: 10
+# TOTAL: 11
 HOST-SUFFIX,japonx.com,Japonx
 HOST-SUFFIX,japonx.net,Japonx
 HOST-SUFFIX,japonx.tv,Japonx
@@ -13,5 +13,6 @@ HOST-SUFFIX,japronx.com,Japonx
 HOST-SUFFIX,japronx.net,Japonx
 HOST-SUFFIX,japronx.tv,Japonx
 HOST-SUFFIX,japronx.vip,Japonx
+HOST-SUFFIX,z18r.com,Japonx
 HOST-KEYWORD,japonx,Japonx
 HOST-KEYWORD,japronx,Japonx

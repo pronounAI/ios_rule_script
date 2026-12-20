@@ -1,0 +1,16 @@
+# NAME: Cake
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 3
+# TOTAL: 7
+domain_set:
+  - d1koerlbtsmkf8.cloudfront.net
+  - d31wl6mro6753i.cloudfront.net
+  - static-mycake.pstatic.net
+  - vstatic-mycake.pstatic.net
+domain_suffix_set:
+  - cake.day
+  - cakeapp.me
+  - mycake.me

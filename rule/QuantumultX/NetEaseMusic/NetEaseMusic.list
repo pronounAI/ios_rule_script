@@ -1,7 +1,7 @@
 # NAME: NetEaseMusic
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:29
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # HOST: 1
 # HOST-SUFFIX: 9
 # IP-CIDR: 18
@@ -17,8 +17,6 @@ HOST-SUFFIX,music.126.net,NetEaseMusic
 HOST-SUFFIX,music.163.com,NetEaseMusic
 HOST-SUFFIX,music.163.com.163jiasu.com,NetEaseMusic
 HOST-SUFFIX,yun-app.net,NetEaseMusic
-USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*,NetEaseMusic
-USER-AGENT,NeteaseMusic*,NetEaseMusic
 IP-CIDR,101.71.154.241/32,NetEaseMusic
 IP-CIDR,103.126.92.132/31,NetEaseMusic
 IP-CIDR,112.13.119.17/32,NetEaseMusic
@@ -37,3 +35,5 @@ IP-CIDR,47.100.127.239/32,NetEaseMusic
 IP-CIDR,59.111.128.0/17,NetEaseMusic
 IP-CIDR,59.111.19.33/32,NetEaseMusic
 IP-CIDR,59.111.21.14/31,NetEaseMusic
+USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*,NetEaseMusic
+USER-AGENT,NeteaseMusic*,NetEaseMusic

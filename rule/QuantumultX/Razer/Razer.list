@@ -1,8 +1,15 @@
 # NAME: Razer
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 2
-# TOTAL: 2
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 9
+# TOTAL: 9
 HOST-SUFFIX,razer.com,Razer
+HOST-SUFFIX,razerapi.com,Razer
+HOST-SUFFIX,razerofficial.com,Razer
+HOST-SUFFIX,razersupport.com,Razer
+HOST-SUFFIX,razersynapse.com,Razer
 HOST-SUFFIX,razerzone.com,Razer
+HOST-SUFFIX,razerzone.jp,Razer
+HOST-SUFFIX,respawnbyrazer.com,Razer
+HOST-SUFFIX,rzr.to,Razer

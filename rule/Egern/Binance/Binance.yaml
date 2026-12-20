@@ -1,0 +1,77 @@
+# NAME: Binance
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 14
+# DOMAIN-SUFFIX: 44
+# IP-CIDR: 7
+# TOTAL: 65
+no_resolve: true
+domain_set:
+  - aad90d5c0e88c4b4285bd912f64d970d-1403944741.ap-northeast-1.elb.amazonaws.com
+  - addfd325e6e3.cdn4.forter.com
+  - b2d8207c-e08a-45cd-bc97-268da85016d2-addfd325e6e3.cdn.forter.com
+  - bin-prod-new-websocket-alb-1463526464.ap-northeast-1.elb.amazonaws.com
+  - crt.r2m01.amazontrust.com
+  - crt.rootca1.amazontrust.com
+  - crt.rootg2.amazontrust.com
+  - d3sknckuh1o9tg.cloudfront.net
+  - domain-config-1306379396.file.myqcloud.com
+  - m.api.forter.com
+  - public-1306379396.file.myqcloud.com
+  - public.nftstatic.com
+  - static-file-1306379396.file.myqcloud.com
+  - www.binance.click
+domain_suffix_set:
+  - appsflayer.com
+  - binance.cc
+  - binance.charity
+  - binance.cloud
+  - binance.co
+  - binance.com
+  - binance.im
+  - binance.info
+  - binance.me
+  - binance.net
+  - binance.org
+  - binance.us
+  - binance.vision
+  - binanceapi.com
+  - binancecnt.com
+  - binancezh.be
+  - binancezh.biz
+  - binancezh.cc
+  - binancezh.co
+  - binancezh.com
+  - binancezh.info
+  - binancezh.ink
+  - binancezh.kim
+  - binancezh.link
+  - binancezh.live
+  - binancezh.mobi
+  - binancezh.net
+  - binancezh.pro
+  - binancezh.sh
+  - binancezh.top
+  - bnappzh.co
+  - bnbstatic.com
+  - bnbzh.ac
+  - bntrace.com
+  - bscdnweb.com
+  - saasexch.cc
+  - saasexch.co
+  - saasexch.com
+  - saasexch.io
+  - yingwangtech.cc
+  - yingwangtech.cloud
+  - yingwangtech.club
+  - yingwangtech.mobi
+  - yingwangtech.net
+ip_cidr_set:
+  - 13.248.135.87/32
+  - 35.77.148.188/32
+  - 47.107.127.135/32
+  - 47.107.32.31/32
+  - 47.107.98.27/32
+  - 52.68.117.1/32
+  - 54.150.106.1/32

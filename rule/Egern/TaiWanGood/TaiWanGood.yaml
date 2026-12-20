@@ -1,0 +1,14 @@
+# NAME: TaiWanGood
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# USER-AGENT: 1
+# TOTAL: 3
+domain_set:
+  - hamifans.emome.net
+domain_suffix_set:
+  - skyking.com.tw
+user_agent_set:
+  - TaiwanGood*

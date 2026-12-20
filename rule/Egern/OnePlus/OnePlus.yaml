@@ -1,0 +1,14 @@
+# NAME: OnePlus
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+domain_suffix_set:
+  - h2os.com
+  - oneplus.cn
+  - oneplus.com
+  - oneplus.net
+  - oneplusbbs.com
+  - oneplusmobile.com
+  - opstatics.com

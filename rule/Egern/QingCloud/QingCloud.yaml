@@ -1,0 +1,19 @@
+# NAME: QingCloud
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 12
+# TOTAL: 12
+domain_suffix_set:
+  - anybox.com
+  - frontwize.com
+  - kubesphere.com.cn
+  - qingcache.com
+  - qingcloud.cn
+  - qingcloud.com
+  - qingcloud.com.cn
+  - qingstor.com
+  - qingstorage.com
+  - quanxiangyun.com
+  - routewize.com
+  - yunify.com

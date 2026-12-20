@@ -1,0 +1,17 @@
+# NAME: PikPak
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 7
+# DOMAIN-KEYWORD: 1
+# TOTAL: 8
+domain_suffix_set:
+  - dlandroid.rcv.sandai.net
+  - hub5idx.v6.shub.sandai.net
+  - hub5pn.wap.sandai.net
+  - hub5pnc.sandai.net
+  - hub5pr.v6.phub.sandai.net
+  - hubciddata.sandai.net
+  - mypikpak.com
+domain_keyword_set:
+  - mypikpak

@@ -1,0 +1,18 @@
+# NAME: LineTV
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
+# USER-AGENT: 1
+# TOTAL: 7
+domain_set:
+  - d17lx9ucc6k9fc.cloudfront.net
+domain_suffix_set:
+  - chocotv.com.tw
+  - d3c7rimkq79yfu.cloudfront.net
+  - line-cdn.net
+  - line-scdn.net
+  - linetv.tw
+user_agent_set:
+  - LINE%20TV*

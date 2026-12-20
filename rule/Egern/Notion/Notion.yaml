@@ -1,0 +1,12 @@
+# NAME: Notion
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 5
+# TOTAL: 5
+domain_suffix_set:
+  - notion-static.com
+  - notion.com
+  - notion.new
+  - notion.site
+  - notion.so

@@ -1,0 +1,20 @@
+# NAME: Zoho
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
+domain_suffix_set:
+  - zoho.com
+  - zoho.com.au
+  - zoho.eu
+  - zoho.in
+  - zohocdn.com
+  - zohomeetups.com
+  - zohomerchandise.com
+  - zohopublic.com
+  - zohoschools.com
+  - zohostatic.com
+  - zohostatic.in
+  - zohouniversity.com
+  - zohowebstatic.com

@@ -1,14 +1,16 @@
 # NAME: China
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
-# IP-CIDR: 17
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 3735
+# DOMAIN-KEYWORD: 10
+# DOMAIN-WILDCARD: 1
+# IP-CIDR: 11
 # IP-CIDR6: 4
-# USER-AGENT: 31
-# TOTAL: 3752
+# GEOIP: 1
+# USER-AGENT: 33
+# TOTAL: 3806
 .00cdn.com
 .0123456789.com
 .0379home.com
@@ -16,6 +18,7 @@
 .05sun.com
 .0759job.com
 .10010.com
+.10086.cn
 .100bt.com
 .100offer.com
 .11467.com
@@ -30,6 +33,7 @@
 .116cd.com
 .116cd.net
 .119you.com
+.12306.cn
 .12306.com
 .123juzi.com
 .123juzi.net
@@ -68,6 +72,7 @@
 .17zuoye.net
 .18183.com
 .188.com
+.189.cn
 .1905.com
 .19yxw.com
 .1huizhan.com
@@ -102,6 +107,7 @@
 .3533.com
 .356884.com
 .360-jr.com
+.360.cn
 .360.com
 .360.net
 .360aiyi.com
@@ -290,12 +296,14 @@
 .aardio.com
 .abc-ca.com
 .abchina.com
+.abchina.com.cn
 .abercrombie.com
 .abhouses.com
 .acadn.com
 .acctdns.com
 .acctdns.net
 .acetaffy.club
+.acfun.cn
 .acfun.tv
 .acg.tv
 .acgvideo.com
@@ -303,7 +311,6 @@
 .acplay.net
 .acs.org
 .acwing.com
-.adimages.sina.com.hk
 .admin5.com
 .adobesc.com
 .adxvip.com
@@ -328,11 +335,13 @@
 .aip.org
 .aipage.com
 .aipai.com
+.aiqicha.com
 .air-matters.com
 .air-matters.io
 .airchangan.com
 .airchinacargo.com
 .airguilin.com
+.airhotels.cn
 .aisee.tv
 .aiskycn.com
 .aitransfy.com
@@ -440,7 +449,6 @@
 .apaas-zone-test.com
 .apabi.com
 .apcdns.net
-.api.crisp.chat
 .apifox.com
 .apigwtencent.com
 .apimkt.net
@@ -454,6 +462,7 @@
 .applysquare.com
 .applysquare.net
 .appshike.com
+.appstore.com
 .aps.org
 .arpun.com
 .ascelibrary.org
@@ -463,8 +472,10 @@
 .asme.org
 .astm.org
 .atatech.org
+.autohome.com.cn
 .autonavi.com
 .avicsec.com
+.aweray.com
 .awesome-hd.me
 .b23.tv
 .b2byao.com
@@ -543,7 +554,6 @@
 .bilibili.cc
 .bilibili.com
 .bilibili.net
-.bilibili.tv
 .bilibiligame.co
 .bilibiligame.net
 .bilibilipay.com
@@ -583,6 +593,7 @@
 .bmj.com
 .bobbns.com
 .bobo.com
+.boc.cn
 .bocamchina.com
 .bocaviation.com
 .boccfc.cc
@@ -655,6 +666,7 @@
 .carnoc.com
 .cas.org
 .ccb.com
+.ccb.com.cn
 .ccbcos.com
 .ccbfund.com
 .ccbfutures.com
@@ -663,6 +675,7 @@
 .ccbseoul.com
 .ccbxt.com
 .ccgslb.com
+.ccgslb.com.cn
 .ccgslb.net
 .ccnew.com
 .cctalk.com
@@ -758,6 +771,7 @@
 .chaoxingv.com
 .chashebao.com
 .chazhengla.com
+.chdbits.co
 .che168.com
 .checkzeit.com
 .cheng.xin
@@ -938,6 +952,7 @@
 .cmbchina.com
 .cmbi.com.hk
 .cmbimg.com
+.cmbt.cn
 .cmbuat.com
 .cmbwinglungbank.com
 .cmcm.com
@@ -1016,6 +1031,7 @@
 .cqccn.com
 .cqvip.com
 .cr173.com
+.crashlytics.com
 .crggcn.com
 .crsky.com
 .cryuantafund.com
@@ -1105,6 +1121,7 @@
 .deepin.io
 .deepin.org
 .deepinos.org
+.deepseek.com
 .dengguobi.com
 .develenv.com
 .devui.design
@@ -1123,6 +1140,7 @@
 .dianwannan.com
 .dida365.com
 .didi-food.com
+.didi.cn
 .didialift.com
 .didiaustralia.blog
 .didichuxing.com
@@ -1134,6 +1152,7 @@
 .dingtalk.com
 .dingtalk.net
 .dingtalkapps.com
+.dingtalkcloud.com
 .dingxiang-inc.com
 .diopic.net
 .discuz.net
@@ -1141,7 +1160,6 @@
 .diyiyou.com
 .dj99.com
 .dl-vip.pcfaster.baidu.co.th
-.dl.delivery.mp.microsoft.com
 .dler.cloud
 .dlgslb.net
 .dlnel.com
@@ -1177,9 +1195,11 @@
 .douban.com
 .douban.fm
 .doubanio.com
+.doubao.com
 .douxie.com
 .douyin.com
 .douyincdn.com
+.douyinfe.com
 .douyinliving.com
 .douyinpic.com
 .douyinstatic.com
@@ -1189,6 +1209,8 @@
 .douyuscdn.com
 .douyutv.com
 .downcc.com
+.download-cdn.jetbrains.com.cn
+.download.jetbrains.com.cn
 .downxia.com
 .downyi.com
 .dpfile.com
@@ -1249,6 +1271,7 @@
 .ecjobhome.com
 .ecloud-gdu.com
 .ecombdapi.com
+.edu.cn
 .edu4399.com
 .eduei.com
 .eeyy.com
@@ -1305,7 +1328,10 @@
 .feimaoyun.com
 .feiniaomy.com
 .feishu.net
+.feishuapp.com
 .feishucdn.com
+.feishudoc.com
+.feishuimg.com
 .feishupkg.com
 .feizhu.com
 .feng.com
@@ -1456,6 +1482,7 @@
 .gotokeep.com
 .gotolink.net
 .goufw.com
+.gov.cn
 .govqcloud.com
 .gowinamc.com
 .gracg.com
@@ -1563,8 +1590,10 @@
 .hikunpeng.net
 .hisilicon.com
 .hitv.com
+.hiwifi.com
 .hiyd.com
 .hjapi.com
+.hjfile.cn
 .hkgcloudcs.com
 .hkserversolution.com
 .hktheone.com
@@ -1629,7 +1658,11 @@
 .huochepiao.com
 .huocheso.com
 .huoshan.com
+.huoshancdn.com
+.huoshanimg.com
+.huoshanlive.com
 .huoshanstatic.com
+.huoshanvod.com
 .huoshanzhibo.com
 .hupu.com
 .hupucdn.com
@@ -1648,6 +1681,7 @@
 .hxcdn.net
 .hxfy888.com
 .hxsd.com
+.hypercachenode.com
 .hz.pre.tbusergw.taobao.net
 .hz.tbusergw.taobao.net
 .i360mall.com
@@ -1673,6 +1707,7 @@
 .icbc.co.kr
 .icbc.co.nl
 .icbc.com.au
+.icbc.com.cn
 .icbc.com.es
 .icbc.com.kh
 .icbc.com.kw
@@ -1721,10 +1756,15 @@
 .idcgcloudcs.com
 .idcquan.com
 .idongdong.com
+.idouyinliving.com
+.idouyinpic.com
+.idouyinstatic.com
+.idouyinvod.com
 .idqqimg.com
 .ieee.org
 .iemiq.com
 .iesdouyin.com
+.iesdouyin.net
 .ifanr.com
 .ifanr.in
 .ifanrusercontent.com
@@ -1741,6 +1781,10 @@
 .ihappystudio.com
 .iheima.com
 .ihuman.com
+.ihuoshanimg.com
+.ihuoshanlive.com
+.ihuoshanstatic.com
+.ihuoshanvod.com
 .ihykb.com
 .ijiandao.com
 .ijinshan.com
@@ -1769,7 +1813,6 @@
 .iop.org
 .ip-cdn.com
 .ip.la
-.ip138.com
 .ipanda.com
 .ipanda.net
 .ipapark.com
@@ -2007,6 +2050,7 @@
 .kaopu001.com
 .karger.com
 .kaspersky-labs.com
+.kaspersky.com.cn
 .kcbebank.com
 .keboyunxiao.com
 .kechuang.org
@@ -2016,6 +2060,7 @@
 .ketangpai.com
 .kf5.com
 .kgimg.com
+.kimi.com
 .kimiss.com
 .kingdee.com
 .kingsoft.com
@@ -2142,7 +2187,6 @@
 .letvcdn.com
 .letvcloud.com
 .letvimg.com
-.lf-rc1.yhgfb-cn-static.com
 .lhzq.com
 .liangxinyao.com
 .lianjia.com
@@ -2173,6 +2217,7 @@
 .livechina.com
 .liweijia.com
 .lixinger.com
+.liyuans.com
 .lizhi.fm
 .lizhi.io
 .lizhifm.com
@@ -2222,7 +2267,6 @@
 .lxjapp.com
 .lxway.com
 .ly.com
-.m-team.cc
 .m1.run
 .m6.run
 .m9.run
@@ -2425,6 +2469,7 @@
 .nicaifu.com
 .nihaoafrica.org
 .nim-lang-cn.org
+.nlark.com
 .nmrdata.com
 .nnthink.com
 .nomuraoi-sec.com
@@ -2443,7 +2488,6 @@
 .nzsiteres.com
 .nzwgs.com
 .oadz.com
-.oascentral.sina.com.hk
 .ocwms.com
 .oecd-ilibrary.org
 .oeeee.com
@@ -2487,6 +2531,7 @@
 .oracle-tencent.net
 .oracle.com
 .oray.com
+.oray.net
 .orient-fund.com
 .osapublishing.org
 .oschina.net
@@ -2520,6 +2565,7 @@
 .pcbeta.com
 .pchome.net
 .pcpop.com
+.pddcdn.com
 .pddpic.com
 .peccn.com
 .pglstatp-toutiao.com
@@ -2536,6 +2582,7 @@
 .pinduoduo.com
 .pinduoduo.net
 .pingan.com
+.pingan.com.cn
 .pingan.com.hk
 .pingplusplus.com
 .pingwest.com
@@ -2653,8 +2700,10 @@
 .qiyipic.com
 .qiyukf.com
 .qizuang.com
+.qlogo.cn
 .qnsdk.com
 .qnssl.com
+.qpic.cn
 .qq.cn.com
 .qq.com
 .qq.design
@@ -2689,6 +2738,7 @@
 .rainclassroom.com
 .rarbg.to
 .raychase.net
+.raylink.live
 .rdfybk.com
 .readnovel.com
 .realcybertron.com
@@ -2696,12 +2746,14 @@
 .realmebbs.com
 .realmemobile.com
 .redacted.ch
+.rednotecdn.com
 .renren-inc.com
 .renren.com
 .resset.com
 .rfchost.com
 .rj.m.taobao.co
 .rmwxgame.com
+.rnote.com
 .rockyenglish.com
 .rong360.com
 .rongechain.com
@@ -2784,6 +2836,7 @@
 .shifen.com
 .shijiexia.com
 .shimo.im
+.shimonote.com
 .shixiseng.com
 .shmetro.com
 .shoujihuifu.com
@@ -2808,6 +2861,7 @@
 .sina.net
 .sinaapp.com
 .sinaedge.com
+.sinaimg.cn
 .sinaimg.com
 .sinajs.com
 .sinesafe.com
@@ -2820,6 +2874,7 @@
 .skysea.com
 .slk1.net
 .sllssrq.com
+.sm.ms
 .smartisan.com
 .smtcdns.com
 .smtcdns.net
@@ -2859,6 +2914,7 @@
 .spcdntipbak.com
 .spcloudhw.com
 .spcloudhw.net
+.speedtest.net
 .speedws.info
 .speedws.org
 .speiyou.com
@@ -2895,7 +2951,10 @@
 .suningestate.com
 .suningholdings.com
 .sunlife-everbright.com
+.sunlogin.net
 .sunrtb.com
+.supercachenet.com
+.supercachenode.com
 .supercell.com
 .superlib.com
 .superlib.net
@@ -3069,6 +3128,7 @@
 .tmtsmartrun.com
 .tmzvps.com
 .tobosu.com
+.todesk.com
 .tom.com
 .tongdun.net
 .tongji.linezing.com
@@ -3097,7 +3157,6 @@
 .tpyzq.com
 .tracup.com
 .travelsky.com
-.trellocdn.com
 .trip.com
 .tripcdn.com
 .trunktech.com
@@ -3168,6 +3227,7 @@
 .uhasadmin.com
 .uiwow.com
 .ulikecam.com
+.ultracachenode.com
 .um.run
 .umajor.net
 .umeng.com
@@ -3192,7 +3252,6 @@
 .upai.com
 .upaiyun.com
 .upcdn.net
-.update.microsoft.com
 .upe.net
 .upyun.com
 .urselect.com
@@ -3239,6 +3298,8 @@
 .vobao.com
 .vodtcbk.com
 .volceapplog.com
+.volcengine.com
+.volcengineapi.com
 .volces.com
 .volcvod.com
 .vpgame.com
@@ -3275,6 +3336,7 @@
 .wegame.com
 .wegamedeveloper.com
 .wegameplus.com
+.weibo.cn
 .weibo.com
 .weibocdn.com
 .weicaifu.com
@@ -3314,7 +3376,6 @@
 .windows10zj.com
 .windows7en.com
 .windowsupdate.com
-.windowsupdate.microsoft.com
 .windowszj.com
 .winegame.net
 .winwin7.com
@@ -3340,7 +3401,9 @@
 .worldscientific.com
 .woyaogexing.com
 .woyoo.com
+.wps.cn
 .wps.com
+.wpscdn.com
 .wqiis.com
 .wrating.com
 .wscdns.com
@@ -3479,6 +3542,7 @@
 .yfscdn.net
 .yh31.com
 .yhd.com
+.yhgfb-cn-static.com
 .yicai.com
 .yiche.com
 .yigao.com
@@ -3541,6 +3605,7 @@
 .ypppt.com
 .yqb.com
 .yrz.name
+.ysepay.cn
 .ysepay.com
 .yslyhr.com
 .ysten.com
@@ -3682,19 +3747,13 @@
 .zyh365.com
 .zzdtec.com
 analytics.strava.com
-blzddist1-a.akamaihd.net
-cdn.angruo.com
 client.amplifi.com
 download.jetbrains.com
-download.microsoft.com
 images-cn.ssl-images-amazon.com
 ip.istatmenus.app
 kc.kexinshe.com
-ntservicepack.microsoft.com
 origin-a.akamaihd.ne
-origin-a.akamaihd.net
 sms.imagetasks.com
-steamcommunity-a.akamaihd.net
 weixin.com
 www.libvideo.com
 www.yxssp.com

@@ -1,11 +1,12 @@
 # NAME: Crypto
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:20:01
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # DOMAIN: 1
+# DOMAIN-SUFFIX: 240
 # DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 196
-# TOTAL: 201
+# PROCESS-NAME: 3
+# TOTAL: 248
 DOMAIN,token-api.metaswap.codefi.network
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,1ml.com
@@ -20,6 +21,35 @@ DOMAIN-SUFFIX,asproex.com
 DOMAIN-SUFFIX,asproexapi.com
 DOMAIN-SUFFIX,avax.network
 DOMAIN-SUFFIX,bibox.com
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.co
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.im
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binance.net
+DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,binanceapi.com
+DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancezh.be
+DOMAIN-SUFFIX,binancezh.biz
+DOMAIN-SUFFIX,binancezh.cc
+DOMAIN-SUFFIX,binancezh.co
+DOMAIN-SUFFIX,binancezh.com
+DOMAIN-SUFFIX,binancezh.info
+DOMAIN-SUFFIX,binancezh.ink
+DOMAIN-SUFFIX,binancezh.kim
+DOMAIN-SUFFIX,binancezh.link
+DOMAIN-SUFFIX,binancezh.live
+DOMAIN-SUFFIX,binancezh.mobi
+DOMAIN-SUFFIX,binancezh.net
+DOMAIN-SUFFIX,binancezh.pro
+DOMAIN-SUFFIX,binancezh.sh
+DOMAIN-SUFFIX,binancezh.top
 DOMAIN-SUFFIX,bisq.io
 DOMAIN-SUFFIX,bisq.network
 DOMAIN-SUFFIX,bitbank.cc
@@ -120,7 +150,6 @@ DOMAIN-SUFFIX,ewapool.net
 DOMAIN-SUFFIX,f2pool.com
 DOMAIN-SUFFIX,filecoin.io
 DOMAIN-SUFFIX,flashbots.net
-DOMAIN-SUFFIX,fragment.com
 DOMAIN-SUFFIX,ftx.com
 DOMAIN-SUFFIX,gate.ac
 DOMAIN-SUFFIX,gate.io
@@ -131,7 +160,19 @@ DOMAIN-SUFFIX,hbfile.net
 DOMAIN-SUFFIX,heco-scan.com
 DOMAIN-SUFFIX,hecochain.com
 DOMAIN-SUFFIX,hecoview.com
+DOMAIN-SUFFIX,huobi.br.com
+DOMAIN-SUFFIX,huobi.co.ma
+DOMAIN-SUFFIX,huobi.com
+DOMAIN-SUFFIX,huobi.me
+DOMAIN-SUFFIX,huobi.pro
+DOMAIN-SUFFIX,huobi.sc
+DOMAIN-SUFFIX,huobi.ug
+DOMAIN-SUFFIX,huobi.ws
+DOMAIN-SUFFIX,huobiasia.vip
+DOMAIN-SUFFIX,huobigroup.com
+DOMAIN-SUFFIX,huobitoken.com
 DOMAIN-SUFFIX,icodrops.com
+DOMAIN-SUFFIX,infura.io
 DOMAIN-SUFFIX,intotheblock.com
 DOMAIN-SUFFIX,ipfs.io
 DOMAIN-SUFFIX,jaxx.io
@@ -161,6 +202,10 @@ DOMAIN-SUFFIX,nonfungible.com
 DOMAIN-SUFFIX,nyctale.io
 DOMAIN-SUFFIX,okex.com
 DOMAIN-SUFFIX,oklink.com
+DOMAIN-SUFFIX,okx-dns.com
+DOMAIN-SUFFIX,okx-dns1.com
+DOMAIN-SUFFIX,okx-dns2.com
+DOMAIN-SUFFIX,okx.com
 DOMAIN-SUFFIX,opensea.io
 DOMAIN-SUFFIX,optimism.io
 DOMAIN-SUFFIX,pancakeswap.com
@@ -207,3 +252,6 @@ DOMAIN-KEYWORD,binance
 DOMAIN-KEYWORD,huobi
 DOMAIN-KEYWORD,metamask
 DOMAIN-KEYWORD,okx
+PROCESS-NAME,Binance.exe
+PROCESS-NAME,Huobi.exe
+PROCESS-NAME,OKX.exe

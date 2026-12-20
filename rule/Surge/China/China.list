@@ -1,16 +1,13 @@
 # NAME: China
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-06-22 02:36:19
-# DOMAIN: 17
-# DOMAIN-KEYWORD: 9
-# DOMAIN-SUFFIX: 3674
-# IP-CIDR: 17
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-KEYWORD: 10
+# IP-CIDR: 11
 # IP-CIDR6: 4
-# USER-AGENT: 31
-# TOTAL: 3752
-DOMAIN-SUFFIX,cn
-DOMAIN-SUFFIX,ms
+# USER-AGENT: 33
+# TOTAL: 58
+DOMAIN-KEYWORD,-cn
 DOMAIN-KEYWORD,.tmall.com
 DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,alipay
@@ -21,7 +18,6 @@ DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,officecdn
 DOMAIN-KEYWORD,taobao
 IP-CIDR,1.255.62.0/24,no-resolve
-IP-CIDR,101.32.104.0/21,no-resolve
 IP-CIDR,101.32.118.0/23,no-resolve
 IP-CIDR,101.32.96.0/20,no-resolve
 IP-CIDR,119.28.28.28/32,no-resolve
@@ -29,12 +25,7 @@ IP-CIDR,120.195.181.180/32,no-resolve
 IP-CIDR,129.226.0.0/16,no-resolve
 IP-CIDR,182.254.116.0/24,no-resolve
 IP-CIDR,183.128.0.0/11,no-resolve
-IP-CIDR,183.131.48.0/20,no-resolve
 IP-CIDR,185.188.32.0/22,no-resolve
-IP-CIDR,185.188.32.0/24,no-resolve
-IP-CIDR,185.188.33.0/24,no-resolve
-IP-CIDR,185.188.34.0/24,no-resolve
-IP-CIDR,185.188.35.0/24,no-resolve
 IP-CIDR,203.205.238.0/23,no-resolve
 IP-CIDR,203.205.254.0/23,no-resolve
 IP-CIDR6,2a0b:b580::/48,no-resolve
@@ -51,6 +42,7 @@ USER-AGENT,*Vainglory*
 USER-AGENT,AdBlock*
 USER-AGENT,Best%20Trace*
 USER-AGENT,MegaWerewolf*
+USER-AGENT,MicroMessenger Client*
 USER-AGENT,MicroMessenger%20Client
 USER-AGENT,MicroMessenger*
 USER-AGENT,MicroMessengerClient*
@@ -71,4 +63,5 @@ USER-AGENT,cmblife*
 USER-AGENT,eusoft_ting_en_iphone
 USER-AGENT,hearthstone*
 USER-AGENT,hide*
+USER-AGENT,osee2unifiedRelease*
 USER-AGENT,ting_en

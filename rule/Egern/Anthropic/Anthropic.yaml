@@ -1,0 +1,12 @@
+# NAME: Anthropic
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 2
+# TOTAL: 3
+domain_set:
+  - servd-anthropic-website.b-cdn.net
+domain_suffix_set:
+  - anthropic.com
+  - claude.ai

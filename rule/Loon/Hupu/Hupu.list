@@ -1,9 +1,9 @@
 # NAME: Hupu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:35
-# DOMAIN-SUFFIX: 12
-# TOTAL: 12
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 13
+# TOTAL: 13
 DOMAIN-SUFFIX,afpchinesesports.com
 DOMAIN-SUFFIX,goalhi.cn
 DOMAIN-SUFFIX,hellof1.com
@@ -15,4 +15,5 @@ DOMAIN-SUFFIX,hupu.io
 DOMAIN-SUFFIX,hupucdn.com
 DOMAIN-SUFFIX,hupujrs.com
 DOMAIN-SUFFIX,shihuo.cn
+DOMAIN-SUFFIX,shihuocdn.cn
 DOMAIN-SUFFIX,vwanjia.com

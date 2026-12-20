@@ -1,0 +1,13 @@
+# NAME: Comodo
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+domain_suffix_set:
+  - comodo.com
+  - comodo.net
+  - comodoca.com
+  - comodoca2.com
+  - comodoca3.com
+  - comodoca4.com

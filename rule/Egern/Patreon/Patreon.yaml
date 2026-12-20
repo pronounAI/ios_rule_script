@@ -1,0 +1,13 @@
+# NAME: Patreon
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+domain_set:
+  - live-patreon-marketing.pantheonsite.io
+domain_suffix_set:
+  - patreon.com
+  - patreoncommunity.com
+  - patreonusercontent.com

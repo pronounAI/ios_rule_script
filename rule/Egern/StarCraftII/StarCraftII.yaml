@@ -1,0 +1,16 @@
+# NAME: StarCraftII
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# IP-CIDR: 8
+# TOTAL: 8
+no_resolve: true
+ip_cidr_set:
+  - 103.4.114.233/32
+  - 185.60.112.157/32
+  - 185.60.112.158/32
+  - 185.60.114.159/32
+  - 202.9.67.254/32
+  - 222.231.22.1/32
+  - 24.105.30.129/32
+  - 24.105.62.129/32

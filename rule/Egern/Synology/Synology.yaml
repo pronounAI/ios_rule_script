@@ -1,0 +1,30 @@
+# NAME: Synology
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 17
+# DOMAIN-KEYWORD: 1
+# TOTAL: 19
+domain_set:
+  - d2f0395ykn6hxb.cloudfront.net
+domain_suffix_set:
+  - diskstation.me
+  - dscloud.biz
+  - dscloud.me
+  - dscloud.mobi
+  - dsmunas.com
+  - dsmunas.net
+  - dsmunas.org
+  - familyds.com
+  - familyds.net
+  - familyds.org
+  - i234.me
+  - myds.com
+  - quickconnect.to
+  - synodns.com
+  - synology.cn
+  - synology.com
+  - synology.me
+domain_keyword_set:
+  - synology

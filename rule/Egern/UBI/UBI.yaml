@@ -1,0 +1,13 @@
+# NAME: UBI
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+domain_suffix_set:
+  - ubi.com
+  - ubisoft-orbit-savegames.s3.amazonaws.com
+  - ubisoft-uplay-savegames.s3.amazonaws.com
+  - ubisoft.com
+  - ubisoftconnect.com
+  - uplay.com

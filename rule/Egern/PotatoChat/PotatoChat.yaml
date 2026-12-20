@@ -1,0 +1,11 @@
+# NAME: PotatoChat
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# IP-CIDR: 3
+# TOTAL: 3
+no_resolve: true
+ip_cidr_set:
+  - 13.251.24.0/24
+  - 13.251.41.0/24
+  - 17.252.156.0/23

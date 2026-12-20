@@ -1,0 +1,14 @@
+# NAME: XiamiMusic
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 2
+# TOTAL: 5
+domain_suffix_set:
+  - xiami.com
+  - xiami.fm
+  - xiami.net
+user_agent_set:
+  - walkman*
+  - xiami*

@@ -1,0 +1,40 @@
+# NAME: Verisign
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 33
+# TOTAL: 33
+domain_suffix_set:
+  - verisign.asia
+  - verisign.biz
+  - verisign.ch
+  - verisign.co.in
+  - verisign.co.uk
+  - verisign.com
+  - verisign.com.au
+  - verisign.com.br
+  - verisign.com.cn
+  - verisign.com.es
+  - verisign.com.hk
+  - verisign.com.sg
+  - verisign.com.tw
+  - verisign.com.vn
+  - verisign.de
+  - verisign.dk
+  - verisign.es
+  - verisign.fr
+  - verisign.hk
+  - verisign.in
+  - verisign.info
+  - verisign.jobs
+  - verisign.mobi
+  - verisign.name
+  - verisign.net
+  - verisign.org
+  - verisign.pro
+  - verisign.se
+  - verisign.sg
+  - verisign.tw
+  - verisign.us
+  - verisign.vn
+  - verisigninc.com

@@ -1,16 +1,10 @@
 # NAME: Tencent
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-10-20 02:09:09
-# DOMAIN-SUFFIX: 2498
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # IP-CIDR: 20
 # USER-AGENT: 5
-# TOTAL: 2523
-USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
-USER-AGENT,QQ%E9%9F%B3%E4%B9%90
-USER-AGENT,TencentMidasConnect*
-USER-AGENT,live4iphone*
-USER-AGENT,qqlive4iphone*
+# TOTAL: 25
 IP-CIDR,101.32.104.4/32
 IP-CIDR,101.32.104.41/32
 IP-CIDR,101.32.104.56/32
@@ -31,3 +25,8 @@ IP-CIDR,150.138.137.0/32
 IP-CIDR,150.139.143.0/32
 IP-CIDR,27.159.95.0/32
 IP-CIDR,58.58.81.129/32
+USER-AGENT,MOO%E9%9F%B3%E4%B9%90*
+USER-AGENT,QQ%E9%9F%B3%E4%B9%90
+USER-AGENT,TencentMidasConnect*
+USER-AGENT,live4iphone*
+USER-AGENT,qqlive4iphone*

@@ -1,11 +1,12 @@
 # NAME: KugouKuwo
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:36
-# HOST-SUFFIX: 19
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 28
 # IP-CIDR: 90
-# TOTAL: 109
+# TOTAL: 118
 HOST-SUFFIX,2496.cn,KugouKuwo
+HOST-SUFFIX,fanxingliveshow.com,KugouKuwo
 HOST-SUFFIX,gouwo.com,KugouKuwo
 HOST-SUFFIX,kgimg.com,KugouKuwo
 HOST-SUFFIX,kglink.cn,KugouKuwo
@@ -17,7 +18,15 @@ HOST-SUFFIX,kufm.cn,KugouKuwo
 HOST-SUFFIX,kugoo.com,KugouKuwo
 HOST-SUFFIX,kugou.com,KugouKuwo
 HOST-SUFFIX,kugou.net,KugouKuwo
+HOST-SUFFIX,kugouaudio.com,KugouKuwo
 HOST-SUFFIX,kugouipv6.com,KugouKuwo
+HOST-SUFFIX,kugoukid.com,KugouKuwo
+HOST-SUFFIX,kugouliveshow.com,KugouKuwo
+HOST-SUFFIX,kugouringtone.com,KugouKuwo
+HOST-SUFFIX,kugousenior.com,KugouKuwo
+HOST-SUFFIX,kugoustore.com,KugouKuwo
+HOST-SUFFIX,kugouvoice.com,KugouKuwo
+HOST-SUFFIX,kugouyouth.com,KugouKuwo
 HOST-SUFFIX,kumi.com,KugouKuwo
 HOST-SUFFIX,kuwo.cn,KugouKuwo
 HOST-SUFFIX,shuoba.com,KugouKuwo

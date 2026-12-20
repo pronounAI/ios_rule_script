@@ -1,9 +1,9 @@
 # NAME: QiNiuYun
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:37
-# DOMAIN-SUFFIX: 53
-# TOTAL: 53
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 54
+# TOTAL: 54
 DOMAIN-SUFFIX,atlab.ai
 DOMAIN-SUFFIX,cdnhub.net
 DOMAIN-SUFFIX,cloudappl.com
@@ -56,4 +56,5 @@ DOMAIN-SUFFIX,qnsdk.com
 DOMAIN-SUFFIX,qnssl.com
 DOMAIN-SUFFIX,qnydns.com
 DOMAIN-SUFFIX,qnydns.net
+DOMAIN-SUFFIX,staticfile.net
 DOMAIN-SUFFIX,staticfile.org

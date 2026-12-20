@@ -1,14 +1,11 @@
 # NAME: Alibaba
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-08-12 02:08:43
-# DOMAIN-SUFFIX: 1266
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # IP-CIDR: 53
 # IP-CIDR6: 1
-# TOTAL: 1320
-DOMAIN-SUFFIX,alibaba
-DOMAIN-SUFFIX,taobao
-DOMAIN-SUFFIX,tmall
+# PROCESS-NAME: 1
+# TOTAL: 55
 IP-CIDR,103.206.40.0/22
 IP-CIDR,103.38.56.0/22
 IP-CIDR,103.52.196.0/22
@@ -63,3 +60,4 @@ IP-CIDR,72.254.0.0/16
 IP-CIDR,8.128.0.0/10
 IP-CIDR,8.208.0.0/12
 IP-CIDR6,2400:b200::/32
+PROCESS-NAME,com.taobao.taobao

@@ -1,0 +1,13 @@
+# NAME: Weibo
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 3
+# DOMAIN-KEYWORD: 1
+# TOTAL: 4
+domain_suffix_set:
+  - weibo.cn
+  - weibo.com
+  - weibocdn.com
+domain_keyword_set:
+  - weibo

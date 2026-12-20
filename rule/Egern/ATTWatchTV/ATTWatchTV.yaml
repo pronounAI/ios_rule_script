@@ -1,0 +1,13 @@
+# NAME: ATTWatchTV
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 6
+# TOTAL: 6
+domain_suffix_set:
+  - att.tv
+  - atttvnow.com
+  - attwatchtv.com
+  - directv.com
+  - dtvce.com
+  - nettyinternet.com

@@ -1,0 +1,15 @@
+# NAME: QuickConnect
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 3
+# TOTAL: 6
+domain_set:
+  - account.synology.com
+  - global.quickconnect.cn
+  - sns.synology.com
+domain_suffix_set:
+  - download.synology.com
+  - quickconnect.com
+  - quickconnect.to

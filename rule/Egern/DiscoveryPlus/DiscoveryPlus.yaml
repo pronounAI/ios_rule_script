@@ -1,0 +1,22 @@
+# NAME: DiscoveryPlus
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 11
+# USER-AGENT: 2
+# TOTAL: 13
+domain_suffix_set:
+  - disco-api.com
+  - discovery.com
+  - discoveryplus.co.uk
+  - discoveryplus.com
+  - discoveryplus.in
+  - dnitv.com
+  - fwmrm.net
+  - getblueshift.com
+  - litix.io
+  - mobile-collector.newrelic.com
+  - uplynk.com
+user_agent_set:
+  - DPlus*
+  - discovery+*

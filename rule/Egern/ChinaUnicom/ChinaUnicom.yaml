@@ -1,0 +1,55 @@
+# NAME: ChinaUnicom
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 44
+# IP-CIDR: 1
+# TOTAL: 45
+no_resolve: true
+domain_suffix_set:
+  - 10010.cn
+  - 10010.com
+  - 10010.com.cn
+  - 10010.net
+  - 10155.com
+  - 114menhu.com
+  - 169ol.com
+  - 17wo.cn
+  - chinaunicom.cn
+  - chinaunicom.com
+  - chinaunicom.com.cn
+  - chinaunicom.com.hk
+  - chinaunicombidding.cn
+  - chinaunicomglobal.com
+  - cu5gaia.cn
+  - cu5gaia.com
+  - cuecp.cn
+  - cuguplus.com
+  - cuniq.com
+  - cupb.cn
+  - e-engine.com.cn
+  - gd10010.cn
+  - gd116114.net.cn
+  - gd165.com
+  - gnoc.com.cn
+  - mucfc.com
+  - mychinaunicom.com
+  - smartont.net
+  - unicomgd.com
+  - unicompayment.cn
+  - unicompayment.com
+  - unicompayment.net
+  - unicompayment.org
+  - unimip.cn
+  - wo-adv.cn
+  - wo-link.tech
+  - wo.cn
+  - wo.com.cn
+  - wo116114.com
+  - wobaif.com
+  - wocloud.com.cn
+  - wom186.com
+  - woread.com.cn
+  - wosms.cn
+ip_cidr_set:
+  - 113.200.56.63/32

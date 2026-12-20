@@ -1,0 +1,17 @@
+# NAME: BritboxUK
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# TOTAL: 8
+domain_set:
+  - itvpnp.live.ott.irdeto.com
+  - itvpnp.stage.ott.irdeto.com
+domain_suffix_set:
+  - bb-static.com
+  - bbc.co.uk
+  - britbox.co.uk
+  - britbox.com
+  - itv.com
+  - massive-itv.com

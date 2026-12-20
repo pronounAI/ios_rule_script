@@ -1,11 +1,9 @@
 # NAME: Scholar
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-28 02:48:40
-# HOST: 1
-# HOST-SUFFIX: 230
-# TOTAL: 231
-HOST,scholar.google.com,Scholar
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 296
+# TOTAL: 296
 HOST-SUFFIX,1lib.cloud,Scholar
 HOST-SUFFIX,1lib.domains,Scholar
 HOST-SUFFIX,1lib.education,Scholar
@@ -69,9 +67,11 @@ HOST-SUFFIX,clarivate.com,Scholar
 HOST-SUFFIX,cnki.net,Scholar
 HOST-SUFFIX,computer.org,Scholar
 HOST-SUFFIX,computingreviews.com,Scholar
+HOST-SUFFIX,comsoc.org,Scholar
 HOST-SUFFIX,cqvip.com,Scholar
 HOST-SUFFIX,crossref.org,Scholar
 HOST-SUFFIX,csiro.au,Scholar
+HOST-SUFFIX,datasheets360.com,Scholar
 HOST-SUFFIX,de1lib.org,Scholar
 HOST-SUFFIX,deepdyve.com,Scholar
 HOST-SUFFIX,degruyter.com,Scholar
@@ -84,6 +84,8 @@ HOST-SUFFIX,els-cdn.com,Scholar
 HOST-SUFFIX,elsevier-ae.com,Scholar
 HOST-SUFFIX,elsevier.com,Scholar
 HOST-SUFFIX,elsevier.io,Scholar
+HOST-SUFFIX,embs.org,Scholar
+HOST-SUFFIX,emcs.org,Scholar
 HOST-SUFFIX,emerald.com,Scholar
 HOST-SUFFIX,endnote.com,Scholar
 HOST-SUFFIX,engineeringvillage.com,Scholar
@@ -95,13 +97,52 @@ HOST-SUFFIX,gale.com,Scholar
 HOST-SUFFIX,galegroup.com,Scholar
 HOST-SUFFIX,geoscienceworld.org,Scholar
 HOST-SUFFIX,ggsrv.com,Scholar
+HOST-SUFFIX,globalspec.com,Scholar
+HOST-SUFFIX,grss-ieee.org,Scholar
 HOST-SUFFIX,hindawi.com,Scholar
 HOST-SUFFIX,hk1lib.org,Scholar
 HOST-SUFFIX,ic.ac.uk,Scholar
 HOST-SUFFIX,icevirtuallibrary.com,Scholar
+HOST-SUFFIX,ieee-aess.org,Scholar
+HOST-SUFFIX,ieee-cas.org,Scholar
+HOST-SUFFIX,ieee-ccnc.org,Scholar
+HOST-SUFFIX,ieee-ceda.org,Scholar
+HOST-SUFFIX,ieee-ecce.org,Scholar
+HOST-SUFFIX,ieee-edusociety.org,Scholar
+HOST-SUFFIX,ieee-ies.org,Scholar
+HOST-SUFFIX,ieee-ims.org,Scholar
+HOST-SUFFIX,ieee-into-focus.org,Scholar
+HOST-SUFFIX,ieee-isto.org,Scholar
+HOST-SUFFIX,ieee-npss.org,Scholar
+HOST-SUFFIX,ieee-pels.org,Scholar
+HOST-SUFFIX,ieee-pes.org,Scholar
+HOST-SUFFIX,ieee-ras.org,Scholar
+HOST-SUFFIX,ieee-region6.org,Scholar
+HOST-SUFFIX,ieee-sensors.org,Scholar
+HOST-SUFFIX,ieee-tems.org,Scholar
+HOST-SUFFIX,ieee-uffc.org,Scholar
+HOST-SUFFIX,ieee-vics.org,Scholar
+HOST-SUFFIX,ieee.ca,Scholar
 HOST-SUFFIX,ieee.org,Scholar
+HOST-SUFFIX,ieee.tv,Scholar
+HOST-SUFFIX,ieeeaps.org,Scholar
 HOST-SUFFIX,ieeecomputer.org,Scholar
 HOST-SUFFIX,ieeecomputersociety.org,Scholar
+HOST-SUFFIX,ieeecsc.org,Scholar
+HOST-SUFFIX,ieeecss.org,Scholar
+HOST-SUFFIX,ieeeday.org,Scholar
+HOST-SUFFIX,ieeedeis.org,Scholar
+HOST-SUFFIX,ieeefoundation.org,Scholar
+HOST-SUFFIX,ieeemagnetics.org,Scholar
+HOST-SUFFIX,ieeemce.org,Scholar
+HOST-SUFFIX,ieeenano.org,Scholar
+HOST-SUFFIX,ieeeoes.org,Scholar
+HOST-SUFFIX,ieeer10.org,Scholar
+HOST-SUFFIX,ieeer5.org,Scholar
+HOST-SUFFIX,ieeer8.org,Scholar
+HOST-SUFFIX,ieeesmc.org,Scholar
+HOST-SUFFIX,ieeesystemscouncil.org,Scholar
+HOST-SUFFIX,ieeeusa.org,Scholar
 HOST-SUFFIX,imf.org,Scholar
 HOST-SUFFIX,imperial.ac.uk,Scholar
 HOST-SUFFIX,imperial.insendi.com,Scholar
@@ -110,6 +151,7 @@ HOST-SUFFIX,informs.org,Scholar
 HOST-SUFFIX,iop.org,Scholar
 HOST-SUFFIX,isca-speech.org,Scholar
 HOST-SUFFIX,isiknowledge.com,Scholar
+HOST-SUFFIX,itsoc.org,Scholar
 HOST-SUFFIX,jamanetwork.com,Scholar
 HOST-SUFFIX,japanknowledge.com,Scholar
 HOST-SUFFIX,jbc.org,Scholar
@@ -130,12 +172,25 @@ HOST-SUFFIX,liebertpub.com,Scholar
 HOST-SUFFIX,literatumonline.com,Scholar
 HOST-SUFFIX,ma1lib.org,Scholar
 HOST-SUFFIX,madsrevolution.net,Scholar
+HOST-SUFFIX,mathematica.com,Scholar
+HOST-SUFFIX,mathworks.cn,Scholar
+HOST-SUFFIX,mathworks.co.jp,Scholar
+HOST-SUFFIX,mathworks.co.kr,Scholar
+HOST-SUFFIX,mathworks.co.uk,Scholar
+HOST-SUFFIX,mathworks.com,Scholar
+HOST-SUFFIX,mathworks.com.au,Scholar
+HOST-SUFFIX,mathworks.de,Scholar
+HOST-SUFFIX,mathworks.fr,Scholar
+HOST-SUFFIX,mathworks.in,Scholar
+HOST-SUFFIX,mathworks.nl,Scholar
+HOST-SUFFIX,mathworks.se,Scholar
+HOST-SUFFIX,matlab.com,Scholar
 HOST-SUFFIX,mdpi.com,Scholar
-HOST-SUFFIX,mit,Scholar
 HOST-SUFFIX,mit.edu,Scholar
 HOST-SUFFIX,mit.net,Scholar
 HOST-SUFFIX,mitpressjournals.org,Scholar
 HOST-SUFFIX,mpg.de,Scholar
+HOST-SUFFIX,mtt.org,Scholar
 HOST-SUFFIX,myilibrary.com,Scholar
 HOST-SUFFIX,nature.com,Scholar
 HOST-SUFFIX,ncbi.nlm.nih.gov,Scholar
@@ -168,6 +223,7 @@ HOST-SUFFIX,oxfordscholarlyeditions.com,Scholar
 HOST-SUFFIX,oxfordscholarship.com,Scholar
 HOST-SUFFIX,oxfordwesternmusic.com,Scholar
 HOST-SUFFIX,peerj.com,Scholar
+HOST-SUFFIX,photonicssociety.org,Scholar
 HOST-SUFFIX,physiology.org,Scholar
 HOST-SUFFIX,pkulaw.com,Scholar
 HOST-SUFFIX,plos.org,Scholar
@@ -195,6 +251,7 @@ HOST-SUFFIX,semanticscholar.org,Scholar
 HOST-SUFFIX,serialssolutions.com,Scholar
 HOST-SUFFIX,sg1lib.org,Scholar
 HOST-SUFFIX,siam.org,Scholar
+HOST-SUFFIX,signalprocessingsociety.org,Scholar
 HOST-SUFFIX,silverchair-cdn.com,Scholar
 HOST-SUFFIX,singlelogin.app,Scholar
 HOST-SUFFIX,singlelogin.me,Scholar
@@ -203,13 +260,16 @@ HOST-SUFFIX,spiedigitallibrary.org,Scholar
 HOST-SUFFIX,springer.com,Scholar
 HOST-SUFFIX,springerlink.com,Scholar
 HOST-SUFFIX,springernature.com,Scholar
+HOST-SUFFIX,standardsuniversity.org,Scholar
 HOST-SUFFIX,statsmakemecry.com,Scholar
 HOST-SUFFIX,tandf.co.uk,Scholar
 HOST-SUFFIX,tandfonline.com,Scholar
 HOST-SUFFIX,taylorandfrancis.com,Scholar
 HOST-SUFFIX,taylorfrancis.com,Scholar
+HOST-SUFFIX,technologyandsociety.org,Scholar
+HOST-SUFFIX,techstreet.com,Scholar
 HOST-SUFFIX,thelancet.com,Scholar
-HOST-SUFFIX,turnitin.com,Scholar
+HOST-SUFFIX,tryengineering.org,Scholar
 HOST-SUFFIX,uchicago.edu,Scholar
 HOST-SUFFIX,ucla.edu,Scholar
 HOST-SUFFIX,ukwhoswho.com,Scholar
@@ -217,17 +277,21 @@ HOST-SUFFIX,umass.edu,Scholar
 HOST-SUFFIX,un.org,Scholar
 HOST-SUFFIX,uni-bielefeld.de,Scholar
 HOST-SUFFIX,universitypressscholarship.com,Scholar
-HOST-SUFFIX,uq.edu.au,Scholar
-HOST-SUFFIX,uq.h5p.com,Scholar
 HOST-SUFFIX,veryshortintroductions.com,Scholar
+HOST-SUFFIX,vtsociety.org,Scholar
 HOST-SUFFIX,wanfangdata.com,Scholar
-HOST-SUFFIX,wanfangdata.com.cn,Scholar
 HOST-SUFFIX,webofknowledge.com,Scholar
 HOST-SUFFIX,webofscience.com,Scholar
 HOST-SUFFIX,westlaw.com,Scholar
 HOST-SUFFIX,westlawchina.com,Scholar
 HOST-SUFFIX,wiley.com,Scholar
 HOST-SUFFIX,wkap.nl,Scholar
+HOST-SUFFIX,wolfram.co.uk,Scholar
+HOST-SUFFIX,wolfram.com,Scholar
+HOST-SUFFIX,wolframalpha.com,Scholar
+HOST-SUFFIX,wolframalpha.net,Scholar
+HOST-SUFFIX,wolframcdn.com,Scholar
+HOST-SUFFIX,wolframcloud.com,Scholar
 HOST-SUFFIX,worldbank.org,Scholar
 HOST-SUFFIX,worldscientific.com,Scholar
 HOST-SUFFIX,yale.edu,Scholar

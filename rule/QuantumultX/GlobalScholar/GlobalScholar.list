@@ -1,11 +1,9 @@
 # NAME: GlobalScholar
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-05-28 02:51:09
-# HOST: 1
-# HOST-SUFFIX: 229
-# TOTAL: 230
-HOST,scholar.google.com,GlobalScholar
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 296
+# TOTAL: 296
 HOST-SUFFIX,1lib.cloud,GlobalScholar
 HOST-SUFFIX,1lib.domains,GlobalScholar
 HOST-SUFFIX,1lib.education,GlobalScholar
@@ -66,11 +64,14 @@ HOST-SUFFIX,cambridgeschoolshakespeare.com,GlobalScholar
 HOST-SUFFIX,cas.org,GlobalScholar
 HOST-SUFFIX,cell.com,GlobalScholar
 HOST-SUFFIX,clarivate.com,GlobalScholar
+HOST-SUFFIX,cnki.net,GlobalScholar
 HOST-SUFFIX,computer.org,GlobalScholar
 HOST-SUFFIX,computingreviews.com,GlobalScholar
+HOST-SUFFIX,comsoc.org,GlobalScholar
 HOST-SUFFIX,cqvip.com,GlobalScholar
 HOST-SUFFIX,crossref.org,GlobalScholar
 HOST-SUFFIX,csiro.au,GlobalScholar
+HOST-SUFFIX,datasheets360.com,GlobalScholar
 HOST-SUFFIX,de1lib.org,GlobalScholar
 HOST-SUFFIX,deepdyve.com,GlobalScholar
 HOST-SUFFIX,degruyter.com,GlobalScholar
@@ -83,6 +84,8 @@ HOST-SUFFIX,els-cdn.com,GlobalScholar
 HOST-SUFFIX,elsevier-ae.com,GlobalScholar
 HOST-SUFFIX,elsevier.com,GlobalScholar
 HOST-SUFFIX,elsevier.io,GlobalScholar
+HOST-SUFFIX,embs.org,GlobalScholar
+HOST-SUFFIX,emcs.org,GlobalScholar
 HOST-SUFFIX,emerald.com,GlobalScholar
 HOST-SUFFIX,endnote.com,GlobalScholar
 HOST-SUFFIX,engineeringvillage.com,GlobalScholar
@@ -94,13 +97,52 @@ HOST-SUFFIX,gale.com,GlobalScholar
 HOST-SUFFIX,galegroup.com,GlobalScholar
 HOST-SUFFIX,geoscienceworld.org,GlobalScholar
 HOST-SUFFIX,ggsrv.com,GlobalScholar
+HOST-SUFFIX,globalspec.com,GlobalScholar
+HOST-SUFFIX,grss-ieee.org,GlobalScholar
 HOST-SUFFIX,hindawi.com,GlobalScholar
 HOST-SUFFIX,hk1lib.org,GlobalScholar
 HOST-SUFFIX,ic.ac.uk,GlobalScholar
 HOST-SUFFIX,icevirtuallibrary.com,GlobalScholar
+HOST-SUFFIX,ieee-aess.org,GlobalScholar
+HOST-SUFFIX,ieee-cas.org,GlobalScholar
+HOST-SUFFIX,ieee-ccnc.org,GlobalScholar
+HOST-SUFFIX,ieee-ceda.org,GlobalScholar
+HOST-SUFFIX,ieee-ecce.org,GlobalScholar
+HOST-SUFFIX,ieee-edusociety.org,GlobalScholar
+HOST-SUFFIX,ieee-ies.org,GlobalScholar
+HOST-SUFFIX,ieee-ims.org,GlobalScholar
+HOST-SUFFIX,ieee-into-focus.org,GlobalScholar
+HOST-SUFFIX,ieee-isto.org,GlobalScholar
+HOST-SUFFIX,ieee-npss.org,GlobalScholar
+HOST-SUFFIX,ieee-pels.org,GlobalScholar
+HOST-SUFFIX,ieee-pes.org,GlobalScholar
+HOST-SUFFIX,ieee-ras.org,GlobalScholar
+HOST-SUFFIX,ieee-region6.org,GlobalScholar
+HOST-SUFFIX,ieee-sensors.org,GlobalScholar
+HOST-SUFFIX,ieee-tems.org,GlobalScholar
+HOST-SUFFIX,ieee-uffc.org,GlobalScholar
+HOST-SUFFIX,ieee-vics.org,GlobalScholar
+HOST-SUFFIX,ieee.ca,GlobalScholar
 HOST-SUFFIX,ieee.org,GlobalScholar
+HOST-SUFFIX,ieee.tv,GlobalScholar
+HOST-SUFFIX,ieeeaps.org,GlobalScholar
 HOST-SUFFIX,ieeecomputer.org,GlobalScholar
 HOST-SUFFIX,ieeecomputersociety.org,GlobalScholar
+HOST-SUFFIX,ieeecsc.org,GlobalScholar
+HOST-SUFFIX,ieeecss.org,GlobalScholar
+HOST-SUFFIX,ieeeday.org,GlobalScholar
+HOST-SUFFIX,ieeedeis.org,GlobalScholar
+HOST-SUFFIX,ieeefoundation.org,GlobalScholar
+HOST-SUFFIX,ieeemagnetics.org,GlobalScholar
+HOST-SUFFIX,ieeemce.org,GlobalScholar
+HOST-SUFFIX,ieeenano.org,GlobalScholar
+HOST-SUFFIX,ieeeoes.org,GlobalScholar
+HOST-SUFFIX,ieeer10.org,GlobalScholar
+HOST-SUFFIX,ieeer5.org,GlobalScholar
+HOST-SUFFIX,ieeer8.org,GlobalScholar
+HOST-SUFFIX,ieeesmc.org,GlobalScholar
+HOST-SUFFIX,ieeesystemscouncil.org,GlobalScholar
+HOST-SUFFIX,ieeeusa.org,GlobalScholar
 HOST-SUFFIX,imf.org,GlobalScholar
 HOST-SUFFIX,imperial.ac.uk,GlobalScholar
 HOST-SUFFIX,imperial.insendi.com,GlobalScholar
@@ -109,6 +151,7 @@ HOST-SUFFIX,informs.org,GlobalScholar
 HOST-SUFFIX,iop.org,GlobalScholar
 HOST-SUFFIX,isca-speech.org,GlobalScholar
 HOST-SUFFIX,isiknowledge.com,GlobalScholar
+HOST-SUFFIX,itsoc.org,GlobalScholar
 HOST-SUFFIX,jamanetwork.com,GlobalScholar
 HOST-SUFFIX,japanknowledge.com,GlobalScholar
 HOST-SUFFIX,jbc.org,GlobalScholar
@@ -129,12 +172,25 @@ HOST-SUFFIX,liebertpub.com,GlobalScholar
 HOST-SUFFIX,literatumonline.com,GlobalScholar
 HOST-SUFFIX,ma1lib.org,GlobalScholar
 HOST-SUFFIX,madsrevolution.net,GlobalScholar
+HOST-SUFFIX,mathematica.com,GlobalScholar
+HOST-SUFFIX,mathworks.cn,GlobalScholar
+HOST-SUFFIX,mathworks.co.jp,GlobalScholar
+HOST-SUFFIX,mathworks.co.kr,GlobalScholar
+HOST-SUFFIX,mathworks.co.uk,GlobalScholar
+HOST-SUFFIX,mathworks.com,GlobalScholar
+HOST-SUFFIX,mathworks.com.au,GlobalScholar
+HOST-SUFFIX,mathworks.de,GlobalScholar
+HOST-SUFFIX,mathworks.fr,GlobalScholar
+HOST-SUFFIX,mathworks.in,GlobalScholar
+HOST-SUFFIX,mathworks.nl,GlobalScholar
+HOST-SUFFIX,mathworks.se,GlobalScholar
+HOST-SUFFIX,matlab.com,GlobalScholar
 HOST-SUFFIX,mdpi.com,GlobalScholar
-HOST-SUFFIX,mit,GlobalScholar
 HOST-SUFFIX,mit.edu,GlobalScholar
 HOST-SUFFIX,mit.net,GlobalScholar
 HOST-SUFFIX,mitpressjournals.org,GlobalScholar
 HOST-SUFFIX,mpg.de,GlobalScholar
+HOST-SUFFIX,mtt.org,GlobalScholar
 HOST-SUFFIX,myilibrary.com,GlobalScholar
 HOST-SUFFIX,nature.com,GlobalScholar
 HOST-SUFFIX,ncbi.nlm.nih.gov,GlobalScholar
@@ -167,6 +223,7 @@ HOST-SUFFIX,oxfordscholarlyeditions.com,GlobalScholar
 HOST-SUFFIX,oxfordscholarship.com,GlobalScholar
 HOST-SUFFIX,oxfordwesternmusic.com,GlobalScholar
 HOST-SUFFIX,peerj.com,GlobalScholar
+HOST-SUFFIX,photonicssociety.org,GlobalScholar
 HOST-SUFFIX,physiology.org,GlobalScholar
 HOST-SUFFIX,pkulaw.com,GlobalScholar
 HOST-SUFFIX,plos.org,GlobalScholar
@@ -194,6 +251,7 @@ HOST-SUFFIX,semanticscholar.org,GlobalScholar
 HOST-SUFFIX,serialssolutions.com,GlobalScholar
 HOST-SUFFIX,sg1lib.org,GlobalScholar
 HOST-SUFFIX,siam.org,GlobalScholar
+HOST-SUFFIX,signalprocessingsociety.org,GlobalScholar
 HOST-SUFFIX,silverchair-cdn.com,GlobalScholar
 HOST-SUFFIX,singlelogin.app,GlobalScholar
 HOST-SUFFIX,singlelogin.me,GlobalScholar
@@ -202,13 +260,16 @@ HOST-SUFFIX,spiedigitallibrary.org,GlobalScholar
 HOST-SUFFIX,springer.com,GlobalScholar
 HOST-SUFFIX,springerlink.com,GlobalScholar
 HOST-SUFFIX,springernature.com,GlobalScholar
+HOST-SUFFIX,standardsuniversity.org,GlobalScholar
 HOST-SUFFIX,statsmakemecry.com,GlobalScholar
 HOST-SUFFIX,tandf.co.uk,GlobalScholar
 HOST-SUFFIX,tandfonline.com,GlobalScholar
 HOST-SUFFIX,taylorandfrancis.com,GlobalScholar
 HOST-SUFFIX,taylorfrancis.com,GlobalScholar
+HOST-SUFFIX,technologyandsociety.org,GlobalScholar
+HOST-SUFFIX,techstreet.com,GlobalScholar
 HOST-SUFFIX,thelancet.com,GlobalScholar
-HOST-SUFFIX,turnitin.com,GlobalScholar
+HOST-SUFFIX,tryengineering.org,GlobalScholar
 HOST-SUFFIX,uchicago.edu,GlobalScholar
 HOST-SUFFIX,ucla.edu,GlobalScholar
 HOST-SUFFIX,ukwhoswho.com,GlobalScholar
@@ -216,17 +277,21 @@ HOST-SUFFIX,umass.edu,GlobalScholar
 HOST-SUFFIX,un.org,GlobalScholar
 HOST-SUFFIX,uni-bielefeld.de,GlobalScholar
 HOST-SUFFIX,universitypressscholarship.com,GlobalScholar
-HOST-SUFFIX,uq.edu.au,GlobalScholar
-HOST-SUFFIX,uq.h5p.com,GlobalScholar
 HOST-SUFFIX,veryshortintroductions.com,GlobalScholar
+HOST-SUFFIX,vtsociety.org,GlobalScholar
 HOST-SUFFIX,wanfangdata.com,GlobalScholar
-HOST-SUFFIX,wanfangdata.com.cn,GlobalScholar
 HOST-SUFFIX,webofknowledge.com,GlobalScholar
 HOST-SUFFIX,webofscience.com,GlobalScholar
 HOST-SUFFIX,westlaw.com,GlobalScholar
 HOST-SUFFIX,westlawchina.com,GlobalScholar
 HOST-SUFFIX,wiley.com,GlobalScholar
 HOST-SUFFIX,wkap.nl,GlobalScholar
+HOST-SUFFIX,wolfram.co.uk,GlobalScholar
+HOST-SUFFIX,wolfram.com,GlobalScholar
+HOST-SUFFIX,wolframalpha.com,GlobalScholar
+HOST-SUFFIX,wolframalpha.net,GlobalScholar
+HOST-SUFFIX,wolframcdn.com,GlobalScholar
+HOST-SUFFIX,wolframcloud.com,GlobalScholar
 HOST-SUFFIX,worldbank.org,GlobalScholar
 HOST-SUFFIX,worldscientific.com,GlobalScholar
 HOST-SUFFIX,yale.edu,GlobalScholar

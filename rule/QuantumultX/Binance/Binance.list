@@ -1,18 +1,73 @@
 # NAME: Binance
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:53
-# HOST-SUFFIX: 12
-# TOTAL: 12
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST: 14
+# HOST-SUFFIX: 44
+# IP-CIDR: 7
+# TOTAL: 65
+HOST,aad90d5c0e88c4b4285bd912f64d970d-1403944741.ap-northeast-1.elb.amazonaws.com,Binance
+HOST,addfd325e6e3.cdn4.forter.com,Binance
+HOST,b2d8207c-e08a-45cd-bc97-268da85016d2-addfd325e6e3.cdn.forter.com,Binance
+HOST,bin-prod-new-websocket-alb-1463526464.ap-northeast-1.elb.amazonaws.com,Binance
+HOST,crt.r2m01.amazontrust.com,Binance
+HOST,crt.rootca1.amazontrust.com,Binance
+HOST,crt.rootg2.amazontrust.com,Binance
+HOST,d3sknckuh1o9tg.cloudfront.net,Binance
+HOST,domain-config-1306379396.file.myqcloud.com,Binance
+HOST,m.api.forter.com,Binance
+HOST,public-1306379396.file.myqcloud.com,Binance
+HOST,public.nftstatic.com,Binance
+HOST,static-file-1306379396.file.myqcloud.com,Binance
+HOST,www.binance.click,Binance
 HOST-SUFFIX,appsflayer.com,Binance
+HOST-SUFFIX,binance.cc,Binance
+HOST-SUFFIX,binance.charity,Binance
 HOST-SUFFIX,binance.cloud,Binance
+HOST-SUFFIX,binance.co,Binance
 HOST-SUFFIX,binance.com,Binance
+HOST-SUFFIX,binance.im,Binance
+HOST-SUFFIX,binance.info,Binance
 HOST-SUFFIX,binance.me,Binance
+HOST-SUFFIX,binance.net,Binance
+HOST-SUFFIX,binance.org,Binance
+HOST-SUFFIX,binance.us,Binance
+HOST-SUFFIX,binance.vision,Binance
+HOST-SUFFIX,binanceapi.com,Binance
 HOST-SUFFIX,binancecnt.com,Binance
-HOST-SUFFIX,binancefuture.com,Binance
+HOST-SUFFIX,binancezh.be,Binance
+HOST-SUFFIX,binancezh.biz,Binance
+HOST-SUFFIX,binancezh.cc,Binance
+HOST-SUFFIX,binancezh.co,Binance
+HOST-SUFFIX,binancezh.com,Binance
+HOST-SUFFIX,binancezh.info,Binance
+HOST-SUFFIX,binancezh.ink,Binance
+HOST-SUFFIX,binancezh.kim,Binance
+HOST-SUFFIX,binancezh.link,Binance
+HOST-SUFFIX,binancezh.live,Binance
+HOST-SUFFIX,binancezh.mobi,Binance
+HOST-SUFFIX,binancezh.net,Binance
+HOST-SUFFIX,binancezh.pro,Binance
+HOST-SUFFIX,binancezh.sh,Binance
+HOST-SUFFIX,binancezh.top,Binance
 HOST-SUFFIX,bnappzh.co,Binance
 HOST-SUFFIX,bnbstatic.com,Binance
 HOST-SUFFIX,bnbzh.ac,Binance
 HOST-SUFFIX,bntrace.com,Binance
+HOST-SUFFIX,bscdnweb.com,Binance
 HOST-SUFFIX,saasexch.cc,Binance
+HOST-SUFFIX,saasexch.co,Binance
 HOST-SUFFIX,saasexch.com,Binance
+HOST-SUFFIX,saasexch.io,Binance
+HOST-SUFFIX,yingwangtech.cc,Binance
+HOST-SUFFIX,yingwangtech.cloud,Binance
+HOST-SUFFIX,yingwangtech.club,Binance
+HOST-SUFFIX,yingwangtech.mobi,Binance
+HOST-SUFFIX,yingwangtech.net,Binance
+IP-CIDR,13.248.135.87/32,Binance
+IP-CIDR,35.77.148.188/32,Binance
+IP-CIDR,47.107.127.135/32,Binance
+IP-CIDR,47.107.32.31/32,Binance
+IP-CIDR,47.107.98.27/32,Binance
+IP-CIDR,52.68.117.1/32,Binance
+IP-CIDR,54.150.106.1/32,Binance

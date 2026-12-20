@@ -1,0 +1,25 @@
+# NAME: Epic
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 15
+# DOMAIN-KEYWORD: 1
+# TOTAL: 16
+domain_suffix_set:
+  - battlebreakers.com
+  - eac-cdn.com
+  - easy.ac
+  - easyanticheat.net
+  - epicgames.com
+  - epicgames.dev
+  - fortnite.com
+  - helpshift.com
+  - paragon.com
+  - playparagon.com
+  - roborecall.com
+  - shadowcomplex.com
+  - spyjinx.com
+  - unrealengine.com
+  - unrealtournament.com
+domain_keyword_set:
+  - epicgames

@@ -1,0 +1,22 @@
+# NAME: 12306
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+domain_suffix_set:
+  - 12306.cn
+  - 95306.cn
+  - 95572.com
+  - china-railway.com.cn
+  - china-ric.com
+  - crct.com
+  - cre.cn
+  - crecc.com.cn
+  - creip.cn
+  - crscl.com.cn
+  - gzrailway.com.cn
+  - nntlj.com
+  - peoplerail.com
+  - rails.cn
+  - tdpress.com

@@ -1,13 +1,14 @@
 # NAME: TigerFintech
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-08-12 02:55:06
-# HOST-SUFFIX: 19
-# TOTAL: 19
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 20
+# TOTAL: 20
 HOST-SUFFIX,ftfast.com,TigerFintech
 HOST-SUFFIX,iotaskyt.com,TigerFintech
 HOST-SUFFIX,iotaskyty.com,TigerFintech
 HOST-SUFFIX,itiger.com,TigerFintech
+HOST-SUFFIX,itigergrowth.com,TigerFintech
 HOST-SUFFIX,itigergrowtha.com,TigerFintech
 HOST-SUFFIX,itigerup.com,TigerFintech
 HOST-SUFFIX,laohu8.com,TigerFintech

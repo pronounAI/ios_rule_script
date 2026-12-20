@@ -1,0 +1,40 @@
+# NAME: AmazonPrimeVideo
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 19
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 2
+# TOTAL: 27
+domain_set:
+  - d1v5ir2lpwr8os.cloudfront.net
+  - d22qjgkvxw22r6.cloudfront.net
+  - d25xi40x97liuc.cloudfront.net
+  - d27xxe7juh1us6.cloudfront.net
+  - dmqdd6hw24ucf.cloudfront.net
+domain_suffix_set:
+  - aiv-cdn.net
+  - aiv-delivery.net
+  - amazonprimevideo.cn
+  - amazonprimevideo.com.cn
+  - amazonprimevideos.com
+  - amazonvideo.cc
+  - amazonvideo.com
+  - atv-ps.amazon.com
+  - avodmp4s3ww-a.akamaihd.net
+  - fls-na.amazon.com
+  - llnwd.net
+  - media-amazon.com
+  - prime-video.com
+  - primevideo.cc
+  - primevideo.com
+  - primevideo.info
+  - primevideo.org
+  - primevideo.tv
+  - pv-cdn.net
+domain_keyword_set:
+  - avoddashs
+user_agent_set:
+  - InstantVideo.US*
+  - Prime%20Video*

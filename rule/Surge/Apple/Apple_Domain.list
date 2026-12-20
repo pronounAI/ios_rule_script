@@ -1,15 +1,16 @@
 # NAME: Apple
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-26 04:15:00
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # DOMAIN: 9
-# DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 1550
+# DOMAIN-SUFFIX: 1551
+# DOMAIN-KEYWORD: 9
+# DOMAIN-WILDCARD: 15
 # IP-CIDR: 10
 # IP-CIDR6: 3
 # PROCESS-NAME: 13
 # USER-AGENT: 23
-# TOTAL: 1615
+# TOTAL: 1633
 .100beatscheap.com
 .12diasdepresentesdeitunes.com
 .12diasderegalosdeitunes.cl
@@ -1014,6 +1015,7 @@
 .icloud.ch
 .icloud.com
 .icloud.com.cn
+.icloud.com.edgekey.net
 .icloud.de
 .icloud.ee
 .icloud.fi

@@ -1,0 +1,33 @@
+# NAME: TVB
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 18
+# USER-AGENT: 2
+# TOTAL: 22
+domain_set:
+  - bcbolt446c5271-a.akamaihd.net
+  - edge.api.brightcove.com
+domain_suffix_set:
+  - bigbigchannel.com.hk
+  - bigbigshop.com
+  - content.jwplatform.com
+  - encoretvb.com
+  - mytvsuper.com
+  - mytvsuperlimited.hb.omtrdc.net
+  - mytvsuperlimited.sc.omtrdc.net
+  - neigbuy.com
+  - tvb.com
+  - tvb.com.au
+  - tvbanywhere.com
+  - tvbanywhere.com.sg
+  - tvbc.com.cn
+  - tvbeventpower.com.hk
+  - tvbusa.com
+  - tvbweekly.com
+  - tvmedia.net.au
+  - videos-f.jwpsrv.com
+user_agent_set:
+  - encoreTVB*
+  - mytv*

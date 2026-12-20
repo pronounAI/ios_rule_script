@@ -1,15 +1,18 @@
 # NAME: Sohu
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:38
-# HOST-SUFFIX: 53
-# TOTAL: 53
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 57
+# TOTAL: 57
+HOST-SUFFIX,17173cdn.com,Sohu
 HOST-SUFFIX,acoloo.com,Sohu
 HOST-SUFFIX,baokang.com,Sohu
+HOST-SUFFIX,changyou.com,Sohu
 HOST-SUFFIX,didipai.com,Sohu
 HOST-SUFFIX,dm518.cn,Sohu
 HOST-SUFFIX,domeos.cn,Sohu
 HOST-SUFFIX,domeos.com.cn,Sohu
+HOST-SUFFIX,focus-img.cn,Sohu
 HOST-SUFFIX,focus.cn,Sohu
 HOST-SUFFIX,gfeel.com.cn,Sohu
 HOST-SUFFIX,ggoplay.com,Sohu
@@ -23,6 +26,7 @@ HOST-SUFFIX,itc.com.cn,Sohu
 HOST-SUFFIX,k.sohu,Sohu
 HOST-SUFFIX,m.sohu,Sohu
 HOST-SUFFIX,pinyin.cn,Sohu
+HOST-SUFFIX,playcool.com,Sohu
 HOST-SUFFIX,qd.ink,Sohu
 HOST-SUFFIX,sg.cn,Sohu
 HOST-SUFFIX,sgyeyou.com,Sohu

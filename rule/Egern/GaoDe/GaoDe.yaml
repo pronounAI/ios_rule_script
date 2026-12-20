@@ -1,0 +1,16 @@
+# NAME: GaoDe
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+domain_suffix_set:
+  - a-map.cn
+  - a-map.co
+  - a-map.link
+  - a-map.vip
+  - amap.com
+  - amapauto.com
+  - anav.com
+  - autonavi.com
+  - gaode.com

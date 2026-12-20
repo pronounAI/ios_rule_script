@@ -1,0 +1,29 @@
+# NAME: Abema
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 15
+# TOTAL: 20
+domain_set:
+  - abematv.akamaized.net
+  - ds-linear-abematv.akamaized.net
+  - ds-vod-abematv.akamaized.net
+  - linear-abematv.akamaized.net
+  - vod-abematv.akamaized.net
+domain_suffix_set:
+  - abema-tv.com
+  - abema.io
+  - abema.tv
+  - adx.promo
+  - ameba.jp
+  - amebame.com
+  - amebaownd.com
+  - amebaowndme.com
+  - ameblo.jp
+  - bucketeer.jp
+  - dokusho-ojikan.jp
+  - hayabusa.dev
+  - hayabusa.io
+  - hayabusa.media
+  - winticket.jp

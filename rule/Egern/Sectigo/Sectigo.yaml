@@ -1,0 +1,22 @@
+# NAME: Sectigo
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 15
+# TOTAL: 15
+domain_suffix_set:
+  - aoc.cat
+  - catcert.cat
+  - enterprisessl.com
+  - hackerguardian.com
+  - incommon-rsa.org
+  - instantssl.com
+  - netsolssl.com
+  - oemssl.cn
+  - optimumssl.com
+  - positivessl.com
+  - sectigo.com
+  - sectigochina.com
+  - trust-provider.cn
+  - trust-provider.com
+  - usertrust.com

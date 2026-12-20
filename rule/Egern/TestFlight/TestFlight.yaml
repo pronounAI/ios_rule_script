@@ -1,0 +1,11 @@
+# NAME: TestFlight
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+# TOTAL: 2
+domain_set:
+  - testflight.apple.com
+domain_keyword_set:
+  - testflight

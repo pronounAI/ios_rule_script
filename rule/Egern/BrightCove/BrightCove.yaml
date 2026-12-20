@@ -1,0 +1,21 @@
+# NAME: BrightCove
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+domain_suffix_set:
+  - bcove.video
+  - bcovlive-a.akamaihd.net
+  - bcovlive.io
+  - bcsecure01-a.akamaihd.net
+  - bcvp0rtal.com
+  - boltdns.net
+  - brightcove.com
+  - brightcove.imgix.net
+  - brightcove.net
+  - brightcove.services
+  - brightcovecdn.com
+  - videojs.com
+  - zencdn.net
+  - zencoder.com

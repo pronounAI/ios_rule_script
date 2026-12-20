@@ -1,0 +1,18 @@
+# NAME: DingTalk
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+domain_suffix_set:
+  - ddurl.to
+  - dg-work.cn
+  - dingding.xin
+  - dingtalk.cn
+  - dingtalk.com
+  - dingtalk.com.cn
+  - dingtalk.net
+  - dingtalkapps.com
+  - laiwang.com
+  - lwurl.to
+  - realapp.xin

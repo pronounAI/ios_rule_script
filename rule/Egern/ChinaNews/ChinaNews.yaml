@@ -1,0 +1,16 @@
+# NAME: ChinaNews
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 9
+# TOTAL: 9
+domain_suffix_set:
+  - chinanews.com
+  - chinanews.com.cn
+  - chinaqw.com
+  - cns.com.cn
+  - cnsimg.net
+  - ecns.cn
+  - inewsweek.cn
+  - jwview.com
+  - xinmeng.info

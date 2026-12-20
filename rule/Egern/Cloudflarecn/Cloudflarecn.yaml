@@ -1,0 +1,21 @@
+# NAME: Cloudflarecn
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+domain_suffix_set:
+  - cf-ns.com
+  - cf-ns.net
+  - cf-ns.site
+  - cf-ns.tech
+  - cftest5.cn
+  - cftest6.cn
+  - cftest7.com
+  - cftest8.com
+  - cloudflare-cn.com
+  - cloudflarecn.net
+  - cloudflareinsights-cn.com
+  - cloudflareprod.com
+  - cloudflarestaging.com
+  - cloudflarestoragegw.com

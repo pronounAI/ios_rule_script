@@ -1,0 +1,24 @@
+# NAME: OneDrive
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 12
+# DOMAIN-KEYWORD: 3
+# TOTAL: 15
+domain_suffix_set:
+  - livefilestore.com
+  - microsoftpersonalcontent.com
+  - oneclient.sfx.ms
+  - onedrive.com
+  - onedrive.live.com
+  - photos.live.com
+  - sharepoint.com
+  - sharepointonline.com
+  - skydrive.wns.windows.com
+  - spoprod-a.akamaihd.net
+  - storage.live.com
+  - storage.msn.com
+domain_keyword_set:
+  - 1drv
+  - onedrive
+  - skydrive

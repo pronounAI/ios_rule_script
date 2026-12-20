@@ -1,16 +1,16 @@
 # NAME: WeChat
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# DOMAIN: 7
-# DOMAIN-KEYWORD: 233
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 8
 # DOMAIN-SUFFIX: 22
-# IP-ASN: 1
-# IP-CIDR: 3
-# IP-CIDR6: 64
+# DOMAIN-KEYWORD: 233
+# IP-CIDR: 12
+# IP-CIDR6: 66
 # USER-AGENT: 2
-# TOTAL: 332
+# TOTAL: 343
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net
+DOMAIN,btrace.qq.com
 DOMAIN,dldir1.qq.com
 DOMAIN,slife.xy-asia.com
 DOMAIN,soup.v.qq.com
@@ -272,9 +272,18 @@ DOMAIN-KEYWORD,61.241.31.
 DOMAIN-KEYWORD,61.241.44.
 DOMAIN-KEYWORD,61.241.47.
 DOMAIN-KEYWORD,61.241.49.
+IP-CIDR,101.32.104.4/32,no-resolve
+IP-CIDR,101.32.104.41/32,no-resolve
+IP-CIDR,101.32.104.56/32,no-resolve
+IP-CIDR,101.32.118.25/32,no-resolve
+IP-CIDR,101.32.133.16/32,no-resolve
+IP-CIDR,101.32.133.209/32,no-resolve
+IP-CIDR,101.32.133.53/32,no-resolve
 IP-CIDR,111.30.160.0/20,no-resolve
 IP-CIDR,112.53.11.0/24,no-resolve
 IP-CIDR,112.53.20.0/24,no-resolve
+IP-CIDR,129.226.107.244/32,no-resolve
+IP-CIDR,129.226.3.47/32,no-resolve
 IP-CIDR6,2402:4e00:1020:10fb:0:9466::/112,no-resolve
 IP-CIDR6,2402:4e00:1430:2264:0:9467::/96,no-resolve
 IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad0:140a/128,no-resolve
@@ -322,6 +331,7 @@ IP-CIDR6,2409:8c5c:110:63::/72,no-resolve
 IP-CIDR6,240e:928:1400:10::/112,no-resolve
 IP-CIDR6,240e:93c:8:10::/60,no-resolve
 IP-CIDR6,240e:95c:2003:20::/60,no-resolve
+IP-CIDR6,240e:95c:3003:10::/60,no-resolve
 IP-CIDR6,240e:965:802:620::/60,no-resolve
 IP-CIDR6,240e:96c:6400:700::/60,no-resolve
 IP-CIDR6,240e:97c:18:601::/64,no-resolve
@@ -337,8 +347,8 @@ IP-CIDR6,240e:e1:aa00::/48,no-resolve
 IP-CIDR6,240e:e9:6003::/48,no-resolve
 IP-CIDR6,240e:f7:4f00:1f10::/60,no-resolve
 IP-CIDR6,240e:f7:a070:100::/60,no-resolve
+IP-CIDR6,240e:f7:a070:400::/60,no-resolve
 IP-CIDR6,240e:ff:9018:100::/60,no-resolve
 IP-CIDR6,240e:ff:f100::/44,no-resolve
-IP-ASN,132203,no-resolve
 USER-AGENT,MicroMessenger*
 USER-AGENT,WeChat*

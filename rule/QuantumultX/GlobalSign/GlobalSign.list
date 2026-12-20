@@ -1,12 +1,16 @@
 # NAME: GlobalSign
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:44
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 18
+# TOTAL: 18
+HOST-SUFFIX,alphassl.com,GlobalSign
+HOST-SUFFIX,easy-signing.com,GlobalSign
 HOST-SUFFIX,globalsign-media.com,GlobalSign
 HOST-SUFFIX,globalsign.be,GlobalSign
 HOST-SUFFIX,globalsign.ch,GlobalSign
+HOST-SUFFIX,globalsign.cloud,GlobalSign
+HOST-SUFFIX,globalsign.cn,GlobalSign
 HOST-SUFFIX,globalsign.co.uk,GlobalSign
 HOST-SUFFIX,globalsign.com,GlobalSign
 HOST-SUFFIX,globalsign.com.au,GlobalSign
@@ -17,3 +21,4 @@ HOST-SUFFIX,globalsign.eu,GlobalSign
 HOST-SUFFIX,globalsign.fr,GlobalSign
 HOST-SUFFIX,globalsign.net,GlobalSign
 HOST-SUFFIX,globalsign.nl,GlobalSign
+HOST-SUFFIX,globalsigncdn.com,GlobalSign

@@ -1,0 +1,17 @@
+# NAME: Battle
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 3
+# TOTAL: 8
+domain_set:
+  - blizzard.nefficient.co.kr
+  - blzddist1-a.akamaihd.net
+  - blzddistkr1-a.akamaihd.net
+  - bnetproduct-a.akamaihd.net
+  - cdn.blz-contentstack.com
+domain_suffix_set:
+  - battle.net
+  - battlenet.com.cn
+  - blizzard.com

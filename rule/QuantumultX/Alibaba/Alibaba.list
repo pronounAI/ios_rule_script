@@ -1,36 +1,44 @@
 # NAME: Alibaba
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-08-12 02:08:43
-# HOST-SUFFIX: 1266
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 1318
 # IP-CIDR: 53
 # IP6-CIDR: 1
-# TOTAL: 1320
+# TOTAL: 1372
 HOST-SUFFIX,10029.com,Alibaba
+HOST-SUFFIX,11222.cn,Alibaba
 HOST-SUFFIX,1688.com,Alibaba
 HOST-SUFFIX,17lai.org,Alibaba
 HOST-SUFFIX,2-class.com,Alibaba
 HOST-SUFFIX,25pp.com,Alibaba
 HOST-SUFFIX,56che.com,Alibaba
+HOST-SUFFIX,56xiniao.com,Alibaba
 HOST-SUFFIX,5945i.com,Alibaba
 HOST-SUFFIX,6tt.com,Alibaba
+HOST-SUFFIX,88cha.com,Alibaba
 HOST-SUFFIX,95095.com,Alibaba
 HOST-SUFFIX,9game.cn,Alibaba
 HOST-SUFFIX,a-isv.org,Alibaba
 HOST-SUFFIX,aa5d.com,Alibaba
 HOST-SUFFIX,aamyoe.com,Alibaba
 HOST-SUFFIX,acloudbaas.com,Alibaba
+HOST-SUFFIX,acloudrender.com,Alibaba
 HOST-SUFFIX,adhimalayandi.com,Alibaba
 HOST-SUFFIX,adigifactory.com,Alibaba
+HOST-SUFFIX,ae-rus.net,Alibaba
+HOST-SUFFIX,aedns.ru,Alibaba
+HOST-SUFFIX,aeplatform.ru,Alibaba
+HOST-SUFFIX,aestatic.net,Alibaba
 HOST-SUFFIX,afp.adchina.com,Alibaba
 HOST-SUFFIX,ahd.so,Alibaba
 HOST-SUFFIX,ajhimalayanqf.com,Alibaba
 HOST-SUFFIX,ali-expo.com,Alibaba
+HOST-SUFFIX,ali-health.com,Alibaba
 HOST-SUFFIX,aliapp-inc.com,Alibaba
 HOST-SUFFIX,aliapp.com,Alibaba
 HOST-SUFFIX,aliapp.org,Alibaba
 HOST-SUFFIX,aliappcdn.com,Alibaba
-HOST-SUFFIX,alibaba,Alibaba
 HOST-SUFFIX,alibaba-inc.com,Alibaba
 HOST-SUFFIX,alibaba.cn,Alibaba
 HOST-SUFFIX,alibaba.com,Alibaba
@@ -45,15 +53,19 @@ HOST-SUFFIX,alibabacloud.com.hk,Alibaba
 HOST-SUFFIX,alibabacloud.com.my,Alibaba
 HOST-SUFFIX,alibabacloud.com.sg,Alibaba
 HOST-SUFFIX,alibabacloud.com.tw,Alibaba
+HOST-SUFFIX,alibabacloudsso.com,Alibaba
 HOST-SUFFIX,alibabacorp.com,Alibaba
 HOST-SUFFIX,alibabadesign-enable.com,Alibaba
 HOST-SUFFIX,alibabadesign.cn,Alibaba
 HOST-SUFFIX,alibabadesign.com,Alibaba
 HOST-SUFFIX,alibabadns.com,Alibaba
 HOST-SUFFIX,alibabadoctor.com,Alibaba
+HOST-SUFFIX,alibabafonts.com,Alibaba
+HOST-SUFFIX,alibabafoundation.com,Alibaba
 HOST-SUFFIX,alibabafuturehotel.com,Alibaba
 HOST-SUFFIX,alibabagroup.com,Alibaba
 HOST-SUFFIX,alibabainno.com,Alibaba
+HOST-SUFFIX,alibabapictures.com,Alibaba
 HOST-SUFFIX,alibabaplanet.com,Alibaba
 HOST-SUFFIX,alibabastars.com,Alibaba
 HOST-SUFFIX,alibabatech.org,Alibaba
@@ -80,17 +92,21 @@ HOST-SUFFIX,alidns.cn,Alibaba
 HOST-SUFFIX,alidns.com,Alibaba
 HOST-SUFFIX,alidns.net,Alibaba
 HOST-SUFFIX,alidz.net,Alibaba
+HOST-SUFFIX,aliexpress-media.com,Alibaba
 HOST-SUFFIX,aliexpress.com,Alibaba
 HOST-SUFFIX,aliexpress.ru,Alibaba
 HOST-SUFFIX,alifanyi.com,Alibaba
+HOST-SUFFIX,aligames.com,Alibaba
 HOST-SUFFIX,aligaofang.com,Alibaba
 HOST-SUFFIX,aligenie.com,Alibaba
 HOST-SUFFIX,aligfcc.com,Alibaba
 HOST-SUFFIX,aligfddos.com,Alibaba
 HOST-SUFFIX,aligfwaf.com,Alibaba
+HOST-SUFFIX,alihealth.cn,Alibaba
 HOST-SUFFIX,alihealth.com.cn,Alibaba
 HOST-SUFFIX,alihealth.hk,Alibaba
 HOST-SUFFIX,alihealth.net,Alibaba
+HOST-SUFFIX,alihive.com,Alibaba
 HOST-SUFFIX,aliimg.com,Alibaba
 HOST-SUFFIX,aliiotapp.com,Alibaba
 HOST-SUFFIX,alikmd.com,Alibaba
@@ -181,12 +197,14 @@ HOST-SUFFIX,aliyunddos1027.com,Alibaba
 HOST-SUFFIX,aliyunddos1028.com,Alibaba
 HOST-SUFFIX,aliyunddos1029.com,Alibaba
 HOST-SUFFIX,aliyunddos1030.com,Alibaba
+HOST-SUFFIX,aliyundrive.cloud,Alibaba
 HOST-SUFFIX,aliyundrive.com,Alibaba
 HOST-SUFFIX,aliyundrive.net,Alibaba
 HOST-SUFFIX,aliyunduncc.com,Alibaba
 HOST-SUFFIX,aliyundunddos.com,Alibaba
 HOST-SUFFIX,aliyundunwaf.com,Alibaba
 HOST-SUFFIX,aliyunedu.net,Alibaba
+HOST-SUFFIX,aliyunfile.com,Alibaba
 HOST-SUFFIX,aliyunga.com,Alibaba
 HOST-SUFFIX,aliyunga0004.com,Alibaba
 HOST-SUFFIX,aliyunga0005.com,Alibaba
@@ -253,6 +271,7 @@ HOST-SUFFIX,alyms.cn,Alibaba
 HOST-SUFFIX,alyns.cn,Alibaba
 HOST-SUFFIX,alysm.cn,Alibaba
 HOST-SUFFIX,amap.com,Alibaba
+HOST-SUFFIX,amap.net,Alibaba
 HOST-SUFFIX,amapauto.com,Alibaba
 HOST-SUFFIX,amhimalayanet.com,Alibaba
 HOST-SUFFIX,antfin.com,Alibaba
@@ -303,10 +322,12 @@ HOST-SUFFIX,cnzz.net,Alibaba
 HOST-SUFFIX,cqhimalayanky.com,Alibaba
 HOST-SUFFIX,cs-eval.com,Alibaba
 HOST-SUFFIX,cthh9mnv.com,Alibaba
+HOST-SUFFIX,cueme.cn,Alibaba
 HOST-SUFFIX,d10a.com,Alibaba
 HOST-SUFFIX,d11a.com,Alibaba
 HOST-SUFFIX,d22a.com,Alibaba
 HOST-SUFFIX,damai.cn,Alibaba
+HOST-SUFFIX,danniao.com,Alibaba
 HOST-SUFFIX,dawnjs.com,Alibaba
 HOST-SUFFIX,dayu.com,Alibaba
 HOST-SUFFIX,dayu.work,Alibaba
@@ -317,20 +338,26 @@ HOST-SUFFIX,ddurl.to,Alibaba
 HOST-SUFFIX,dfkhgj.com,Alibaba
 HOST-SUFFIX,dg-paas.com,Alibaba
 HOST-SUFFIX,diandianchong.com,Alibaba
+HOST-SUFFIX,dianwoda.cn,Alibaba
+HOST-SUFFIX,dianwoda.com,Alibaba
 HOST-SUFFIX,dingding.xin,Alibaba
+HOST-SUFFIX,dingstore.cn,Alibaba
 HOST-SUFFIX,dingtalk.cn,Alibaba
 HOST-SUFFIX,dingtalk.com,Alibaba
 HOST-SUFFIX,dingtalk.net,Alibaba
 HOST-SUFFIX,dingtalkapps.com,Alibaba
+HOST-SUFFIX,dingtalkcloud.com,Alibaba
 HOST-SUFFIX,ditianshanhe.com,Alibaba
 HOST-SUFFIX,djdyqn.com,Alibaba
 HOST-SUFFIX,dmzzkz.com,Alibaba
 HOST-SUFFIX,doctoryou.ai,Alibaba
 HOST-SUFFIX,doctoryou.cn,Alibaba
 HOST-SUFFIX,dongting.com,Alibaba
+HOST-SUFFIX,doservice.com,Alibaba
 HOST-SUFFIX,dotwe.org,Alibaba
 HOST-SUFFIX,dpsoidf.com,Alibaba
 HOST-SUFFIX,dratio.com,Alibaba
+HOST-SUFFIX,duanqu.com,Alibaba
 HOST-SUFFIX,dvkors.com,Alibaba
 HOST-SUFFIX,e22a.com,Alibaba
 HOST-SUFFIX,edcfda.com,Alibaba
@@ -350,20 +377,22 @@ HOST-SUFFIX,euhhob.com,Alibaba
 HOST-SUFFIX,ewsdxc.com,Alibaba
 HOST-SUFFIX,ewtp.com,Alibaba
 HOST-SUFFIX,ewtp.org,Alibaba
-HOST-SUFFIX,ex.puata.info,Alibaba
 HOST-SUFFIX,f09qgja1.com,Alibaba
 HOST-SUFFIX,f61a.com,Alibaba
 HOST-SUFFIX,f61b.com,Alibaba
 HOST-SUFFIX,fastidea.cc,Alibaba
 HOST-SUFFIX,fastidea.me,Alibaba
+HOST-SUFFIX,fcapp.run,Alibaba
 HOST-SUFFIX,feizhu.cn,Alibaba
 HOST-SUFFIX,feizhu.com,Alibaba
+HOST-SUFFIX,fengniaojipei.net,Alibaba
 HOST-SUFFIX,feucnp.com,Alibaba
 HOST-SUFFIX,flhimalayandn.com,Alibaba
 HOST-SUFFIX,fliggy.com,Alibaba
 HOST-SUFFIX,fliggy.hk,Alibaba
 HOST-SUFFIX,fm.p0y.cn,Alibaba
 HOST-SUFFIX,freshhema.com,Alibaba
+HOST-SUFFIX,freshippo.com,Alibaba
 HOST-SUFFIX,fthimalayandb.com,Alibaba
 HOST-SUFFIX,fund123.cn,Alibaba
 HOST-SUFFIX,fusion.design,Alibaba
@@ -755,6 +784,7 @@ HOST-SUFFIX,ghtianshancn.com,Alibaba
 HOST-SUFFIX,gktianshanjd.com,Alibaba
 HOST-SUFFIX,gomcloud.cn,Alibaba
 HOST-SUFFIX,gongyi.xin,Alibaba
+HOST-SUFFIX,goofish.com,Alibaba
 HOST-SUFFIX,greencompute.org,Alibaba
 HOST-SUFFIX,gtm-a1b2.com,Alibaba
 HOST-SUFFIX,gtm-a1b3.com,Alibaba
@@ -812,11 +842,11 @@ HOST-SUFFIX,hichina.cn,Alibaba
 HOST-SUFFIX,hichina.com,Alibaba
 HOST-SUFFIX,hichina.com.cn,Alibaba
 HOST-SUFFIX,hichina.net,Alibaba
+HOST-SUFFIX,hmxs.cn,Alibaba
 HOST-SUFFIX,hpearx.com,Alibaba
 HOST-SUFFIX,http.cn,Alibaba
 HOST-SUFFIX,htyssdf.com,Alibaba
-HOST-SUFFIX,hz.pre.tbusergw.taobao.net,Alibaba
-HOST-SUFFIX,hz.tbusergw.taobao.net,Alibaba
+HOST-SUFFIX,hupan.com,Alibaba
 HOST-SUFFIX,hzchengdun.com,Alibaba
 HOST-SUFFIX,hzchengdun.net,Alibaba
 HOST-SUFFIX,hzyzhp.com,Alibaba
@@ -842,6 +872,7 @@ HOST-SUFFIX,jaeapp.com,Alibaba
 HOST-SUFFIX,jaecdn.com,Alibaba
 HOST-SUFFIX,jftianshancn.com,Alibaba
 HOST-SUFFIX,jhgtgb.com,Alibaba
+HOST-SUFFIX,jiaoyimao.cn,Alibaba
 HOST-SUFFIX,jisuqiang.cn,Alibaba
 HOST-SUFFIX,jisuqiang.com,Alibaba
 HOST-SUFFIX,jisuqiang.com.cn,Alibaba
@@ -858,6 +889,7 @@ HOST-SUFFIX,juzone.cc,Alibaba
 HOST-SUFFIX,jvtianshanuu.com,Alibaba
 HOST-SUFFIX,jxlog.istreamsche.com,Alibaba
 HOST-SUFFIX,kanbox.com,Alibaba
+HOST-SUFFIX,kaolacdn.com,Alibaba
 HOST-SUFFIX,kelude.cn,Alibaba
 HOST-SUFFIX,kissyui.com,Alibaba
 HOST-SUFFIX,kjdvsg.com,Alibaba
@@ -895,16 +927,26 @@ HOST-SUFFIX,liffmp.com,Alibaba
 HOST-SUFFIX,limgs.cn,Alibaba
 HOST-SUFFIX,linezing.com,Alibaba
 HOST-SUFFIX,lingshoujia.com,Alibaba
+HOST-SUFFIX,lingxigames.com,Alibaba
 HOST-SUFFIX,linkdesign.tech,Alibaba
 HOST-SUFFIX,longliugame.cn,Alibaba
 HOST-SUFFIX,lotianshangx.com,Alibaba
 HOST-SUFFIX,lwjhql.com,Alibaba
 HOST-SUFFIX,lwurl.to,Alibaba
+HOST-SUFFIX,lydaas.cn,Alibaba
+HOST-SUFFIX,lydaas.com,Alibaba
+HOST-SUFFIX,lydaas.com.cn,Alibaba
+HOST-SUFFIX,lydaas.net,Alibaba
+HOST-SUFFIX,lydass.cn,Alibaba
+HOST-SUFFIX,lydass.com.cn,Alibaba
+HOST-SUFFIX,lydass.net,Alibaba
 HOST-SUFFIX,m-now.cn,Alibaba
 HOST-SUFFIX,magicw3.com,Alibaba
 HOST-SUFFIX,maitix.com,Alibaba
+HOST-SUFFIX,mappcloud.com,Alibaba
 HOST-SUFFIX,mashort.cn,Alibaba
 HOST-SUFFIX,material.istreamsche.com,Alibaba
+HOST-SUFFIX,mayibao.cn,Alibaba
 HOST-SUFFIX,mdeer.com,Alibaba
 HOST-SUFFIX,mefenglife.cn,Alibaba
 HOST-SUFFIX,mefenglife.com,Alibaba
@@ -913,6 +955,7 @@ HOST-SUFFIX,mefenlife.com,Alibaba
 HOST-SUFFIX,mei.com,Alibaba
 HOST-SUFFIX,mftianshanam.com,Alibaba
 HOST-SUFFIX,miaostreet.com,Alibaba
+HOST-SUFFIX,miaoya.cn,Alibaba
 HOST-SUFFIX,mifenglife.cn,Alibaba
 HOST-SUFFIX,mifenlife.cn,Alibaba
 HOST-SUFFIX,mifenlife.com,Alibaba
@@ -967,7 +1010,9 @@ HOST-SUFFIX,phpwind.net,Alibaba
 HOST-SUFFIX,pickpikka.com,Alibaba
 HOST-SUFFIX,poikm.com,Alibaba
 HOST-SUFFIX,polyinno.com,Alibaba
+HOST-SUFFIX,pp.cn,Alibaba
 HOST-SUFFIX,pphimalayanrt.com,Alibaba
+HOST-SUFFIX,puata.info,Alibaba
 HOST-SUFFIX,qazdsa.com,Alibaba
 HOST-SUFFIX,qgnvbc.com,Alibaba
 HOST-SUFFIX,qgyksr.com,Alibaba
@@ -1096,8 +1141,10 @@ HOST-SUFFIX,sdffqaz.com,Alibaba
 HOST-SUFFIX,sdfscx.com,Alibaba
 HOST-SUFFIX,searchtb.com,Alibaba
 HOST-SUFFIX,sehimalayanqj.com,Alibaba
+HOST-SUFFIX,shejijia.com,Alibaba
 HOST-SUFFIX,shenjing.com,Alibaba
 HOST-SUFFIX,shujuapi.com,Alibaba
+HOST-SUFFIX,shujupie.com,Alibaba
 HOST-SUFFIX,shuqi.com,Alibaba
 HOST-SUFFIX,shuqireader.com,Alibaba
 HOST-SUFFIX,shyhhema.com,Alibaba
@@ -1118,9 +1165,9 @@ HOST-SUFFIX,tangping.com.cn,Alibaba
 HOST-SUFFIX,tanx.com,Alibaba
 HOST-SUFFIX,tanxlog.istreamsche.com,Alibaba
 HOST-SUFFIX,tao123.com,Alibaba
-HOST-SUFFIX,taobao,Alibaba
 HOST-SUFFIX,taobao.cn,Alibaba
 HOST-SUFFIX,taobao.com,Alibaba
+HOST-SUFFIX,taobao.net,Alibaba
 HOST-SUFFIX,taobao.org,Alibaba
 HOST-SUFFIX,taobao.wang,Alibaba
 HOST-SUFFIX,taobaocdn.com,Alibaba
@@ -1130,6 +1177,7 @@ HOST-SUFFIX,taobizhong.com,Alibaba
 HOST-SUFFIX,taohua.com,Alibaba
 HOST-SUFFIX,taojianghu.com,Alibaba
 HOST-SUFFIX,taopiaopiao.com,Alibaba
+HOST-SUFFIX,taotian.com,Alibaba
 HOST-SUFFIX,taotv.cn,Alibaba
 HOST-SUFFIX,taotv.com,Alibaba
 HOST-SUFFIX,taotv.com.cn,Alibaba
@@ -1154,7 +1202,6 @@ HOST-SUFFIX,tianchi.com,Alibaba
 HOST-SUFFIX,tianmao.cn,Alibaba
 HOST-SUFFIX,tianmao.com,Alibaba
 HOST-SUFFIX,titianshanfz.com,Alibaba
-HOST-SUFFIX,tmall,Alibaba
 HOST-SUFFIX,tmall.com,Alibaba
 HOST-SUFFIX,tmall.hk,Alibaba
 HOST-SUFFIX,tmall.ru,Alibaba
@@ -1179,6 +1226,7 @@ HOST-SUFFIX,tsm-yuntrust.com,Alibaba
 HOST-SUFFIX,ttpod.com,Alibaba
 HOST-SUFFIX,twmsuf.com,Alibaba
 HOST-SUFFIX,tyututy.com,Alibaba
+HOST-SUFFIX,uc-engine.cn,Alibaba
 HOST-SUFFIX,uc.cn,Alibaba
 HOST-SUFFIX,ucweb.com,Alibaba
 HOST-SUFFIX,uetianshanyp.com,Alibaba
@@ -1221,6 +1269,7 @@ HOST-SUFFIX,xiami.net,Alibaba
 HOST-SUFFIX,xiaobai.com,Alibaba
 HOST-SUFFIX,xin.xin,Alibaba
 HOST-SUFFIX,xinlingshou.cn,Alibaba
+HOST-SUFFIX,xixikf.cn,Alibaba
 HOST-SUFFIX,xppgsx.com,Alibaba
 HOST-SUFFIX,xrqorv.com,Alibaba
 HOST-SUFFIX,xsyeli.com,Alibaba
@@ -1248,10 +1297,12 @@ HOST-SUFFIX,ydvip00aq.com,Alibaba
 HOST-SUFFIX,ydvip00ar.com,Alibaba
 HOST-SUFFIX,ydvip00as.com,Alibaba
 HOST-SUFFIX,ydvip00at.com,Alibaba
-HOST-SUFFIX,yiliao.hupan.com,Alibaba
 HOST-SUFFIX,yitao.com,Alibaba
 HOST-SUFFIX,ykimg.com,Alibaba
 HOST-SUFFIX,youku.com,Alibaba
+HOST-SUFFIX,youku.tv,Alibaba
+HOST-SUFFIX,youkuhonor.com,Alibaba
+HOST-SUFFIX,youkuplay.com,Alibaba
 HOST-SUFFIX,yowhale.com,Alibaba
 HOST-SUFFIX,yqqqbm.com,Alibaba
 HOST-SUFFIX,yukhj.com,Alibaba
@@ -1269,6 +1320,7 @@ HOST-SUFFIX,zhisheng.com,Alibaba
 HOST-SUFFIX,zimgs.cn,Alibaba
 HOST-SUFFIX,zmnxbc.com,Alibaba
 HOST-SUFFIX,ztcexam.com,Alibaba
+HOST-SUFFIX,ztna-dingtalk.com,Alibaba
 HOST-SUFFIX,zuodao.com,Alibaba
 HOST-SUFFIX,zwmrxd.com,Alibaba
 HOST-SUFFIX,zwtianshangm.com,Alibaba

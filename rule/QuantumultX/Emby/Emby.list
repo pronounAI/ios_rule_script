@@ -1,10 +1,10 @@
 # NAME: Emby
-# AUTHOR: justdoiting
-# REPO: https://github.com/justdoiting/emby-rules
-# UPDATED: 2025-06-06 09:18:49
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # HOST: 3
-# HOST-KEYWORD: 3
 # HOST-SUFFIX: 45
+# HOST-KEYWORD: 3
 # TOTAL: 51
 HOST,emby.enjoyit.eu.org,Emby
 HOST,emby.lcloud.wiki,Emby

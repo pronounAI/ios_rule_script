@@ -1,0 +1,24 @@
+# NAME: 115
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 14
+# TOTAL: 15
+domain_set:
+  - fhnfile.oss-cn-shenzhen.aliyuncs.com
+domain_suffix_set:
+  - 115.com
+  - 115cdn.com
+  - 115cdn.net
+  - 115cloud.cn
+  - 115cloud.com
+  - 115cloud.net
+  - 115img.com
+  - 115meta.com
+  - 115vod.com
+  - 116cd.cn
+  - 116cd.com
+  - 116cd.net
+  - anxia.com
+  - sq.cc

@@ -1,0 +1,18 @@
+# NAME: HunanTV
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 8
+# USER-AGENT: 1
+# TOTAL: 9
+domain_suffix_set:
+  - hifuntv.com
+  - hitv.com
+  - hnbntv.com
+  - hunaniptv.com
+  - hunantv.com
+  - imgo.tv
+  - mgtv.com
+  - tazai.com
+user_agent_set:
+  - MGTV*

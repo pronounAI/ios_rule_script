@@ -1,0 +1,18 @@
+# NAME: Majsoul
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 11
+# TOTAL: 11
+domain_suffix_set:
+  - game.maj-soul.com
+  - gateway-cdn.maj-soul.com
+  - gateway-hw.maj-soul.com
+  - gateway-sy.catmjstudio.com
+  - gateway-sy.maj-soul.com
+  - gateway-v2.maj-soul.com
+  - lb-cdn.maj-soul.com
+  - lb-hw.maj-soul.com
+  - lb-sy.maj-soul.com
+  - lb-v2.maj-soul.com
+  - majsoul-hk-client.cn-hongkong.log.aliyuncs.com

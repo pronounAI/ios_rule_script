@@ -1,15 +1,16 @@
 # NAME: AbemaTV
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:16:57
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 23
 # HOST-KEYWORD: 1
-# HOST-SUFFIX: 22
 # USER-AGENT: 1
-# TOTAL: 24
+# TOTAL: 25
 HOST-SUFFIX,abema-tv.com,AbemaTV
 HOST-SUFFIX,abema.io,AbemaTV
 HOST-SUFFIX,abema.tv,AbemaTV
 HOST-SUFFIX,abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,abematv.co.jp,AbemaTV
 HOST-SUFFIX,adx.promo,AbemaTV
 HOST-SUFFIX,ameba.jp,AbemaTV
 HOST-SUFFIX,amebame.com,AbemaTV

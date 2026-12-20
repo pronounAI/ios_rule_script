@@ -1,9 +1,9 @@
 # NAME: HoYoverse
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:25
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 10
+# TOTAL: 10
 HOST-SUFFIX,genshinimpact.com,HoYoverse
 HOST-SUFFIX,honkaiimpact3.com,HoYoverse
 HOST-SUFFIX,honkaistarrail.com,HoYoverse
@@ -14,4 +14,3 @@ HOST-SUFFIX,juequling.com,HoYoverse
 HOST-SUFFIX,n0vadesktop.com,HoYoverse
 HOST-SUFFIX,starrails.com,HoYoverse
 HOST-SUFFIX,themisweeps.com,HoYoverse
-HOST-SUFFIX,yuanshen.com,HoYoverse

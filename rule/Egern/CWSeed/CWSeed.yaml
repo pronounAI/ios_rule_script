@@ -1,0 +1,14 @@
+# NAME: CWSeed
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# TOTAL: 5
+domain_set:
+  - cwtv-amd-akamai.akamaized.net
+  - edge.cwtv-vod-ext.top.comcast.net
+domain_suffix_set:
+  - cwseed.com
+  - cwtv.com
+  - thecwvideo.com

@@ -1,19 +1,31 @@
 # NAME: Samsung
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:47
-# HOST-SUFFIX: 13
-# TOTAL: 13
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# HOST-SUFFIX: 25
+# TOTAL: 25
 HOST-SUFFIX,anrdoezrs.net,Samsung
 HOST-SUFFIX,galaxyappstore.com,Samsung
 HOST-SUFFIX,galaxymobile.jp,Samsung
 HOST-SUFFIX,game-platform.net,Samsung
 HOST-SUFFIX,knoxemm.com,Samsung
+HOST-SUFFIX,ospserver.net,Samsung
 HOST-SUFFIX,samsung.com,Samsung
+HOST-SUFFIX,samsung.com.cn,Samsung
+HOST-SUFFIX,samsungadhub.com,Samsung
 HOST-SUFFIX,samsungapps.com,Samsung
 HOST-SUFFIX,samsungcloud.com,Samsung
+HOST-SUFFIX,samsungcloudcn.com,Samsung
+HOST-SUFFIX,samsungconsent.com,Samsung
 HOST-SUFFIX,samsungdm.com,Samsung
 HOST-SUFFIX,samsungeshop.com.cn,Samsung
 HOST-SUFFIX,samsunggalaxyfriends.com,Samsung
+HOST-SUFFIX,samsunghealth.com,Samsung
+HOST-SUFFIX,samsunghealthcn.com,Samsung
+HOST-SUFFIX,samsungiotcloud.com,Samsung
+HOST-SUFFIX,samsungiots.com,Samsung
 HOST-SUFFIX,samsungknox.com,Samsung
+HOST-SUFFIX,samsungosp.com,Samsung
 HOST-SUFFIX,samsungqbe.com,Samsung
+HOST-SUFFIX,samsungrs.com,Samsung
+HOST-SUFFIX,smartthings.com,Samsung

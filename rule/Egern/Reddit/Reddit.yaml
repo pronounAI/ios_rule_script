@@ -1,0 +1,21 @@
+# NAME: Reddit
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 14
+# TOTAL: 14
+domain_suffix_set:
+  - redd.it
+  - reddit.app.link
+  - reddit.com
+  - redditblog.com
+  - reddithelp.com
+  - redditinc.com
+  - redditmail.com
+  - redditmedia.com
+  - redditspace.com
+  - redditstatic.com
+  - redditstatus.com
+  - reddituploads.com
+  - reddituploads.com.cdn-cf.behance.net
+  - reddituploads.com.cdn-cf.dropbox.com

@@ -1,0 +1,27 @@
+# NAME: Wikimedia
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 20
+# TOTAL: 20
+domain_suffix_set:
+  - mediawiki.org
+  - toolforge.org
+  - w.wiki
+  - wikibooks.org
+  - wikidata.org
+  - wikileaks.org
+  - wikimedia.org
+  - wikimediacloud.org
+  - wikimediafoundation.org
+  - wikinews.org
+  - wikipedia.com
+  - wikipedia.org
+  - wikiquote.org
+  - wikisource.org
+  - wikiversity.org
+  - wikivoyage.org
+  - wiktionary.org
+  - wmcloud.org
+  - wmflabs.org
+  - wmfusercontent.org

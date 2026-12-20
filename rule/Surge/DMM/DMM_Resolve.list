@@ -1,10 +1,9 @@
 # NAME: DMM
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:18:49
-# DOMAIN-SUFFIX: 18
-# IP-CIDR: 2
-# TOTAL: 20
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 24
+# TOTAL: 24
 DOMAIN-SUFFIX,akabeesoft2.com
 DOMAIN-SUFFIX,akabeesoft3.com
 DOMAIN-SUFFIX,akatsukiworks.com
@@ -18,10 +17,14 @@ DOMAIN-SUFFIX,dmm.com
 DOMAIN-SUFFIX,dmm.hk
 DOMAIN-SUFFIX,dmmapis.com
 DOMAIN-SUFFIX,dmmrex.com
+DOMAIN-SUFFIX,fanza.jp
+DOMAIN-SUFFIX,fout.jp
+DOMAIN-SUFFIX,gmossp-sp.jp
 DOMAIN-SUFFIX,hibiki-site.com
+DOMAIN-SUFFIX,i-mobile.co.jp
+DOMAIN-SUFFIX,impact-ad.jp
+DOMAIN-SUFFIX,ladsp.com
+DOMAIN-SUFFIX,microad.jp
 DOMAIN-SUFFIX,minori.ph
-DOMAIN-SUFFIX,navismithapis-cdn.com
 DOMAIN-SUFFIX,tenco.cc
 DOMAIN-SUFFIX,wheel-soft.com
-IP-CIDR,125.6.189.7/32
-IP-CIDR,203.104.209.7/32

@@ -1,0 +1,29 @@
+# NAME: DigiCert
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
+domain_suffix_set:
+  - cybertrust.co.jp
+  - cybertrust.ne.jp
+  - dcocsp.cn
+  - digicert-cn.com
+  - digicert-validation.com
+  - digicert.cn
+  - digicert.co.jp
+  - digicert.com
+  - digicert.eu
+  - digitalcertvalidation.com
+  - freessl.com
+  - geotrust.com
+  - omniroot.com
+  - pki.symantec.com
+  - public-trust.com
+  - quovadisglobal.com
+  - rapidssl.com
+  - symcb.com
+  - thawte.com
+  - thawte.de
+  - thawte.fr
+  - ws.symantec.com

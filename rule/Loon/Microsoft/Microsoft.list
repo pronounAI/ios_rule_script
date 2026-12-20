@@ -1,13 +1,15 @@
 # NAME: Microsoft
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-12-08 02:06:20
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # DOMAIN: 1
-# DOMAIN-KEYWORD: 4
-# DOMAIN-SUFFIX: 663
+# DOMAIN-SUFFIX: 656
+# DOMAIN-KEYWORD: 49
+# PROCESS-NAME: 2
 # USER-AGENT: 3
-# TOTAL: 671
+# TOTAL: 711
 DOMAIN,vsmarketplacebadge.apphb.com
+DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,21vbc.com
 DOMAIN-SUFFIX,21vbluecloud.com
@@ -42,7 +44,6 @@ DOMAIN-SUFFIX,azcrmc.cn
 DOMAIN-SUFFIX,azk8s.cn
 DOMAIN-SUFFIX,aznbcontent.cn
 DOMAIN-SUFFIX,aztask.cn
-DOMAIN-SUFFIX,azure
 DOMAIN-SUFFIX,azure-api.cn
 DOMAIN-SUFFIX,azure-apihub.cn
 DOMAIN-SUFFIX,azure-apim.net
@@ -113,7 +114,6 @@ DOMAIN-SUFFIX,biing.com
 DOMAIN-SUFFIX,binads.com
 DOMAIN-SUFFIX,binb.com
 DOMAIN-SUFFIX,binf.com
-DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,bing.com.cn
 DOMAIN-SUFFIX,bing.net
@@ -218,7 +218,6 @@ DOMAIN-SUFFIX,here.net
 DOMAIN-SUFFIX,heremaps.cn
 DOMAIN-SUFFIX,hockeyapp.net
 DOMAIN-SUFFIX,hololens.com
-DOMAIN-SUFFIX,hotmail
 DOMAIN-SUFFIX,hotmail.co
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,hotmail.eu
@@ -250,6 +249,7 @@ DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,live.eu
 DOMAIN-SUFFIX,live.net
+DOMAIN-SUFFIX,livefilestore.com
 DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net
 DOMAIN-SUFFIX,livingyourambition.com
 DOMAIN-SUFFIX,localytics.com
@@ -272,7 +272,6 @@ DOMAIN-SUFFIX,mepn.com
 DOMAIN-SUFFIX,mesh.com
 DOMAIN-SUFFIX,mgmt-azure-api.cn
 DOMAIN-SUFFIX,microbit.org
-DOMAIN-SUFFIX,microsoft
 DOMAIN-SUFFIX,microsoft-falcon.io
 DOMAIN-SUFFIX,microsoft-give.com
 DOMAIN-SUFFIX,microsoft-int.com
@@ -380,6 +379,7 @@ DOMAIN-SUFFIX,microsoftonline.cn
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftpartnercommunity.com
 DOMAIN-SUFFIX,microsoftpartnersolutions.com
+DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,microsoftreactor.cn
 DOMAIN-SUFFIX,microsoftreactor.com.cn
 DOMAIN-SUFFIX,microsoftreactor.info
@@ -487,7 +487,6 @@ DOMAIN-SUFFIX,o365weve-dev.com
 DOMAIN-SUFFIX,o365weve-ppe.com
 DOMAIN-SUFFIX,o365weve.com
 DOMAIN-SUFFIX,oaspapps.com
-DOMAIN-SUFFIX,office
 DOMAIN-SUFFIX,office.com
 DOMAIN-SUFFIX,office.net
 DOMAIN-SUFFIX,office365-net.cn
@@ -504,6 +503,7 @@ DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,onecollector.cloudapp.aria
 DOMAIN-SUFFIX,onedrive.co
 DOMAIN-SUFFIX,onedrive.co.uk
+DOMAIN-SUFFIX,onedrive.com
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.net
 DOMAIN-SUFFIX,onedrive.org
@@ -559,13 +559,15 @@ DOMAIN-SUFFIX,sfbassets.com
 DOMAIN-SUFFIX,sfbassets.net
 DOMAIN-SUFFIX,sfx.ms
 DOMAIN-SUFFIX,sharepoint.cn
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,sharepointonline.com
 DOMAIN-SUFFIX,signalr.net
-DOMAIN-SUFFIX,skype
 DOMAIN-SUFFIX,skype.com
 DOMAIN-SUFFIX,skype.net
 DOMAIN-SUFFIX,skypeassets.com
 DOMAIN-SUFFIX,skypeassets.net
 DOMAIN-SUFFIX,skypeforbusiness.com
+DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,staffhub.ms
@@ -618,7 +620,6 @@ DOMAIN-SUFFIX,vscode-webview.net
 DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,wbd.ms
 DOMAIN-SUFFIX,what-fan.net
-DOMAIN-SUFFIX,windows
 DOMAIN-SUFFIX,windows-int.net
 DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.com
@@ -664,17 +665,57 @@ DOMAIN-SUFFIX,xboxstudios.com
 DOMAIN-SUFFIX,xbx.lv
 DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yammerusercontent.com
-DOMAIN-SUFFIX,1drv.com
-DOMAIN-SUFFIX,livefilestore.com
-DOMAIN-SUFFIX,microsoftpersonalcontent.com
-DOMAIN-SUFFIX,onedrive.com
-DOMAIN-SUFFIX,sharepoint.com
-DOMAIN-SUFFIX,sharepointonline.com
-DOMAIN-SUFFIX,spoprod-a.akamaihd.net
-DOMAIN-KEYWORD,microsoft
 DOMAIN-KEYWORD,1drv
+DOMAIN-KEYWORD,applicationinsights
+DOMAIN-KEYWORD,azure
+DOMAIN-KEYWORD,azure-dns
+DOMAIN-KEYWORD,azurecosmosdb
+DOMAIN-KEYWORD,azuredigitaltwins
+DOMAIN-KEYWORD,azuredns-prd
+DOMAIN-KEYWORD,azurefd
+DOMAIN-KEYWORD,azureplanetscale
+DOMAIN-KEYWORD,bing
+DOMAIN-KEYWORD,biying
+DOMAIN-KEYWORD,cosmosdb
+DOMAIN-KEYWORD,here
+DOMAIN-KEYWORD,hotmail
+DOMAIN-KEYWORD,internetexplorer
+DOMAIN-KEYWORD,joinms
+DOMAIN-KEYWORD,microsoft
+DOMAIN-KEYWORD,microsoft-online
+DOMAIN-KEYWORD,microsofthouse
+DOMAIN-KEYWORD,microsoftnews
+DOMAIN-KEYWORD,microsoftnewsforkids
+DOMAIN-KEYWORD,microsoftnewskids
+DOMAIN-KEYWORD,microsoftol
+DOMAIN-KEYWORD,microsoftreactor
+DOMAIN-KEYWORD,microsoftsilverlight
+DOMAIN-KEYWORD,microsoftstore
+DOMAIN-KEYWORD,msauth
+DOMAIN-KEYWORD,msft
+DOMAIN-KEYWORD,msftauth
+DOMAIN-KEYWORD,msminico
+DOMAIN-KEYWORD,msn
+DOMAIN-KEYWORD,msnewskids
+DOMAIN-KEYWORD,office
 DOMAIN-KEYWORD,onedrive
+DOMAIN-KEYWORD,onenote
+DOMAIN-KEYWORD,outlook
+DOMAIN-KEYWORD,sharepoint
 DOMAIN-KEYWORD,skydrive
+DOMAIN-KEYWORD,skype
+DOMAIN-KEYWORD,skypeassets
+DOMAIN-KEYWORD,vfsforgit
+DOMAIN-KEYWORD,visualstudio
+DOMAIN-KEYWORD,windows
+DOMAIN-KEYWORD,windowsazure
+DOMAIN-KEYWORD,winhec
+DOMAIN-KEYWORD,xbox
+DOMAIN-KEYWORD,xbox360
+DOMAIN-KEYWORD,xboxlive
+DOMAIN-KEYWORD,xboxone
+PROCESS-NAME,OneDrive
+PROCESS-NAME,OneDriveUpdater
 USER-AGENT,Microsoft*
 USER-AGENT,OneDrive*
 USER-AGENT,OneDriveiOSApp*

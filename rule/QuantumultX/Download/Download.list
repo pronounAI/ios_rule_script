@@ -1,13 +1,22 @@
 # NAME: Download
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:17:01
-# HOST-KEYWORD: 5
+# AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
+# REPO: https://github.com/pronounAI/ios_rule_script
+# UPDATED: 2026-12-20 11:06:43
 # HOST-SUFFIX: 1
-# TOTAL: 6
+# HOST-KEYWORD: 5
+# URL-REGEX: 8
+# TOTAL: 14
 HOST-SUFFIX,qbittorrent.org,Download
 HOST-KEYWORD,aria2,Download
 HOST-KEYWORD,thunder,Download
 HOST-KEYWORD,xlliveud,Download
 HOST-KEYWORD,xunlei,Download
 HOST-KEYWORD,yunpan,Download
+URL-REGEX,(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?,Download
+URL-REGEX,(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com),Download
+URL-REGEX,(.+\.|^)(360|so)\.(cn|com),Download
+URL-REGEX,(.?)(xunlei|sandai|Thunder|XLLiveUD)(.),Download
+URL-REGEX,(Subject|HELO|SMTP),Download
+URL-REGEX,(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com,Download
+URL-REGEX,(torrent|announce.php\?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=),Download
+URL-REGEX,assets\d+\.xboxlive\.(com|cn),Download
