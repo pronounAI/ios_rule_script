@@ -1,17 +1,17 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
+# UPDATED: 2026-12-23 07:49:21
 # HOST: 395
-# HOST-SUFFIX: 113680
+# HOST-SUFFIX: 113685
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
-# IP-CIDR: 8291
+# IP-CIDR: 8298
 # IP6-CIDR: 4313
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132227
+# TOTAL: 132239
 HOST,1-fss24-s0.streamhoster.com,ChinaMax
 HOST,156zy.suyunbo.tv,ChinaMax
 HOST,1hdru-hls-otcnet.cdnvideo.ru,ChinaMax
@@ -11271,6 +11271,7 @@ HOST-SUFFIX,aixuedai.com,ChinaMax
 HOST-SUFFIX,aixuejun.com,ChinaMax
 HOST-SUFFIX,aixuekku.com,ChinaMax
 HOST-SUFFIX,aixuetang.com,ChinaMax
+HOST-SUFFIX,aixuex8.com,ChinaMax
 HOST-SUFFIX,aixuexi.com,ChinaMax
 HOST-SUFFIX,aixyy.com,ChinaMax
 HOST-SUFFIX,aixzu.com,ChinaMax
@@ -33132,6 +33133,7 @@ HOST-SUFFIX,enrz.com,ChinaMax
 HOST-SUFFIX,ens4.com,ChinaMax
 HOST-SUFFIX,enshide.com,ChinaMax
 HOST-SUFFIX,enshijob.com,ChinaMax
+HOST-SUFFIX,enshiparking.com,ChinaMax
 HOST-SUFFIX,ensignworld.com,ChinaMax
 HOST-SUFFIX,enstylement.com,ChinaMax
 HOST-SUFFIX,ent001.com,ChinaMax
@@ -45979,6 +45981,7 @@ HOST-SUFFIX,hfhs8x.info,ChinaMax
 HOST-SUFFIX,hfhuamei.com,ChinaMax
 HOST-SUFFIX,hfi-health.com,ChinaMax
 HOST-SUFFIX,hfish.net,ChinaMax
+HOST-SUFFIX,hfjiyuan.com,ChinaMax
 HOST-SUFFIX,hfjnxh.com,ChinaMax
 HOST-SUFFIX,hfjscn.com,ChinaMax
 HOST-SUFFIX,hfjsj.com,ChinaMax
@@ -61108,6 +61111,7 @@ HOST-SUFFIX,lattebank.com,ChinaMax
 HOST-SUFFIX,lattecake.com,ChinaMax
 HOST-SUFFIX,lattefinance.com,ChinaMax
 HOST-SUFFIX,lattice.vip,ChinaMax
+HOST-SUFFIX,lattoflex-cn.com,ChinaMax
 HOST-SUFFIX,laungee.com,ChinaMax
 HOST-SUFFIX,laupqc.com,ChinaMax
 HOST-SUFFIX,laurelfilms.com,ChinaMax
@@ -65825,6 +65829,7 @@ HOST-SUFFIX,mcyz.com,ChinaMax
 HOST-SUFFIX,mczhihui.com,ChinaMax
 HOST-SUFFIX,mczsok.com,ChinaMax
 HOST-SUFFIX,mczwlt.net,ChinaMax
+HOST-SUFFIX,mczytech.com,ChinaMax
 HOST-SUFFIX,mczyz.com,ChinaMax
 HOST-SUFFIX,mczz.net,ChinaMax
 HOST-SUFFIX,md5ma.com,ChinaMax
@@ -117745,6 +117750,7 @@ IP-CIDR,136.175.177.145/32,ChinaMax
 IP-CIDR,137.59.59.0/24,ChinaMax
 IP-CIDR,137.59.88.0/22,ChinaMax
 IP-CIDR,138.113.108.0/24,ChinaMax
+IP-CIDR,138.113.127.0/24,ChinaMax
 IP-CIDR,138.113.151.0/24,ChinaMax
 IP-CIDR,138.113.16.0/24,ChinaMax
 IP-CIDR,138.113.216.0/24,ChinaMax
@@ -117752,7 +117758,12 @@ IP-CIDR,138.113.221.0/24,ChinaMax
 IP-CIDR,138.113.222.0/24,ChinaMax
 IP-CIDR,138.113.236.0/23,ChinaMax
 IP-CIDR,138.113.242.0/24,ChinaMax
-IP-CIDR,138.113.96.0/24,ChinaMax
+IP-CIDR,138.113.30.0/24,ChinaMax
+IP-CIDR,138.113.40.0/24,ChinaMax
+IP-CIDR,138.113.59.0/24,ChinaMax
+IP-CIDR,138.113.60.0/24,ChinaMax
+IP-CIDR,138.113.94.0/24,ChinaMax
+IP-CIDR,138.113.96.0/22,ChinaMax
 IP-CIDR,138.124.104.0/23,ChinaMax
 IP-CIDR,138.124.106.0/24,ChinaMax
 IP-CIDR,138.124.17.0/24,ChinaMax
@@ -118157,6 +118168,7 @@ IP-CIDR,157.167.236.5/32,ChinaMax
 IP-CIDR,157.167.236.51/32,ChinaMax
 IP-CIDR,157.167.236.6/32,ChinaMax
 IP-CIDR,157.18.0.0/16,ChinaMax
+IP-CIDR,157.185.138.0/24,ChinaMax
 IP-CIDR,157.185.172.0/24,ChinaMax
 IP-CIDR,157.185.176.0/24,ChinaMax
 IP-CIDR,157.185.179.0/24,ChinaMax

@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
+# UPDATED: 2026-12-23 07:49:21
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115226
+# DOMAIN-SUFFIX: 115231
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
-# IP-CIDR: 8301
+# IP-CIDR: 8308
 # IP-CIDR6: 4284
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133860
+# TOTAL: 133872
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -11683,6 +11683,7 @@ domain_suffix_set:
   - aixuejun.com
   - aixuekku.com
   - aixuetang.com
+  - aixuex8.com
   - aixuexi.com
   - aixyy.com
   - aixzu.com
@@ -33753,6 +33754,7 @@ domain_suffix_set:
   - ens4.com
   - enshide.com
   - enshijob.com
+  - enshiparking.com
   - ensignworld.com
   - enstylement.com
   - ent001.com
@@ -46741,6 +46743,7 @@ domain_suffix_set:
   - hfhuamei.com
   - hfi-health.com
   - hfish.net
+  - hfjiyuan.com
   - hfjnxh.com
   - hfjscn.com
   - hfjsj.com
@@ -62032,6 +62035,7 @@ domain_suffix_set:
   - lattecake.com
   - lattefinance.com
   - lattice.vip
+  - lattoflex-cn.com
   - laungee.com
   - laupqc.com
   - laurelfilms.com
@@ -66815,6 +66819,7 @@ domain_suffix_set:
   - mczhihui.com
   - mczsok.com
   - mczwlt.net
+  - mczytech.com
   - mczyz.com
   - mczz.net
   - md5ma.com
@@ -119429,6 +119434,7 @@ ip_cidr_set:
   - 137.59.59.0/24
   - 137.59.88.0/22
   - 138.113.108.0/24
+  - 138.113.127.0/24
   - 138.113.151.0/24
   - 138.113.16.0/24
   - 138.113.216.0/24
@@ -119436,7 +119442,12 @@ ip_cidr_set:
   - 138.113.222.0/24
   - 138.113.236.0/23
   - 138.113.242.0/24
-  - 138.113.96.0/24
+  - 138.113.30.0/24
+  - 138.113.40.0/24
+  - 138.113.59.0/24
+  - 138.113.60.0/24
+  - 138.113.94.0/24
+  - 138.113.96.0/22
   - 138.124.104.0/23
   - 138.124.106.0/24
   - 138.124.17.0/24
@@ -119840,6 +119851,7 @@ ip_cidr_set:
   - 157.167.236.51/32
   - 157.167.236.6/32
   - 157.18.0.0/16
+  - 157.185.138.0/24
   - 157.185.172.0/24
   - 157.185.176.0/24
   - 157.185.179.0/24

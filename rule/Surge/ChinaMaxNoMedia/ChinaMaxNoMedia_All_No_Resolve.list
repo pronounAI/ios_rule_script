@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
+# UPDATED: 2026-12-23 07:49:21
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115226
+# DOMAIN-SUFFIX: 115231
 # DOMAIN-KEYWORD: 247
-# IP-CIDR: 8301
+# IP-CIDR: 8308
 # IP-CIDR6: 4284
 # IP-ASN: 5231
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133873
+# TOTAL: 133885
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -11680,6 +11680,7 @@ DOMAIN-SUFFIX,aixuedai.com
 DOMAIN-SUFFIX,aixuejun.com
 DOMAIN-SUFFIX,aixuekku.com
 DOMAIN-SUFFIX,aixuetang.com
+DOMAIN-SUFFIX,aixuex8.com
 DOMAIN-SUFFIX,aixuexi.com
 DOMAIN-SUFFIX,aixyy.com
 DOMAIN-SUFFIX,aixzu.com
@@ -33750,6 +33751,7 @@ DOMAIN-SUFFIX,enrz.com
 DOMAIN-SUFFIX,ens4.com
 DOMAIN-SUFFIX,enshide.com
 DOMAIN-SUFFIX,enshijob.com
+DOMAIN-SUFFIX,enshiparking.com
 DOMAIN-SUFFIX,ensignworld.com
 DOMAIN-SUFFIX,enstylement.com
 DOMAIN-SUFFIX,ent001.com
@@ -46738,6 +46740,7 @@ DOMAIN-SUFFIX,hfhs8x.info
 DOMAIN-SUFFIX,hfhuamei.com
 DOMAIN-SUFFIX,hfi-health.com
 DOMAIN-SUFFIX,hfish.net
+DOMAIN-SUFFIX,hfjiyuan.com
 DOMAIN-SUFFIX,hfjnxh.com
 DOMAIN-SUFFIX,hfjscn.com
 DOMAIN-SUFFIX,hfjsj.com
@@ -62029,6 +62032,7 @@ DOMAIN-SUFFIX,lattebank.com
 DOMAIN-SUFFIX,lattecake.com
 DOMAIN-SUFFIX,lattefinance.com
 DOMAIN-SUFFIX,lattice.vip
+DOMAIN-SUFFIX,lattoflex-cn.com
 DOMAIN-SUFFIX,laungee.com
 DOMAIN-SUFFIX,laupqc.com
 DOMAIN-SUFFIX,laurelfilms.com
@@ -66812,6 +66816,7 @@ DOMAIN-SUFFIX,mcyz.com
 DOMAIN-SUFFIX,mczhihui.com
 DOMAIN-SUFFIX,mczsok.com
 DOMAIN-SUFFIX,mczwlt.net
+DOMAIN-SUFFIX,mczytech.com
 DOMAIN-SUFFIX,mczyz.com
 DOMAIN-SUFFIX,mczz.net
 DOMAIN-SUFFIX,md5ma.com
@@ -119422,6 +119427,7 @@ IP-CIDR,136.175.177.145/32,no-resolve
 IP-CIDR,137.59.59.0/24,no-resolve
 IP-CIDR,137.59.88.0/22,no-resolve
 IP-CIDR,138.113.108.0/24,no-resolve
+IP-CIDR,138.113.127.0/24,no-resolve
 IP-CIDR,138.113.151.0/24,no-resolve
 IP-CIDR,138.113.16.0/24,no-resolve
 IP-CIDR,138.113.216.0/24,no-resolve
@@ -119429,7 +119435,12 @@ IP-CIDR,138.113.221.0/24,no-resolve
 IP-CIDR,138.113.222.0/24,no-resolve
 IP-CIDR,138.113.236.0/23,no-resolve
 IP-CIDR,138.113.242.0/24,no-resolve
-IP-CIDR,138.113.96.0/24,no-resolve
+IP-CIDR,138.113.30.0/24,no-resolve
+IP-CIDR,138.113.40.0/24,no-resolve
+IP-CIDR,138.113.59.0/24,no-resolve
+IP-CIDR,138.113.60.0/24,no-resolve
+IP-CIDR,138.113.94.0/24,no-resolve
+IP-CIDR,138.113.96.0/22,no-resolve
 IP-CIDR,138.124.104.0/23,no-resolve
 IP-CIDR,138.124.106.0/24,no-resolve
 IP-CIDR,138.124.17.0/24,no-resolve
@@ -119833,6 +119844,7 @@ IP-CIDR,157.167.236.5/32,no-resolve
 IP-CIDR,157.167.236.51/32,no-resolve
 IP-CIDR,157.167.236.6/32,no-resolve
 IP-CIDR,157.18.0.0/16,no-resolve
+IP-CIDR,157.185.138.0/24,no-resolve
 IP-CIDR,157.185.172.0/24,no-resolve
 IP-CIDR,157.185.176.0/24,no-resolve
 IP-CIDR,157.185.179.0/24,no-resolve

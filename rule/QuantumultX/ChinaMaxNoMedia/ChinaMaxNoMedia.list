@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
+# UPDATED: 2026-12-23 07:49:21
 # HOST: 502
-# HOST-SUFFIX: 115226
+# HOST-SUFFIX: 115231
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
-# IP-CIDR: 8301
+# IP-CIDR: 8308
 # IP6-CIDR: 4284
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133860
+# TOTAL: 133872
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -11680,6 +11680,7 @@ HOST-SUFFIX,aixuedai.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixuejun.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixuekku.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixuetang.com,ChinaMaxNoMedia
+HOST-SUFFIX,aixuex8.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixuexi.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixyy.com,ChinaMaxNoMedia
 HOST-SUFFIX,aixzu.com,ChinaMaxNoMedia
@@ -33750,6 +33751,7 @@ HOST-SUFFIX,enrz.com,ChinaMaxNoMedia
 HOST-SUFFIX,ens4.com,ChinaMaxNoMedia
 HOST-SUFFIX,enshide.com,ChinaMaxNoMedia
 HOST-SUFFIX,enshijob.com,ChinaMaxNoMedia
+HOST-SUFFIX,enshiparking.com,ChinaMaxNoMedia
 HOST-SUFFIX,ensignworld.com,ChinaMaxNoMedia
 HOST-SUFFIX,enstylement.com,ChinaMaxNoMedia
 HOST-SUFFIX,ent001.com,ChinaMaxNoMedia
@@ -46738,6 +46740,7 @@ HOST-SUFFIX,hfhs8x.info,ChinaMaxNoMedia
 HOST-SUFFIX,hfhuamei.com,ChinaMaxNoMedia
 HOST-SUFFIX,hfi-health.com,ChinaMaxNoMedia
 HOST-SUFFIX,hfish.net,ChinaMaxNoMedia
+HOST-SUFFIX,hfjiyuan.com,ChinaMaxNoMedia
 HOST-SUFFIX,hfjnxh.com,ChinaMaxNoMedia
 HOST-SUFFIX,hfjscn.com,ChinaMaxNoMedia
 HOST-SUFFIX,hfjsj.com,ChinaMaxNoMedia
@@ -62029,6 +62032,7 @@ HOST-SUFFIX,lattebank.com,ChinaMaxNoMedia
 HOST-SUFFIX,lattecake.com,ChinaMaxNoMedia
 HOST-SUFFIX,lattefinance.com,ChinaMaxNoMedia
 HOST-SUFFIX,lattice.vip,ChinaMaxNoMedia
+HOST-SUFFIX,lattoflex-cn.com,ChinaMaxNoMedia
 HOST-SUFFIX,laungee.com,ChinaMaxNoMedia
 HOST-SUFFIX,laupqc.com,ChinaMaxNoMedia
 HOST-SUFFIX,laurelfilms.com,ChinaMaxNoMedia
@@ -66812,6 +66816,7 @@ HOST-SUFFIX,mcyz.com,ChinaMaxNoMedia
 HOST-SUFFIX,mczhihui.com,ChinaMaxNoMedia
 HOST-SUFFIX,mczsok.com,ChinaMaxNoMedia
 HOST-SUFFIX,mczwlt.net,ChinaMaxNoMedia
+HOST-SUFFIX,mczytech.com,ChinaMaxNoMedia
 HOST-SUFFIX,mczyz.com,ChinaMaxNoMedia
 HOST-SUFFIX,mczz.net,ChinaMaxNoMedia
 HOST-SUFFIX,md5ma.com,ChinaMaxNoMedia
@@ -119423,6 +119428,7 @@ IP-CIDR,136.175.177.145/32,ChinaMaxNoMedia
 IP-CIDR,137.59.59.0/24,ChinaMaxNoMedia
 IP-CIDR,137.59.88.0/22,ChinaMaxNoMedia
 IP-CIDR,138.113.108.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.127.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.151.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.16.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.216.0/24,ChinaMaxNoMedia
@@ -119430,7 +119436,12 @@ IP-CIDR,138.113.221.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.222.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.236.0/23,ChinaMaxNoMedia
 IP-CIDR,138.113.242.0/24,ChinaMaxNoMedia
-IP-CIDR,138.113.96.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.30.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.40.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.59.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.60.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.94.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.96.0/22,ChinaMaxNoMedia
 IP-CIDR,138.124.104.0/23,ChinaMaxNoMedia
 IP-CIDR,138.124.106.0/24,ChinaMaxNoMedia
 IP-CIDR,138.124.17.0/24,ChinaMaxNoMedia
@@ -119834,6 +119845,7 @@ IP-CIDR,157.167.236.5/32,ChinaMaxNoMedia
 IP-CIDR,157.167.236.51/32,ChinaMaxNoMedia
 IP-CIDR,157.167.236.6/32,ChinaMaxNoMedia
 IP-CIDR,157.18.0.0/16,ChinaMaxNoMedia
+IP-CIDR,157.185.138.0/24,ChinaMaxNoMedia
 IP-CIDR,157.185.172.0/24,ChinaMaxNoMedia
 IP-CIDR,157.185.176.0/24,ChinaMaxNoMedia
 IP-CIDR,157.185.179.0/24,ChinaMaxNoMedia

@@ -8,7 +8,7 @@ Assassin'sCreed 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-22 09:23:27
+最后更新时间：2026-12-23 07:49:21
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -31,6 +31,8 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/As
 
 | 子规则 |
 | ---- |
+| Assassin'sCreed/Assassin'sCreed-Odyssey |
+| Assassin'sCreed/Assassin'sCreed-Origins |
 | Assassin'sCreed/Assassin'sCreed-Odyssey |
 | Assassin'sCreed/Assassin'sCreed-Origins |
 | Assassin'sCreed/Assassin'sCreed-Odyssey |

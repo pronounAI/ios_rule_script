@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
-# HOST-SUFFIX: 46309
-# TOTAL: 46309
+# UPDATED: 2026-12-23 07:49:21
+# HOST-SUFFIX: 46312
+# TOTAL: 46312
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -6890,6 +6890,7 @@ HOST-SUFFIX,app.ratingsinfo.standardandpoors.com,EasyPrivacy
 HOST-SUFFIX,app.rclb.pl,EasyPrivacy
 HOST-SUFFIX,app.realnewsnow.com,EasyPrivacy
 HOST-SUFFIX,app.recruit.caterermail.com,EasyPrivacy
+HOST-SUFFIX,app.refericon.pl,EasyPrivacy
 HOST-SUFFIX,app.renozee.com,EasyPrivacy
 HOST-SUFFIX,app.reply.perkinelmer.com,EasyPrivacy
 HOST-SUFFIX,app.resources.netiq.com,EasyPrivacy
@@ -7401,6 +7402,7 @@ HOST-SUFFIX,assets.garron.blog,EasyPrivacy
 HOST-SUFFIX,assets.garron.me,EasyPrivacy
 HOST-SUFFIX,assets.hearstapps.com,EasyPrivacy
 HOST-SUFFIX,assets.jimstatic.com,EasyPrivacy
+HOST-SUFFIX,assets.mailerlite.com,EasyPrivacy
 HOST-SUFFIX,assets.market-storefront.envato-static.com,EasyPrivacy
 HOST-SUFFIX,assets.mikeroulston.com,EasyPrivacy
 HOST-SUFFIX,assets.modeathletics.com,EasyPrivacy
@@ -25172,6 +25174,7 @@ HOST-SUFFIX,metrics.travelodge.com,EasyPrivacy
 HOST-SUFFIX,metrics.trendmicro.co.jp,EasyPrivacy
 HOST-SUFFIX,metrics.trendmicro.com,EasyPrivacy
 HOST-SUFFIX,metrics.trendyol.com,EasyPrivacy
+HOST-SUFFIX,metrics.tresorit.com,EasyPrivacy
 HOST-SUFFIX,metrics.trovix.com,EasyPrivacy
 HOST-SUFFIX,metrics.trucker.com,EasyPrivacy
 HOST-SUFFIX,metrics.tryg.dk,EasyPrivacy
@@ -29279,7 +29282,6 @@ HOST-SUFFIX,refer.kheloapp.com,EasyPrivacy
 HOST-SUFFIX,refer.payluy.com.kh,EasyPrivacy
 HOST-SUFFIX,referer.org,EasyPrivacy
 HOST-SUFFIX,referforex.com,EasyPrivacy
-HOST-SUFFIX,refericon.pl,EasyPrivacy
 HOST-SUFFIX,referral-ca.mixtiles.com,EasyPrivacy
 HOST-SUFFIX,referral.50fin.in,EasyPrivacy
 HOST-SUFFIX,referral.avena.io,EasyPrivacy
@@ -44377,6 +44379,7 @@ HOST-SUFFIX,webanalytics.logitechg.com.cn,EasyPrivacy
 HOST-SUFFIX,webanalytics.proff.no,EasyPrivacy
 HOST-SUFFIX,webanalyticsssl.websense.com,EasyPrivacy
 HOST-SUFFIX,webapi.3cx.com,EasyPrivacy
+HOST-SUFFIX,webapi.tresorit.com,EasyPrivacy
 HOST-SUFFIX,webapp.e-post.smn.no,EasyPrivacy
 HOST-SUFFIX,webbff.eu.4game.com,EasyPrivacy
 HOST-SUFFIX,webbff.ru.4game.ru,EasyPrivacy

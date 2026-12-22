@@ -1,11 +1,11 @@
 # NAME: ChinaIPs
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
-# IP-CIDR: 7143
+# UPDATED: 2026-12-23 07:49:21
+# IP-CIDR: 7149
 # IP-CIDR6: 3947
 # IP-ASN: 5231
-# TOTAL: 16321
+# TOTAL: 16327
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve
 IP-CIDR,1.0.32.0/19,no-resolve
@@ -3374,6 +3374,7 @@ IP-CIDR,136.175.177.145/32,no-resolve
 IP-CIDR,137.59.59.0/24,no-resolve
 IP-CIDR,137.59.88.0/22,no-resolve
 IP-CIDR,138.113.108.0/24,no-resolve
+IP-CIDR,138.113.127.0/24,no-resolve
 IP-CIDR,138.113.151.0/24,no-resolve
 IP-CIDR,138.113.16.0/24,no-resolve
 IP-CIDR,138.113.216.0/24,no-resolve
@@ -3381,7 +3382,11 @@ IP-CIDR,138.113.221.0/24,no-resolve
 IP-CIDR,138.113.222.0/24,no-resolve
 IP-CIDR,138.113.236.0/23,no-resolve
 IP-CIDR,138.113.242.0/24,no-resolve
-IP-CIDR,138.113.96.0/24,no-resolve
+IP-CIDR,138.113.30.0/24,no-resolve
+IP-CIDR,138.113.40.0/24,no-resolve
+IP-CIDR,138.113.59.0/24,no-resolve
+IP-CIDR,138.113.94.0/24,no-resolve
+IP-CIDR,138.113.96.0/22,no-resolve
 IP-CIDR,138.124.104.0/23,no-resolve
 IP-CIDR,138.124.106.0/24,no-resolve
 IP-CIDR,138.124.17.0/24,no-resolve
@@ -3750,6 +3755,7 @@ IP-CIDR,157.167.236.5/32,no-resolve
 IP-CIDR,157.167.236.51/32,no-resolve
 IP-CIDR,157.167.236.6/32,no-resolve
 IP-CIDR,157.18.0.0/16,no-resolve
+IP-CIDR,157.185.138.0/24,no-resolve
 IP-CIDR,157.20.136.0/23,no-resolve
 IP-CIDR,157.20.194.0/23,no-resolve
 IP-CIDR,157.20.246.0/23,no-resolve

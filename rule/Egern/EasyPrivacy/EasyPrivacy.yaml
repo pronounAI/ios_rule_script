@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
-# DOMAIN-SUFFIX: 46309
-# TOTAL: 46309
+# UPDATED: 2026-12-23 07:49:21
+# DOMAIN-SUFFIX: 46312
+# TOTAL: 46312
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -6891,6 +6891,7 @@ domain_suffix_set:
   - app.rclb.pl
   - app.realnewsnow.com
   - app.recruit.caterermail.com
+  - app.refericon.pl
   - app.renozee.com
   - app.reply.perkinelmer.com
   - app.resources.netiq.com
@@ -7402,6 +7403,7 @@ domain_suffix_set:
   - assets.garron.me
   - assets.hearstapps.com
   - assets.jimstatic.com
+  - assets.mailerlite.com
   - assets.market-storefront.envato-static.com
   - assets.mikeroulston.com
   - assets.modeathletics.com
@@ -25173,6 +25175,7 @@ domain_suffix_set:
   - metrics.trendmicro.co.jp
   - metrics.trendmicro.com
   - metrics.trendyol.com
+  - metrics.tresorit.com
   - metrics.trovix.com
   - metrics.trucker.com
   - metrics.tryg.dk
@@ -29280,7 +29283,6 @@ domain_suffix_set:
   - refer.payluy.com.kh
   - referer.org
   - referforex.com
-  - refericon.pl
   - referral-ca.mixtiles.com
   - referral.50fin.in
   - referral.avena.io
@@ -44378,6 +44380,7 @@ domain_suffix_set:
   - webanalytics.proff.no
   - webanalyticsssl.websense.com
   - webapi.3cx.com
+  - webapi.tresorit.com
   - webapp.e-post.smn.no
   - webbff.eu.4game.com
   - webbff.ru.4game.ru

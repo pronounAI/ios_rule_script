@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
-# DOMAIN-SUFFIX: 46309
-# TOTAL: 46309
+# UPDATED: 2026-12-23 07:49:21
+# DOMAIN-SUFFIX: 46312
+# TOTAL: 46312
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -6890,6 +6890,7 @@ DOMAIN-SUFFIX,app.ratingsinfo.standardandpoors.com
 DOMAIN-SUFFIX,app.rclb.pl
 DOMAIN-SUFFIX,app.realnewsnow.com
 DOMAIN-SUFFIX,app.recruit.caterermail.com
+DOMAIN-SUFFIX,app.refericon.pl
 DOMAIN-SUFFIX,app.renozee.com
 DOMAIN-SUFFIX,app.reply.perkinelmer.com
 DOMAIN-SUFFIX,app.resources.netiq.com
@@ -7401,6 +7402,7 @@ DOMAIN-SUFFIX,assets.garron.blog
 DOMAIN-SUFFIX,assets.garron.me
 DOMAIN-SUFFIX,assets.hearstapps.com
 DOMAIN-SUFFIX,assets.jimstatic.com
+DOMAIN-SUFFIX,assets.mailerlite.com
 DOMAIN-SUFFIX,assets.market-storefront.envato-static.com
 DOMAIN-SUFFIX,assets.mikeroulston.com
 DOMAIN-SUFFIX,assets.modeathletics.com
@@ -25172,6 +25174,7 @@ DOMAIN-SUFFIX,metrics.travelodge.com
 DOMAIN-SUFFIX,metrics.trendmicro.co.jp
 DOMAIN-SUFFIX,metrics.trendmicro.com
 DOMAIN-SUFFIX,metrics.trendyol.com
+DOMAIN-SUFFIX,metrics.tresorit.com
 DOMAIN-SUFFIX,metrics.trovix.com
 DOMAIN-SUFFIX,metrics.trucker.com
 DOMAIN-SUFFIX,metrics.tryg.dk
@@ -29279,7 +29282,6 @@ DOMAIN-SUFFIX,refer.kheloapp.com
 DOMAIN-SUFFIX,refer.payluy.com.kh
 DOMAIN-SUFFIX,referer.org
 DOMAIN-SUFFIX,referforex.com
-DOMAIN-SUFFIX,refericon.pl
 DOMAIN-SUFFIX,referral-ca.mixtiles.com
 DOMAIN-SUFFIX,referral.50fin.in
 DOMAIN-SUFFIX,referral.avena.io
@@ -44377,6 +44379,7 @@ DOMAIN-SUFFIX,webanalytics.logitechg.com.cn
 DOMAIN-SUFFIX,webanalytics.proff.no
 DOMAIN-SUFFIX,webanalyticsssl.websense.com
 DOMAIN-SUFFIX,webapi.3cx.com
+DOMAIN-SUFFIX,webapi.tresorit.com
 DOMAIN-SUFFIX,webapp.e-post.smn.no
 DOMAIN-SUFFIX,webbff.eu.4game.com
 DOMAIN-SUFFIX,webbff.ru.4game.ru
