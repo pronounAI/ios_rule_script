@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-22 09:23:27
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115221
+# DOMAIN-SUFFIX: 115226
 # DOMAIN-KEYWORD: 247
 # IP-CIDR: 8301
 # IP-CIDR6: 4284
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133868
+# TOTAL: 133873
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -16556,6 +16556,7 @@ DOMAIN-SUFFIX,bingfan.com
 DOMAIN-SUFFIX,bingganqy.com
 DOMAIN-SUFFIX,binggo.com
 DOMAIN-SUFFIX,binghelengmei.com
+DOMAIN-SUFFIX,bingimg.xyz
 DOMAIN-SUFFIX,bingjo.com
 DOMAIN-SUFFIX,binglai.net
 DOMAIN-SUFFIX,binglanggu.com
@@ -29223,6 +29224,7 @@ DOMAIN-SUFFIX,debaochina.com
 DOMAIN-SUFFIX,deben.me
 DOMAIN-SUFFIX,debian-cdn.org
 DOMAIN-SUFFIX,debiq.cn
+DOMAIN-SUFFIX,debug.group
 DOMAIN-SUFFIX,debug.moe
 DOMAIN-SUFFIX,debugdump.com
 DOMAIN-SUFFIX,debugo.com
@@ -48553,6 +48555,7 @@ DOMAIN-SUFFIX,houqigo.com
 DOMAIN-SUFFIX,houqinbao.com
 DOMAIN-SUFFIX,houqun.net
 DOMAIN-SUFFIX,houquner.com
+DOMAIN-SUFFIX,hourenlx.com
 DOMAIN-SUFFIX,hourui-arch.net
 DOMAIN-SUFFIX,house086.com
 DOMAIN-SUFFIX,house178.com
@@ -77264,6 +77267,7 @@ DOMAIN-SUFFIX,qijianzs.com
 DOMAIN-SUFFIX,qijiapay.com
 DOMAIN-SUFFIX,qijiayoudao.net
 DOMAIN-SUFFIX,qijilvxing.com
+DOMAIN-SUFFIX,qijing.net
 DOMAIN-SUFFIX,qijishow.com
 DOMAIN-SUFFIX,qijishu.com
 DOMAIN-SUFFIX,qijiyun.vip
@@ -101800,6 +101804,7 @@ DOMAIN-SUFFIX,xcxvs.com
 DOMAIN-SUFFIX,xcxwo.com
 DOMAIN-SUFFIX,xcxymw.com
 DOMAIN-SUFFIX,xcxzww.com
+DOMAIN-SUFFIX,xcyaigc.com
 DOMAIN-SUFFIX,xcyg.net
 DOMAIN-SUFFIX,xcyuntech.cn
 DOMAIN-SUFFIX,xcz.im

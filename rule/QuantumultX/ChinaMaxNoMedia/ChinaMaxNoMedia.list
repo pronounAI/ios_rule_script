@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-22 09:23:27
 # HOST: 502
-# HOST-SUFFIX: 115221
+# HOST-SUFFIX: 115226
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8301
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133855
+# TOTAL: 133860
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -16556,6 +16556,7 @@ HOST-SUFFIX,bingfan.com,ChinaMaxNoMedia
 HOST-SUFFIX,bingganqy.com,ChinaMaxNoMedia
 HOST-SUFFIX,binggo.com,ChinaMaxNoMedia
 HOST-SUFFIX,binghelengmei.com,ChinaMaxNoMedia
+HOST-SUFFIX,bingimg.xyz,ChinaMaxNoMedia
 HOST-SUFFIX,bingjo.com,ChinaMaxNoMedia
 HOST-SUFFIX,binglai.net,ChinaMaxNoMedia
 HOST-SUFFIX,binglanggu.com,ChinaMaxNoMedia
@@ -29223,6 +29224,7 @@ HOST-SUFFIX,debaochina.com,ChinaMaxNoMedia
 HOST-SUFFIX,deben.me,ChinaMaxNoMedia
 HOST-SUFFIX,debian-cdn.org,ChinaMaxNoMedia
 HOST-SUFFIX,debiq.cn,ChinaMaxNoMedia
+HOST-SUFFIX,debug.group,ChinaMaxNoMedia
 HOST-SUFFIX,debug.moe,ChinaMaxNoMedia
 HOST-SUFFIX,debugdump.com,ChinaMaxNoMedia
 HOST-SUFFIX,debugo.com,ChinaMaxNoMedia
@@ -48553,6 +48555,7 @@ HOST-SUFFIX,houqigo.com,ChinaMaxNoMedia
 HOST-SUFFIX,houqinbao.com,ChinaMaxNoMedia
 HOST-SUFFIX,houqun.net,ChinaMaxNoMedia
 HOST-SUFFIX,houquner.com,ChinaMaxNoMedia
+HOST-SUFFIX,hourenlx.com,ChinaMaxNoMedia
 HOST-SUFFIX,hourui-arch.net,ChinaMaxNoMedia
 HOST-SUFFIX,house086.com,ChinaMaxNoMedia
 HOST-SUFFIX,house178.com,ChinaMaxNoMedia
@@ -77264,6 +77267,7 @@ HOST-SUFFIX,qijianzs.com,ChinaMaxNoMedia
 HOST-SUFFIX,qijiapay.com,ChinaMaxNoMedia
 HOST-SUFFIX,qijiayoudao.net,ChinaMaxNoMedia
 HOST-SUFFIX,qijilvxing.com,ChinaMaxNoMedia
+HOST-SUFFIX,qijing.net,ChinaMaxNoMedia
 HOST-SUFFIX,qijishow.com,ChinaMaxNoMedia
 HOST-SUFFIX,qijishu.com,ChinaMaxNoMedia
 HOST-SUFFIX,qijiyun.vip,ChinaMaxNoMedia
@@ -101800,6 +101804,7 @@ HOST-SUFFIX,xcxvs.com,ChinaMaxNoMedia
 HOST-SUFFIX,xcxwo.com,ChinaMaxNoMedia
 HOST-SUFFIX,xcxymw.com,ChinaMaxNoMedia
 HOST-SUFFIX,xcxzww.com,ChinaMaxNoMedia
+HOST-SUFFIX,xcyaigc.com,ChinaMaxNoMedia
 HOST-SUFFIX,xcyg.net,ChinaMaxNoMedia
 HOST-SUFFIX,xcyuntech.cn,ChinaMaxNoMedia
 HOST-SUFFIX,xcz.im,ChinaMaxNoMedia

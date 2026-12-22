@@ -8,19 +8,19 @@ ChinaTest 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-22 09:23:27
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 13 |
-| DOMAIN-SUFFIX | 108401 |
+| DOMAIN-SUFFIX | 108308 |
 | DOMAIN-KEYWORD | 10 |
 | DOMAIN-WILDCARD | 1 |
 | IP-CIDR | 11 |
 | IP-CIDR6 | 4 |
 | GEOIP | 1 |
 | USER-AGENT | 33 |
-| TOTAL | 108474 |
+| TOTAL | 108381 |
 
 ## Surge
 

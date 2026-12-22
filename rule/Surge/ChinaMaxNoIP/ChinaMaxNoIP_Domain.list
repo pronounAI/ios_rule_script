@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-22 09:23:27
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115456
+# DOMAIN-SUFFIX: 115461
 # DOMAIN-KEYWORD: 249
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8291
@@ -13,7 +13,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134127
+# TOTAL: 134132
 .0.zone
 .00.net
 .000.link
@@ -16124,6 +16124,7 @@
 .bingganqy.com
 .binggo.com
 .binghelengmei.com
+.bingimg.xyz
 .bingjo.com
 .binglai.net
 .binglanggu.com
@@ -28814,6 +28815,7 @@
 .deben.me
 .debian-cdn.org
 .debiq.cn
+.debug.group
 .debug.moe
 .debugdump.com
 .debugo.com
@@ -48169,6 +48171,7 @@
 .houqinbao.com
 .houqun.net
 .houquner.com
+.hourenlx.com
 .hourui-arch.net
 .house086.com
 .house178.com
@@ -76938,6 +76941,7 @@
 .qijiapay.com
 .qijiayoudao.net
 .qijilvxing.com
+.qijing.net
 .qijishow.com
 .qijishu.com
 .qijiyun.vip
@@ -101503,6 +101507,7 @@
 .xcxwo.com
 .xcxymw.com
 .xcxzww.com
+.xcyaigc.com
 .xcyg.net
 .xcyuntech.cn
 .xcz.im

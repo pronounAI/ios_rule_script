@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-22 09:23:27
 # HOST: 395
-# HOST-SUFFIX: 113675
+# HOST-SUFFIX: 113680
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8291
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132222
+# TOTAL: 132227
 HOST,1-fss24-s0.streamhoster.com,ChinaMax
 HOST,156zy.suyunbo.tv,ChinaMax
 HOST,1hdru-hls-otcnet.cdnvideo.ru,ChinaMax
@@ -16102,6 +16102,7 @@ HOST-SUFFIX,bingfan.com,ChinaMax
 HOST-SUFFIX,bingganqy.com,ChinaMax
 HOST-SUFFIX,binggo.com,ChinaMax
 HOST-SUFFIX,binghelengmei.com,ChinaMax
+HOST-SUFFIX,bingimg.xyz,ChinaMax
 HOST-SUFFIX,bingjo.com,ChinaMax
 HOST-SUFFIX,binglai.net,ChinaMax
 HOST-SUFFIX,binglanggu.com,ChinaMax
@@ -28661,6 +28662,7 @@ HOST-SUFFIX,debaochina.com,ChinaMax
 HOST-SUFFIX,deben.me,ChinaMax
 HOST-SUFFIX,debian-cdn.org,ChinaMax
 HOST-SUFFIX,debiq.cn,ChinaMax
+HOST-SUFFIX,debug.group,ChinaMax
 HOST-SUFFIX,debug.moe,ChinaMax
 HOST-SUFFIX,debugdump.com,ChinaMax
 HOST-SUFFIX,debugo.com,ChinaMax
@@ -47779,6 +47781,7 @@ HOST-SUFFIX,houqigo.com,ChinaMax
 HOST-SUFFIX,houqinbao.com,ChinaMax
 HOST-SUFFIX,houqun.net,ChinaMax
 HOST-SUFFIX,houquner.com,ChinaMax
+HOST-SUFFIX,hourenlx.com,ChinaMax
 HOST-SUFFIX,hourui-arch.net,ChinaMax
 HOST-SUFFIX,house086.com,ChinaMax
 HOST-SUFFIX,house178.com,ChinaMax
@@ -76109,6 +76112,7 @@ HOST-SUFFIX,qijianzs.com,ChinaMax
 HOST-SUFFIX,qijiapay.com,ChinaMax
 HOST-SUFFIX,qijiayoudao.net,ChinaMax
 HOST-SUFFIX,qijilvxing.com,ChinaMax
+HOST-SUFFIX,qijing.net,ChinaMax
 HOST-SUFFIX,qijishow.com,ChinaMax
 HOST-SUFFIX,qijishu.com,ChinaMax
 HOST-SUFFIX,qijiyun.vip,ChinaMax
@@ -100280,6 +100284,7 @@ HOST-SUFFIX,xcxvs.com,ChinaMax
 HOST-SUFFIX,xcxwo.com,ChinaMax
 HOST-SUFFIX,xcxymw.com,ChinaMax
 HOST-SUFFIX,xcxzww.com,ChinaMax
+HOST-SUFFIX,xcyaigc.com,ChinaMax
 HOST-SUFFIX,xcyg.net,ChinaMax
 HOST-SUFFIX,xcyuntech.cn,ChinaMax
 HOST-SUFFIX,xcz.im,ChinaMax

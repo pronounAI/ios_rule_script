@@ -8,18 +8,18 @@ Advertising 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-22 09:23:27
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 3605 |
-| DOMAIN-SUFFIX | 293998 |
+| DOMAIN-SUFFIX | 294752 |
 | DOMAIN-KEYWORD | 122 |
 | IP-CIDR | 450 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 298192 |
+| TOTAL | 298946 |
 
 ## QuantumultX
 

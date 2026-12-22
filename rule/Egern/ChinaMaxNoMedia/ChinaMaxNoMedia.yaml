@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-22 09:23:27
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115221
+# DOMAIN-SUFFIX: 115226
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8301
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133855
+# TOTAL: 133860
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -16559,6 +16559,7 @@ domain_suffix_set:
   - bingganqy.com
   - binggo.com
   - binghelengmei.com
+  - bingimg.xyz
   - bingjo.com
   - binglai.net
   - binglanggu.com
@@ -29226,6 +29227,7 @@ domain_suffix_set:
   - deben.me
   - debian-cdn.org
   - debiq.cn
+  - debug.group
   - debug.moe
   - debugdump.com
   - debugo.com
@@ -48556,6 +48558,7 @@ domain_suffix_set:
   - houqinbao.com
   - houqun.net
   - houquner.com
+  - hourenlx.com
   - hourui-arch.net
   - house086.com
   - house178.com
@@ -77267,6 +77270,7 @@ domain_suffix_set:
   - qijiapay.com
   - qijiayoudao.net
   - qijilvxing.com
+  - qijing.net
   - qijishow.com
   - qijishu.com
   - qijiyun.vip
@@ -101803,6 +101807,7 @@ domain_suffix_set:
   - xcxwo.com
   - xcxymw.com
   - xcxzww.com
+  - xcyaigc.com
   - xcyg.net
   - xcyuntech.cn
   - xcz.im
