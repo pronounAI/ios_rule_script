@@ -1,15 +1,16 @@
 # NAME: Baidu
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 270
-# TOTAL: 270
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 274
+# TOTAL: 274
 domain_suffix_set:
   - 17swan.com
   - 37swan.com
   - 91.com
   - 911dns.cn
   - 911dns.com.cn
+  - 91q.com
   - aicdn.work
   - aipage.com
   - aiqicha.cn
@@ -218,11 +219,14 @@ domain_suffix_set:
   - searchcraft.cn
   - sg.work
   - shifen.com
+  - showstart.com
   - siteapp-static.com
   - smartapps.cn
   - submusic.cn
   - swan366.com
   - taihe.com
+  - taihemusic.cn
+  - th-music.com
   - tieba.com
   - tiebaimg.com
   - tradaquan.com

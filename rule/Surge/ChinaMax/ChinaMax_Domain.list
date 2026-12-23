@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
+# UPDATED: 2026-12-24 07:43:42
 # DOMAIN: 395
-# DOMAIN-SUFFIX: 113685
+# DOMAIN-SUFFIX: 113686
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8298
@@ -13,7 +13,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132254
+# TOTAL: 132255
 .0.zone
 .00.net
 .000.link
@@ -88315,6 +88315,7 @@
 .taihechengjian.com
 .taihehospital.com
 .taihemedia.com
+.taihemusic.cn
 .taihopaint.com
 .taihuachem.com
 .taihuawj.com

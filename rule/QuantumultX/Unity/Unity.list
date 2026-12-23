@@ -1,9 +1,9 @@
 # NAME: Unity
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 9
-# TOTAL: 9
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 10
+# TOTAL: 10
 HOST-SUFFIX,multiplay.cn,Unity
 HOST-SUFFIX,unity.cn,Unity
 HOST-SUFFIX,unity.com,Unity
@@ -13,3 +13,4 @@ HOST-SUFFIX,unitychina.cn,Unity
 HOST-SUFFIX,unityedu.cn,Unity
 HOST-SUFFIX,unityedu.com,Unity
 HOST-SUFFIX,unityedu.com.cn,Unity
+HOST-SUFFIX,vivox.com,Unity

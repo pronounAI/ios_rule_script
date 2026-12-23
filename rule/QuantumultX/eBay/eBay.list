@@ -1,9 +1,9 @@
 # NAME: eBay
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
-# HOST-SUFFIX: 359
-# TOTAL: 359
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 361
+# TOTAL: 361
 HOST-SUFFIX,21centuryaccess.com,eBay
 HOST-SUFFIX,4ebaytraders.com,eBay
 HOST-SUFFIX,about.co.kr,eBay
@@ -261,8 +261,10 @@ HOST-SUFFIX,expertmaker.com,eBay
 HOST-SUFFIX,fairmarket.com,eBay
 HOST-SUFFIX,fragrancebay.com,eBay
 HOST-SUFFIX,francemail.com,eBay
+HOST-SUFFIX,g9.co.kr,eBay
 HOST-SUFFIX,gittigidiyor.net,eBay
 HOST-SUFFIX,gittigidiyorsikayet.com,eBay
+HOST-SUFFIX,gmarket.co.kr,eBay
 HOST-SUFFIX,half.com,eBay
 HOST-SUFFIX,half.com.cn,eBay
 HOST-SUFFIX,half.tv,eBay

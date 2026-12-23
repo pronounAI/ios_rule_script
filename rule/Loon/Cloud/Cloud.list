@@ -1,30 +1,77 @@
 # NAME: Cloud
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:29:25
-# DOMAIN-SUFFIX: 19
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 66
 # IP-CIDR: 2199
 # IP-CIDR6: 874
-# TOTAL: 3092
+# TOTAL: 3139
 DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net
 DOMAIN-SUFFIX,a.o333o.com
+DOMAIN-SUFFIX,aocde.com
+DOMAIN-SUFFIX,b-cdn.net
+DOMAIN-SUFFIX,bunny.net
+DOMAIN-SUFFIX,bunnycdn.com
 DOMAIN-SUFFIX,cdn.vidarequre.com
+DOMAIN-SUFFIX,cdn77.com
+DOMAIN-SUFFIX,cdn77.org
+DOMAIN-SUFFIX,cdnjs.com
+DOMAIN-SUFFIX,chuangcache.com
+DOMAIN-SUFFIX,chuangcdn.com
 DOMAIN-SUFFIX,deliver.vkcdnservice.com
+DOMAIN-SUFFIX,delvenetworks.com
+DOMAIN-SUFFIX,dfyun.com.cn
 DOMAIN-SUFFIX,dog1.verystream.com
+DOMAIN-SUFFIX,esm.run
+DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,fastly-edge.com
+DOMAIN-SUFFIX,fastly-insights.com
+DOMAIN-SUFFIX,fastly-terrarium.com
+DOMAIN-SUFFIX,fastly.com
+DOMAIN-SUFFIX,fastly.io
+DOMAIN-SUFFIX,fastly.net
+DOMAIN-SUFFIX,fastlydns.net
+DOMAIN-SUFFIX,fastlylabs.com
+DOMAIN-SUFFIX,fastlylb.net
 DOMAIN-SUFFIX,freepornhdonlinegay.com
+DOMAIN-SUFFIX,funcdn.com
+DOMAIN-SUFFIX,gcore.com
+DOMAIN-SUFFIX,gcore.pro
 DOMAIN-SUFFIX,gounlimited.to
+DOMAIN-SUFFIX,hydun.com
+DOMAIN-SUFFIX,imgix.com
+DOMAIN-SUFFIX,imgix.net
+DOMAIN-SUFFIX,jiashule.com
+DOMAIN-SUFFIX,jsdelivr.com
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,limelight.com
+DOMAIN-SUFFIX,lldns.net
+DOMAIN-SUFFIX,llnw-trials.com
+DOMAIN-SUFFIX,llnw.com
+DOMAIN-SUFFIX,llnw.net
+DOMAIN-SUFFIX,llnwd.net
+DOMAIN-SUFFIX,llnwi.net
 DOMAIN-SUFFIX,megapornfreehd.com
 DOMAIN-SUFFIX,openload.co
+DOMAIN-SUFFIX,pagecdn.com
+DOMAIN-SUFFIX,pagecdn.io
 DOMAIN-SUFFIX,playercdn.net
 DOMAIN-SUFFIX,propvideo.net
+DOMAIN-SUFFIX,quantil.com
 DOMAIN-SUFFIX,rapidvideo.com
 DOMAIN-SUFFIX,signal.netu.tv
 DOMAIN-SUFFIX,speedcurve.com
+DOMAIN-SUFFIX,stackpath.com
+DOMAIN-SUFFIX,stackpath.dev
 DOMAIN-SUFFIX,streamango.com
 DOMAIN-SUFFIX,streamcherry.com
 DOMAIN-SUFFIX,thumb.oloadcdn.net
+DOMAIN-SUFFIX,verizondigitalmedia.com
 DOMAIN-SUFFIX,vidcpm.com
 DOMAIN-SUFFIX,vkcache.com
+DOMAIN-SUFFIX,vrcdn.cloud
+DOMAIN-SUFFIX,vrcdn.live
+DOMAIN-SUFFIX,vrcdn.video
 IP-CIDR,1.116.116.0/22,no-resolve
 IP-CIDR,1.116.216.0/23,no-resolve
 IP-CIDR,1.117.118.0/23,no-resolve

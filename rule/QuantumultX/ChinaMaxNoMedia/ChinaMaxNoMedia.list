@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
+# UPDATED: 2026-12-24 07:43:42
 # HOST: 502
-# HOST-SUFFIX: 115231
+# HOST-SUFFIX: 115232
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8308
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133872
+# TOTAL: 133873
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -89972,6 +89972,7 @@ HOST-SUFFIX,taihecap.com,ChinaMaxNoMedia
 HOST-SUFFIX,taihechengjian.com,ChinaMaxNoMedia
 HOST-SUFFIX,taihehospital.com,ChinaMaxNoMedia
 HOST-SUFFIX,taihemedia.com,ChinaMaxNoMedia
+HOST-SUFFIX,taihemusic.cn,ChinaMaxNoMedia
 HOST-SUFFIX,taihopaint.com,ChinaMaxNoMedia
 HOST-SUFFIX,taihuachem.com,ChinaMaxNoMedia
 HOST-SUFFIX,taihuawj.com,ChinaMaxNoMedia

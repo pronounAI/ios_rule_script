@@ -1,32 +1,79 @@
 # NAME: Cloud
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:29:25
-# DOMAIN-SUFFIX: 19
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 66
 # IP-CIDR: 2199
 # IP-CIDR6: 874
-# TOTAL: 3092
+# TOTAL: 3139
 no_resolve: true
 domain_suffix_set:
   - 1fhjlv1.oloadcdn.net
   - a.o333o.com
+  - aocde.com
+  - b-cdn.net
+  - bunny.net
+  - bunnycdn.com
   - cdn.vidarequre.com
+  - cdn77.com
+  - cdn77.org
+  - cdnjs.com
+  - chuangcache.com
+  - chuangcdn.com
   - deliver.vkcdnservice.com
+  - delvenetworks.com
+  - dfyun.com.cn
   - dog1.verystream.com
+  - esm.run
+  - esm.sh
+  - fastly-edge.com
+  - fastly-insights.com
+  - fastly-terrarium.com
+  - fastly.com
+  - fastly.io
+  - fastly.net
+  - fastlydns.net
+  - fastlylabs.com
+  - fastlylb.net
   - freepornhdonlinegay.com
+  - funcdn.com
+  - gcore.com
+  - gcore.pro
   - gounlimited.to
+  - hydun.com
+  - imgix.com
+  - imgix.net
+  - jiashule.com
+  - jsdelivr.com
+  - jsdelivr.net
+  - limelight.com
+  - lldns.net
+  - llnw-trials.com
+  - llnw.com
+  - llnw.net
+  - llnwd.net
+  - llnwi.net
   - megapornfreehd.com
   - openload.co
+  - pagecdn.com
+  - pagecdn.io
   - playercdn.net
   - propvideo.net
+  - quantil.com
   - rapidvideo.com
   - signal.netu.tv
   - speedcurve.com
+  - stackpath.com
+  - stackpath.dev
   - streamango.com
   - streamcherry.com
   - thumb.oloadcdn.net
+  - verizondigitalmedia.com
   - vidcpm.com
   - vkcache.com
+  - vrcdn.cloud
+  - vrcdn.live
+  - vrcdn.video
 ip_cidr_set:
   - 1.116.116.0/22
   - 1.116.216.0/23

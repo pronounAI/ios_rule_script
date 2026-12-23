@@ -1,24 +1,31 @@
 # NAME: Vercel
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 27
-# TOTAL: 27
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 34
+# TOTAL: 34
 domain_suffix_set:
+  - ai-sdk.dev
   - err.sh
   - hyper.is
   - nextjs.org
   - now.sh
+  - skills.sh
   - static.fun
   - title.sh
+  - turborepo.dev
   - turborepo.org
+  - v0.app
+  - v0.com
   - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
+  - vercel-storage.com
   - vercel.app
   - vercel.blog
   - vercel.com
+  - vercel.dev
   - vercel.events
   - vercel.link
   - vercel.live

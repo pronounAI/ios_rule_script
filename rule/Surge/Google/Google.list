@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-24 07:43:42
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 731
+# DOMAIN-SUFFIX: 732
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
 # PROCESS-NAME: 8
 # USER-AGENT: 3
-# TOTAL: 755
+# TOTAL: 756
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN,voice.telephony.goog
@@ -35,10 +35,6 @@ DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,adwords.com
 DOMAIN-SUFFIX,adwordsexpress.com
 DOMAIN-SUFFIX,ai.studio
-DOMAIN-SUFFIX,amp.dev
-DOMAIN-SUFFIX,ampproject.com
-DOMAIN-SUFFIX,ampproject.net
-DOMAIN-SUFFIX,ampproject.org
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
 DOMAIN-SUFFIX,androidtv.com
@@ -155,6 +151,7 @@ DOMAIN-SUFFIX,bumptop.net
 DOMAIN-SUFFIX,bumptop.org
 DOMAIN-SUFFIX,bumptunes.com
 DOMAIN-SUFFIX,c.gle
+DOMAIN-SUFFIX,calicolabs.com
 DOMAIN-SUFFIX,campuslondon.com
 DOMAIN-SUFFIX,capitalg.com
 DOMAIN-SUFFIX,certificate-transparency.dev
@@ -263,6 +260,7 @@ DOMAIN-SUFFIX,get.rsvp
 DOMAIN-SUFFIX,getbumptop.com
 DOMAIN-SUFFIX,getmdl.io
 DOMAIN-SUFFIX,getoutline.org
+DOMAIN-SUFFIX,gfiber.com
 DOMAIN-SUFFIX,ggoogle.com
 DOMAIN-SUFFIX,gipscorp.com
 DOMAIN-SUFFIX,gkecnapps.cn
@@ -576,6 +574,7 @@ DOMAIN-SUFFIX,iamremarkable.org
 DOMAIN-SUFFIX,idx.dev
 DOMAIN-SUFFIX,igoogle.com
 DOMAIN-SUFFIX,impermium.com
+DOMAIN-SUFFIX,isomorphiclabs.com
 DOMAIN-SUFFIX,itasoftware.com
 DOMAIN-SUFFIX,j2objc.org
 DOMAIN-SUFFIX,jibemobile.com
@@ -714,12 +713,14 @@ DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,web.dev
 DOMAIN-SUFFIX,webappfieldguide.com
 DOMAIN-SUFFIX,webmproject.org
+DOMAIN-SUFFIX,webpass.net
 DOMAIN-SUFFIX,webpkgcache.com
 DOMAIN-SUFFIX,webrtc.org
 DOMAIN-SUFFIX,weltweitwachsen.de
 DOMAIN-SUFFIX,whatbrowser.org
 DOMAIN-SUFFIX,whats.new
 DOMAIN-SUFFIX,widevine.com
+DOMAIN-SUFFIX,wing.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,womenwill.com
 DOMAIN-SUFFIX,womenwill.com.br

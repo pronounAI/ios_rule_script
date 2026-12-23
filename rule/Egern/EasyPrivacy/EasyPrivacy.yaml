@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
-# DOMAIN-SUFFIX: 46312
-# TOTAL: 46312
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 46315
+# TOTAL: 46315
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -9867,6 +9867,7 @@ domain_suffix_set:
   - collect.cap.ch
   - collect.chaordicsystems.com
   - collect.cloudsponge.com
+  - collect.daangn.com
   - collect.deel.com
   - collect.elvia.ch
   - collect.ezidox.com
@@ -21389,6 +21390,7 @@ domain_suffix_set:
   - logmatic.io
   - lognormal.net
   - logofa.st
+  - logr-in.com
   - logr-ingest.com
   - logrocket.com
   - logrocket.io
@@ -36696,6 +36698,7 @@ domain_suffix_set:
   - static.rebelboost.com
   - static.republika.co.id
   - static.shopmy.us
+  - static.slatecdn.net
   - static.whatsapp.net.iberostar.com
   - static.ws.126.net
   - staticasset.amarujala.com

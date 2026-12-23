@@ -1,9 +1,9 @@
 # NAME: eBay
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
-# DOMAIN-SUFFIX: 359
-# TOTAL: 359
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 361
+# TOTAL: 361
 DOMAIN-SUFFIX,21centuryaccess.com
 DOMAIN-SUFFIX,4ebaytraders.com
 DOMAIN-SUFFIX,about.co.kr
@@ -261,8 +261,10 @@ DOMAIN-SUFFIX,expertmaker.com
 DOMAIN-SUFFIX,fairmarket.com
 DOMAIN-SUFFIX,fragrancebay.com
 DOMAIN-SUFFIX,francemail.com
+DOMAIN-SUFFIX,g9.co.kr
 DOMAIN-SUFFIX,gittigidiyor.net
 DOMAIN-SUFFIX,gittigidiyorsikayet.com
+DOMAIN-SUFFIX,gmarket.co.kr
 DOMAIN-SUFFIX,half.com
 DOMAIN-SUFFIX,half.com.cn
 DOMAIN-SUFFIX,half.tv

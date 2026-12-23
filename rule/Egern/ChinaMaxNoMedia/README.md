@@ -8,12 +8,12 @@ ChinaMaxNoMedia 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-23 07:49:21
+最后更新时间：2026-12-24 07:43:42
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 502 |
-| DOMAIN-SUFFIX | 115231 |
+| DOMAIN-SUFFIX | 115232 |
 | DOMAIN-KEYWORD | 247 |
 | DOMAIN-WILDCARD | 1 |
 | IP-CIDR | 8308 |
@@ -23,7 +23,7 @@ ChinaMaxNoMedia 规则由同步脚本自动生成，数据来自互联网公开�
 | PROCESS-NAME | 14 |
 | USER-AGENT | 67 |
 | URL-REGEX | 1 |
-| TOTAL | 133887 |
+| TOTAL | 133888 |
 
 ## Egern
 

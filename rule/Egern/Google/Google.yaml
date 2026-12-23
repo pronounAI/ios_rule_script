@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-21 06:20:41
+# UPDATED: 2026-12-24 07:43:42
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 731
+# DOMAIN-SUFFIX: 732
 # DOMAIN-KEYWORD: 8
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 749
+# TOTAL: 750
 no_resolve: true
 domain_set:
   - antigravity.static.usercontent.goog
@@ -38,10 +38,6 @@ domain_suffix_set:
   - adwords.com
   - adwordsexpress.com
   - ai.studio
-  - amp.dev
-  - ampproject.com
-  - ampproject.net
-  - ampproject.org
   - android.com
   - androidify.com
   - androidtv.com
@@ -158,6 +154,7 @@ domain_suffix_set:
   - bumptop.org
   - bumptunes.com
   - c.gle
+  - calicolabs.com
   - campuslondon.com
   - capitalg.com
   - certificate-transparency.dev
@@ -266,6 +263,7 @@ domain_suffix_set:
   - getbumptop.com
   - getmdl.io
   - getoutline.org
+  - gfiber.com
   - ggoogle.com
   - gipscorp.com
   - gkecnapps.cn
@@ -579,6 +577,7 @@ domain_suffix_set:
   - idx.dev
   - igoogle.com
   - impermium.com
+  - isomorphiclabs.com
   - itasoftware.com
   - j2objc.org
   - jibemobile.com
@@ -717,12 +716,14 @@ domain_suffix_set:
   - web.dev
   - webappfieldguide.com
   - webmproject.org
+  - webpass.net
   - webpkgcache.com
   - webrtc.org
   - weltweitwachsen.de
   - whatbrowser.org
   - whats.new
   - widevine.com
+  - wing.com
   - withgoogle.com
   - womenwill.com
   - womenwill.com.br

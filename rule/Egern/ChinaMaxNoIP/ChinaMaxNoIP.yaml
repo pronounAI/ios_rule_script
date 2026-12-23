@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
+# UPDATED: 2026-12-24 07:43:42
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115466
+# DOMAIN-SUFFIX: 115467
 # DOMAIN-KEYWORD: 249
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8298
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134129
+# TOTAL: 134130
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -90164,6 +90164,7 @@ domain_suffix_set:
   - taihechengjian.com
   - taihehospital.com
   - taihemedia.com
+  - taihemusic.cn
   - taihopaint.com
   - taihuachem.com
   - taihuawj.com

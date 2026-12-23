@@ -1,9 +1,9 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
+# UPDATED: 2026-12-24 07:43:42
 # DOMAIN: 395
-# DOMAIN-SUFFIX: 113685
+# DOMAIN-SUFFIX: 113686
 # DOMAIN-KEYWORD: 247
 # IP-CIDR: 8298
 # IP-CIDR6: 4313
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132252
+# TOTAL: 132253
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,156zy.suyunbo.tv
 DOMAIN,1hdru-hls-otcnet.cdnvideo.ru
@@ -88708,6 +88708,7 @@ DOMAIN-SUFFIX,taihecap.com
 DOMAIN-SUFFIX,taihechengjian.com
 DOMAIN-SUFFIX,taihehospital.com
 DOMAIN-SUFFIX,taihemedia.com
+DOMAIN-SUFFIX,taihemusic.cn
 DOMAIN-SUFFIX,taihopaint.com
 DOMAIN-SUFFIX,taihuachem.com
 DOMAIN-SUFFIX,taihuawj.com

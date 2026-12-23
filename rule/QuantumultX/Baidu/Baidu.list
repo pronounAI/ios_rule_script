@@ -1,14 +1,15 @@
 # NAME: Baidu
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 270
-# TOTAL: 270
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 274
+# TOTAL: 274
 HOST-SUFFIX,17swan.com,Baidu
 HOST-SUFFIX,37swan.com,Baidu
 HOST-SUFFIX,91.com,Baidu
 HOST-SUFFIX,911dns.cn,Baidu
 HOST-SUFFIX,911dns.com.cn,Baidu
+HOST-SUFFIX,91q.com,Baidu
 HOST-SUFFIX,aicdn.work,Baidu
 HOST-SUFFIX,aipage.com,Baidu
 HOST-SUFFIX,aiqicha.cn,Baidu
@@ -217,11 +218,14 @@ HOST-SUFFIX,sanguows.com,Baidu
 HOST-SUFFIX,searchcraft.cn,Baidu
 HOST-SUFFIX,sg.work,Baidu
 HOST-SUFFIX,shifen.com,Baidu
+HOST-SUFFIX,showstart.com,Baidu
 HOST-SUFFIX,siteapp-static.com,Baidu
 HOST-SUFFIX,smartapps.cn,Baidu
 HOST-SUFFIX,submusic.cn,Baidu
 HOST-SUFFIX,swan366.com,Baidu
 HOST-SUFFIX,taihe.com,Baidu
+HOST-SUFFIX,taihemusic.cn,Baidu
+HOST-SUFFIX,th-music.com,Baidu
 HOST-SUFFIX,tieba.com,Baidu
 HOST-SUFFIX,tiebaimg.com,Baidu
 HOST-SUFFIX,tradaquan.com,Baidu

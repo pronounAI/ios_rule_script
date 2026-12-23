@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
-# DOMAIN-SUFFIX: 46312
-# TOTAL: 46312
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 46315
+# TOTAL: 46315
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -9866,6 +9866,7 @@ DOMAIN-SUFFIX,collect.bannercrowd.net
 DOMAIN-SUFFIX,collect.cap.ch
 DOMAIN-SUFFIX,collect.chaordicsystems.com
 DOMAIN-SUFFIX,collect.cloudsponge.com
+DOMAIN-SUFFIX,collect.daangn.com
 DOMAIN-SUFFIX,collect.deel.com
 DOMAIN-SUFFIX,collect.elvia.ch
 DOMAIN-SUFFIX,collect.ezidox.com
@@ -21388,6 +21389,7 @@ DOMAIN-SUFFIX,logly.co.jp
 DOMAIN-SUFFIX,logmatic.io
 DOMAIN-SUFFIX,lognormal.net
 DOMAIN-SUFFIX,logofa.st
+DOMAIN-SUFFIX,logr-in.com
 DOMAIN-SUFFIX,logr-ingest.com
 DOMAIN-SUFFIX,logrocket.com
 DOMAIN-SUFFIX,logrocket.io
@@ -36695,6 +36697,7 @@ DOMAIN-SUFFIX,static.qiyi.com
 DOMAIN-SUFFIX,static.rebelboost.com
 DOMAIN-SUFFIX,static.republika.co.id
 DOMAIN-SUFFIX,static.shopmy.us
+DOMAIN-SUFFIX,static.slatecdn.net
 DOMAIN-SUFFIX,static.whatsapp.net.iberostar.com
 DOMAIN-SUFFIX,static.ws.126.net
 DOMAIN-SUFFIX,staticasset.amarujala.com

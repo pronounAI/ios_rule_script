@@ -1,11 +1,20 @@
 # NAME: CloudCN
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:29:25
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN-SUFFIX: 7
 # IP-CIDR: 216
 # IP-CIDR6: 15
-# TOTAL: 231
+# TOTAL: 238
 no_resolve: true
+domain_suffix_set:
+  - aocde.com
+  - chuangcache.com
+  - chuangcdn.com
+  - dfyun.com.cn
+  - funcdn.com
+  - hydun.com
+  - jiashule.com
 ip_cidr_set:
   - 1.116.116.0/22
   - 1.116.216.0/23

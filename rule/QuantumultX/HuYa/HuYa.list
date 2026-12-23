@@ -1,10 +1,13 @@
 # NAME: HuYa
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 4
-# TOTAL: 4
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 7
+# TOTAL: 7
 HOST-SUFFIX,huya.com,HuYa
 HOST-SUFFIX,huyagame.cn,HuYa
+HOST-SUFFIX,huyaos.com,HuYa
+HOST-SUFFIX,msstatic.com,HuYa
 HOST-SUFFIX,peiwanlu.com,HuYa
 HOST-SUFFIX,snapplay.com,HuYa
+HOST-SUFFIX,wanjiashow.com,HuYa

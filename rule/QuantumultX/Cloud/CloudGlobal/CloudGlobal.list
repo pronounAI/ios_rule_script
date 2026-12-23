@@ -1,30 +1,70 @@
 # NAME: CloudGlobal
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:29:25
-# HOST-SUFFIX: 19
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 59
 # IP-CIDR: 1983
 # IP6-CIDR: 859
-# TOTAL: 2861
+# TOTAL: 2901
 HOST-SUFFIX,1fhjlv1.oloadcdn.net,CloudGlobal
 HOST-SUFFIX,a.o333o.com,CloudGlobal
+HOST-SUFFIX,b-cdn.net,CloudGlobal
+HOST-SUFFIX,bunny.net,CloudGlobal
+HOST-SUFFIX,bunnycdn.com,CloudGlobal
 HOST-SUFFIX,cdn.vidarequre.com,CloudGlobal
+HOST-SUFFIX,cdn77.com,CloudGlobal
+HOST-SUFFIX,cdn77.org,CloudGlobal
+HOST-SUFFIX,cdnjs.com,CloudGlobal
 HOST-SUFFIX,deliver.vkcdnservice.com,CloudGlobal
+HOST-SUFFIX,delvenetworks.com,CloudGlobal
 HOST-SUFFIX,dog1.verystream.com,CloudGlobal
+HOST-SUFFIX,esm.run,CloudGlobal
+HOST-SUFFIX,esm.sh,CloudGlobal
+HOST-SUFFIX,fastly-edge.com,CloudGlobal
+HOST-SUFFIX,fastly-insights.com,CloudGlobal
+HOST-SUFFIX,fastly-terrarium.com,CloudGlobal
+HOST-SUFFIX,fastly.com,CloudGlobal
+HOST-SUFFIX,fastly.io,CloudGlobal
+HOST-SUFFIX,fastly.net,CloudGlobal
+HOST-SUFFIX,fastlydns.net,CloudGlobal
+HOST-SUFFIX,fastlylabs.com,CloudGlobal
+HOST-SUFFIX,fastlylb.net,CloudGlobal
 HOST-SUFFIX,freepornhdonlinegay.com,CloudGlobal
+HOST-SUFFIX,gcore.com,CloudGlobal
+HOST-SUFFIX,gcore.pro,CloudGlobal
 HOST-SUFFIX,gounlimited.to,CloudGlobal
+HOST-SUFFIX,imgix.com,CloudGlobal
+HOST-SUFFIX,imgix.net,CloudGlobal
+HOST-SUFFIX,jsdelivr.com,CloudGlobal
+HOST-SUFFIX,jsdelivr.net,CloudGlobal
+HOST-SUFFIX,limelight.com,CloudGlobal
+HOST-SUFFIX,lldns.net,CloudGlobal
+HOST-SUFFIX,llnw-trials.com,CloudGlobal
+HOST-SUFFIX,llnw.com,CloudGlobal
+HOST-SUFFIX,llnw.net,CloudGlobal
+HOST-SUFFIX,llnwd.net,CloudGlobal
+HOST-SUFFIX,llnwi.net,CloudGlobal
 HOST-SUFFIX,megapornfreehd.com,CloudGlobal
 HOST-SUFFIX,openload.co,CloudGlobal
+HOST-SUFFIX,pagecdn.com,CloudGlobal
+HOST-SUFFIX,pagecdn.io,CloudGlobal
 HOST-SUFFIX,playercdn.net,CloudGlobal
 HOST-SUFFIX,propvideo.net,CloudGlobal
+HOST-SUFFIX,quantil.com,CloudGlobal
 HOST-SUFFIX,rapidvideo.com,CloudGlobal
 HOST-SUFFIX,signal.netu.tv,CloudGlobal
 HOST-SUFFIX,speedcurve.com,CloudGlobal
+HOST-SUFFIX,stackpath.com,CloudGlobal
+HOST-SUFFIX,stackpath.dev,CloudGlobal
 HOST-SUFFIX,streamango.com,CloudGlobal
 HOST-SUFFIX,streamcherry.com,CloudGlobal
 HOST-SUFFIX,thumb.oloadcdn.net,CloudGlobal
+HOST-SUFFIX,verizondigitalmedia.com,CloudGlobal
 HOST-SUFFIX,vidcpm.com,CloudGlobal
 HOST-SUFFIX,vkcache.com,CloudGlobal
+HOST-SUFFIX,vrcdn.cloud,CloudGlobal
+HOST-SUFFIX,vrcdn.live,CloudGlobal
+HOST-SUFFIX,vrcdn.video,CloudGlobal
 IP-CIDR,1.160.0.0/12,CloudGlobal
 IP-CIDR,1.34.0.0/15,CloudGlobal
 IP-CIDR,100.20.0.0/14,CloudGlobal

@@ -8,15 +8,15 @@ PrivateTracker 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-23 07:49:21
+最后更新时间：2026-12-24 07:43:42
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 51 |
+| DOMAIN | 52 |
 | DOMAIN-SUFFIX | 119 |
 | DOMAIN-KEYWORD | 3 |
 | IP-CIDR | 2 |
-| TOTAL | 175 |
+| TOTAL | 176 |
 
 ## QuantumultX
 

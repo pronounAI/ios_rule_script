@@ -8,13 +8,13 @@ TaiheMusic 规则由同步脚本自动生成，数据来自互联网公开的开
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-24 07:43:42
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN-SUFFIX | 8 |
+| DOMAIN-SUFFIX | 11 |
 | USER-AGENT | 1 |
-| TOTAL | 9 |
+| TOTAL | 12 |
 
 ## QuantumultX
 

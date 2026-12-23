@@ -8,17 +8,17 @@ ProxyLite 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-24 07:43:42
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 11 |
-| DOMAIN-SUFFIX | 749 |
+| DOMAIN-SUFFIX | 752 |
 | DOMAIN-KEYWORD | 24 |
 | IP-CIDR | 88 |
 | IP-CIDR6 | 4 |
 | USER-AGENT | 6 |
-| TOTAL | 882 |
+| TOTAL | 885 |
 
 ## Surge
 

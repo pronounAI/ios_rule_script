@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
-# HOST-SUFFIX: 46312
-# TOTAL: 46312
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 46315
+# TOTAL: 46315
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -9866,6 +9866,7 @@ HOST-SUFFIX,collect.bannercrowd.net,EasyPrivacy
 HOST-SUFFIX,collect.cap.ch,EasyPrivacy
 HOST-SUFFIX,collect.chaordicsystems.com,EasyPrivacy
 HOST-SUFFIX,collect.cloudsponge.com,EasyPrivacy
+HOST-SUFFIX,collect.daangn.com,EasyPrivacy
 HOST-SUFFIX,collect.deel.com,EasyPrivacy
 HOST-SUFFIX,collect.elvia.ch,EasyPrivacy
 HOST-SUFFIX,collect.ezidox.com,EasyPrivacy
@@ -21388,6 +21389,7 @@ HOST-SUFFIX,logly.co.jp,EasyPrivacy
 HOST-SUFFIX,logmatic.io,EasyPrivacy
 HOST-SUFFIX,lognormal.net,EasyPrivacy
 HOST-SUFFIX,logofa.st,EasyPrivacy
+HOST-SUFFIX,logr-in.com,EasyPrivacy
 HOST-SUFFIX,logr-ingest.com,EasyPrivacy
 HOST-SUFFIX,logrocket.com,EasyPrivacy
 HOST-SUFFIX,logrocket.io,EasyPrivacy
@@ -36695,6 +36697,7 @@ HOST-SUFFIX,static.qiyi.com,EasyPrivacy
 HOST-SUFFIX,static.rebelboost.com,EasyPrivacy
 HOST-SUFFIX,static.republika.co.id,EasyPrivacy
 HOST-SUFFIX,static.shopmy.us,EasyPrivacy
+HOST-SUFFIX,static.slatecdn.net,EasyPrivacy
 HOST-SUFFIX,static.whatsapp.net.iberostar.com,EasyPrivacy
 HOST-SUFFIX,static.ws.126.net,EasyPrivacy
 HOST-SUFFIX,staticasset.amarujala.com,EasyPrivacy

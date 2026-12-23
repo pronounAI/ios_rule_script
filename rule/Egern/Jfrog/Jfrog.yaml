@@ -1,9 +1,12 @@
 # NAME: Jfrog
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
+# UPDATED: 2026-12-24 07:43:42
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 3
-# TOTAL: 3
+# TOTAL: 4
+domain_set:
+  - d29vzk4ow07wi7.cloudfront.net
 domain_suffix_set:
   - bintray.com
   - jfrog.com

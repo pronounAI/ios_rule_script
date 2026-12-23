@@ -1,30 +1,77 @@
 # NAME: Cloud
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:29:25
-# HOST-SUFFIX: 19
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 66
 # IP-CIDR: 2199
 # IP6-CIDR: 874
-# TOTAL: 3092
+# TOTAL: 3139
 HOST-SUFFIX,1fhjlv1.oloadcdn.net,Cloud
 HOST-SUFFIX,a.o333o.com,Cloud
+HOST-SUFFIX,aocde.com,Cloud
+HOST-SUFFIX,b-cdn.net,Cloud
+HOST-SUFFIX,bunny.net,Cloud
+HOST-SUFFIX,bunnycdn.com,Cloud
 HOST-SUFFIX,cdn.vidarequre.com,Cloud
+HOST-SUFFIX,cdn77.com,Cloud
+HOST-SUFFIX,cdn77.org,Cloud
+HOST-SUFFIX,cdnjs.com,Cloud
+HOST-SUFFIX,chuangcache.com,Cloud
+HOST-SUFFIX,chuangcdn.com,Cloud
 HOST-SUFFIX,deliver.vkcdnservice.com,Cloud
+HOST-SUFFIX,delvenetworks.com,Cloud
+HOST-SUFFIX,dfyun.com.cn,Cloud
 HOST-SUFFIX,dog1.verystream.com,Cloud
+HOST-SUFFIX,esm.run,Cloud
+HOST-SUFFIX,esm.sh,Cloud
+HOST-SUFFIX,fastly-edge.com,Cloud
+HOST-SUFFIX,fastly-insights.com,Cloud
+HOST-SUFFIX,fastly-terrarium.com,Cloud
+HOST-SUFFIX,fastly.com,Cloud
+HOST-SUFFIX,fastly.io,Cloud
+HOST-SUFFIX,fastly.net,Cloud
+HOST-SUFFIX,fastlydns.net,Cloud
+HOST-SUFFIX,fastlylabs.com,Cloud
+HOST-SUFFIX,fastlylb.net,Cloud
 HOST-SUFFIX,freepornhdonlinegay.com,Cloud
+HOST-SUFFIX,funcdn.com,Cloud
+HOST-SUFFIX,gcore.com,Cloud
+HOST-SUFFIX,gcore.pro,Cloud
 HOST-SUFFIX,gounlimited.to,Cloud
+HOST-SUFFIX,hydun.com,Cloud
+HOST-SUFFIX,imgix.com,Cloud
+HOST-SUFFIX,imgix.net,Cloud
+HOST-SUFFIX,jiashule.com,Cloud
+HOST-SUFFIX,jsdelivr.com,Cloud
+HOST-SUFFIX,jsdelivr.net,Cloud
+HOST-SUFFIX,limelight.com,Cloud
+HOST-SUFFIX,lldns.net,Cloud
+HOST-SUFFIX,llnw-trials.com,Cloud
+HOST-SUFFIX,llnw.com,Cloud
+HOST-SUFFIX,llnw.net,Cloud
+HOST-SUFFIX,llnwd.net,Cloud
+HOST-SUFFIX,llnwi.net,Cloud
 HOST-SUFFIX,megapornfreehd.com,Cloud
 HOST-SUFFIX,openload.co,Cloud
+HOST-SUFFIX,pagecdn.com,Cloud
+HOST-SUFFIX,pagecdn.io,Cloud
 HOST-SUFFIX,playercdn.net,Cloud
 HOST-SUFFIX,propvideo.net,Cloud
+HOST-SUFFIX,quantil.com,Cloud
 HOST-SUFFIX,rapidvideo.com,Cloud
 HOST-SUFFIX,signal.netu.tv,Cloud
 HOST-SUFFIX,speedcurve.com,Cloud
+HOST-SUFFIX,stackpath.com,Cloud
+HOST-SUFFIX,stackpath.dev,Cloud
 HOST-SUFFIX,streamango.com,Cloud
 HOST-SUFFIX,streamcherry.com,Cloud
 HOST-SUFFIX,thumb.oloadcdn.net,Cloud
+HOST-SUFFIX,verizondigitalmedia.com,Cloud
 HOST-SUFFIX,vidcpm.com,Cloud
 HOST-SUFFIX,vkcache.com,Cloud
+HOST-SUFFIX,vrcdn.cloud,Cloud
+HOST-SUFFIX,vrcdn.live,Cloud
+HOST-SUFFIX,vrcdn.video,Cloud
 IP-CIDR,1.116.116.0/22,Cloud
 IP-CIDR,1.116.216.0/23,Cloud
 IP-CIDR,1.117.118.0/23,Cloud

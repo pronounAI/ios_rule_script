@@ -1,12 +1,14 @@
 # NAME: Wordpress
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# HOST-SUFFIX: 8
-# TOTAL: 8
+# UPDATED: 2026-12-24 07:43:42
+# HOST-SUFFIX: 10
+# TOTAL: 10
 HOST-SUFFIX,videopress.com,Wordpress
 HOST-SUFFIX,w.org,Wordpress
+HOST-SUFFIX,wordcamp.org,Wordpress
 HOST-SUFFIX,wordpress.com,Wordpress
+HOST-SUFFIX,wordpress.net,Wordpress
 HOST-SUFFIX,wordpress.org,Wordpress
 HOST-SUFFIX,wordpress.tv,Wordpress
 HOST-SUFFIX,wp-themes.com,Wordpress
