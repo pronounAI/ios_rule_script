@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
-# HOST-SUFFIX: 46315
-# TOTAL: 46315
+# UPDATED: 2026-12-25 07:27:19
+# HOST-SUFFIX: 46318
+# TOTAL: 46318
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -5645,6 +5645,7 @@ HOST-SUFFIX,analytics.fnbfremont.com,EasyPrivacy
 HOST-SUFFIX,analytics.fnni.com,EasyPrivacy
 HOST-SUFFIX,analytics.footballdb.com,EasyPrivacy
 HOST-SUFFIX,analytics.foresee.com,EasyPrivacy
+HOST-SUFFIX,analytics.formassembly.com,EasyPrivacy
 HOST-SUFFIX,analytics.freemake.com,EasyPrivacy
 HOST-SUFFIX,analytics.freespee.com,EasyPrivacy
 HOST-SUFFIX,analytics.futuro360.com,EasyPrivacy
@@ -7741,7 +7742,6 @@ HOST-SUFFIX,axp.ourquadcities.com,EasyPrivacy
 HOST-SUFFIX,axp.ozarksfirst.com,EasyPrivacy
 HOST-SUFFIX,axp.pahomepage.com,EasyPrivacy
 HOST-SUFFIX,axp.phl17.com,EasyPrivacy
-HOST-SUFFIX,axp.pix11.com,EasyPrivacy
 HOST-SUFFIX,axp.qcnews.com,EasyPrivacy
 HOST-SUFFIX,axp.rochesterfirst.com,EasyPrivacy
 HOST-SUFFIX,axp.siouxlandproud.com,EasyPrivacy
@@ -21342,6 +21342,7 @@ HOST-SUFFIX,log.reformal.ru,EasyPrivacy
 HOST-SUFFIX,log.ren.tv,EasyPrivacy
 HOST-SUFFIX,log.rhythmtowers.com,EasyPrivacy
 HOST-SUFFIX,log.seekda.com,EasyPrivacy
+HOST-SUFFIX,log.shortbread.console.api.aws,EasyPrivacy
 HOST-SUFFIX,log.sina.cn,EasyPrivacy
 HOST-SUFFIX,log.snapdeal.com,EasyPrivacy
 HOST-SUFFIX,log.strawpoll.com,EasyPrivacy
@@ -27918,6 +27919,7 @@ HOST-SUFFIX,pix.speedbit.com,EasyPrivacy
 HOST-SUFFIX,pix.telekom-dienste.de,EasyPrivacy
 HOST-SUFFIX,pix.telekom.com,EasyPrivacy
 HOST-SUFFIX,pix.telekom.de,EasyPrivacy
+HOST-SUFFIX,pix11.com,EasyPrivacy
 HOST-SUFFIX,pixad.com.tr,EasyPrivacy
 HOST-SUFFIX,pixanalytics.com,EasyPrivacy
 HOST-SUFFIX,pixel-storage.konnektu.ru,EasyPrivacy
@@ -39766,6 +39768,7 @@ HOST-SUFFIX,tonkosti.ru,EasyPrivacy
 HOST-SUFFIX,toolboxadobe.inter-ikea.com,EasyPrivacy
 HOST-SUFFIX,tools.ricoh.co.uk,EasyPrivacy
 HOST-SUFFIX,tools.ricoh.de,EasyPrivacy
+HOST-SUFFIX,tools.shortbread.panorama.console.api.aws,EasyPrivacy
 HOST-SUFFIX,toonboom.actonservice.com,EasyPrivacy
 HOST-SUFFIX,toonboomanimation.actonservice.com,EasyPrivacy
 HOST-SUFFIX,top-bloggers.com,EasyPrivacy

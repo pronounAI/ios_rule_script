@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
+# UPDATED: 2026-12-25 07:27:19
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115232
+# DOMAIN-SUFFIX: 115239
 # DOMAIN-KEYWORD: 247
 # IP-CIDR: 8308
 # IP-CIDR6: 4284
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133886
+# TOTAL: 133893
 DOMAIN,1-fss24-s0.streamhoster.com
 DOMAIN,14033.live.streamtheworld.com
 DOMAIN,156zy.suyunbo.tv
@@ -9468,6 +9468,7 @@ DOMAIN-SUFFIX,95021.com
 DOMAIN-SUFFIX,950901.com
 DOMAIN-SUFFIX,95095.com
 DOMAIN-SUFFIX,950c6df3c6ee90b1.com
+DOMAIN-SUFFIX,950k835945.cc
 DOMAIN-SUFFIX,95105105.com
 DOMAIN-SUFFIX,95105369.com
 DOMAIN-SUFFIX,95105555.com
@@ -45002,6 +45003,7 @@ DOMAIN-SUFFIX,haoappa.com
 DOMAIN-SUFFIX,haoayi.xyz
 DOMAIN-SUFFIX,haobangni.com
 DOMAIN-SUFFIX,haobangscm.com
+DOMAIN-SUFFIX,haobird.site
 DOMAIN-SUFFIX,haobtc.com
 DOMAIN-SUFFIX,haocai.com
 DOMAIN-SUFFIX,haocaiqi.net
@@ -90958,6 +90960,7 @@ DOMAIN-SUFFIX,tegongji.com
 DOMAIN-SUFFIX,tegoushe.com
 DOMAIN-SUFFIX,tegvzpvz.com
 DOMAIN-SUFFIX,tehang.com
+DOMAIN-SUFFIX,tehd2r.com
 DOMAIN-SUFFIX,tehlin-bj.com
 DOMAIN-SUFFIX,tehub.com
 DOMAIN-SUFFIX,tehuituan.com
@@ -107622,6 +107625,7 @@ DOMAIN-SUFFIX,yinuochina.com
 DOMAIN-SUFFIX,yinuoedu.net
 DOMAIN-SUFFIX,yinuofuli.com
 DOMAIN-SUFFIX,yinuotech.com
+DOMAIN-SUFFIX,yinxhu.com
 DOMAIN-SUFFIX,yinxiang.com
 DOMAIN-SUFFIX,yinxiangart.com
 DOMAIN-SUFFIX,yinxianggame.com
@@ -107676,6 +107680,7 @@ DOMAIN-SUFFIX,yiq.com
 DOMAIN-SUFFIX,yiqi.com
 DOMAIN-SUFFIX,yiqi35.com
 DOMAIN-SUFFIX,yiqi4.com
+DOMAIN-SUFFIX,yiqiaigc.com
 DOMAIN-SUFFIX,yiqianbao.com
 DOMAIN-SUFFIX,yiqianbao.com.cn
 DOMAIN-SUFFIX,yiqianbao.net
@@ -111400,6 +111405,7 @@ DOMAIN-SUFFIX,zemismart.com
 DOMAIN-SUFFIX,zen-est.com
 DOMAIN-SUFFIX,zencheer.com
 DOMAIN-SUFFIX,zengenti.com
+DOMAIN-SUFFIX,zengjt.com
 DOMAIN-SUFFIX,zengjunpeng.com
 DOMAIN-SUFFIX,zengjunyin.com
 DOMAIN-SUFFIX,zenglong3d.com
@@ -114153,6 +114159,7 @@ DOMAIN-SUFFIX,zjxhxny.com
 DOMAIN-SUFFIX,zjxindongyang.com
 DOMAIN-SUFFIX,zjxindu.com
 DOMAIN-SUFFIX,zjxinghe.com
+DOMAIN-SUFFIX,zjxingyun.xin
 DOMAIN-SUFFIX,zjxinyun.com
 DOMAIN-SUFFIX,zjxjrc.com
 DOMAIN-SUFFIX,zjxlmb.com
@@ -119430,7 +119437,7 @@ IP-CIDR,137.59.88.0/22
 IP-CIDR,138.113.108.0/24
 IP-CIDR,138.113.127.0/24
 IP-CIDR,138.113.151.0/24
-IP-CIDR,138.113.16.0/24
+IP-CIDR,138.113.16.0/23
 IP-CIDR,138.113.216.0/24
 IP-CIDR,138.113.221.0/24
 IP-CIDR,138.113.222.0/24

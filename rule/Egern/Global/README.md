@@ -8,18 +8,18 @@ Global 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-22 09:23:27
+最后更新时间：2026-12-25 07:27:19
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 15 |
-| DOMAIN-SUFFIX | 29427 |
+| DOMAIN-SUFFIX | 29432 |
 | DOMAIN-KEYWORD | 43 |
 | IP-CIDR | 113 |
 | IP-CIDR6 | 4 |
 | PROCESS-NAME | 1 |
 | USER-AGENT | 46 |
-| TOTAL | 29649 |
+| TOTAL | 29654 |
 
 ## Egern
 

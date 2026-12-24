@@ -8,12 +8,12 @@ ChinaMaxNoIP 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-24 07:43:42
+最后更新时间：2026-12-25 07:27:19
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 502 |
-| DOMAIN-SUFFIX | 115467 |
+| DOMAIN-SUFFIX | 115474 |
 | DOMAIN-KEYWORD | 249 |
 | DOMAIN-WILDCARD | 1 |
 | IP-CIDR | 8298 |
@@ -23,7 +23,7 @@ ChinaMaxNoIP 规则由同步脚本自动生成，数据来自互联网公开的�
 | PROCESS-NAME | 14 |
 | USER-AGENT | 68 |
 | URL-REGEX | 1 |
-| TOTAL | 134145 |
+| TOTAL | 134152 |
 
 ## Egern
 

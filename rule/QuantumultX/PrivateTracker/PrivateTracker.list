@@ -1,7 +1,7 @@
 # NAME: PrivateTracker
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
+# UPDATED: 2026-12-25 07:27:19
 # HOST: 52
 # HOST-SUFFIX: 119
 # HOST-KEYWORD: 3
@@ -25,7 +25,6 @@ HOST,t.overflow.biz,PrivateTracker
 HOST,t1.hloli.org,PrivateTracker
 HOST,torrentsmd.com,PrivateTracker
 HOST,tr.abiir.top,PrivateTracker
-HOST,tr.abir.ga,PrivateTracker
 HOST,tr.highstar.shop,PrivateTracker
 HOST,tr.nyacat.pw,PrivateTracker
 HOST,track3r.site,PrivateTracker
@@ -44,6 +43,7 @@ HOST,tracker.internetwarriors.net,PrivateTracker
 HOST,tracker.jdx3.org,PrivateTracker
 HOST,tracker.kuroy.me,PrivateTracker
 HOST,tracker.mywaifu.best,PrivateTracker
+HOST,tracker.nekomi.cn,PrivateTracker
 HOST,tracker.okade.pro,PrivateTracker
 HOST,tracker.opentrackr.org,PrivateTracker
 HOST,tracker.pmman.tech,PrivateTracker

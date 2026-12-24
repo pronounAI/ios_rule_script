@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
-# DOMAIN-SUFFIX: 46315
-# TOTAL: 46315
+# UPDATED: 2026-12-25 07:27:19
+# DOMAIN-SUFFIX: 46318
+# TOTAL: 46318
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -5645,6 +5645,7 @@ DOMAIN-SUFFIX,analytics.fnbfremont.com
 DOMAIN-SUFFIX,analytics.fnni.com
 DOMAIN-SUFFIX,analytics.footballdb.com
 DOMAIN-SUFFIX,analytics.foresee.com
+DOMAIN-SUFFIX,analytics.formassembly.com
 DOMAIN-SUFFIX,analytics.freemake.com
 DOMAIN-SUFFIX,analytics.freespee.com
 DOMAIN-SUFFIX,analytics.futuro360.com
@@ -7741,7 +7742,6 @@ DOMAIN-SUFFIX,axp.ourquadcities.com
 DOMAIN-SUFFIX,axp.ozarksfirst.com
 DOMAIN-SUFFIX,axp.pahomepage.com
 DOMAIN-SUFFIX,axp.phl17.com
-DOMAIN-SUFFIX,axp.pix11.com
 DOMAIN-SUFFIX,axp.qcnews.com
 DOMAIN-SUFFIX,axp.rochesterfirst.com
 DOMAIN-SUFFIX,axp.siouxlandproud.com
@@ -21342,6 +21342,7 @@ DOMAIN-SUFFIX,log.reformal.ru
 DOMAIN-SUFFIX,log.ren.tv
 DOMAIN-SUFFIX,log.rhythmtowers.com
 DOMAIN-SUFFIX,log.seekda.com
+DOMAIN-SUFFIX,log.shortbread.console.api.aws
 DOMAIN-SUFFIX,log.sina.cn
 DOMAIN-SUFFIX,log.snapdeal.com
 DOMAIN-SUFFIX,log.strawpoll.com
@@ -27918,6 +27919,7 @@ DOMAIN-SUFFIX,pix.speedbit.com
 DOMAIN-SUFFIX,pix.telekom-dienste.de
 DOMAIN-SUFFIX,pix.telekom.com
 DOMAIN-SUFFIX,pix.telekom.de
+DOMAIN-SUFFIX,pix11.com
 DOMAIN-SUFFIX,pixad.com.tr
 DOMAIN-SUFFIX,pixanalytics.com
 DOMAIN-SUFFIX,pixel-storage.konnektu.ru
@@ -39766,6 +39768,7 @@ DOMAIN-SUFFIX,tonkosti.ru
 DOMAIN-SUFFIX,toolboxadobe.inter-ikea.com
 DOMAIN-SUFFIX,tools.ricoh.co.uk
 DOMAIN-SUFFIX,tools.ricoh.de
+DOMAIN-SUFFIX,tools.shortbread.panorama.console.api.aws
 DOMAIN-SUFFIX,toonboom.actonservice.com
 DOMAIN-SUFFIX,toonboomanimation.actonservice.com
 DOMAIN-SUFFIX,top-bloggers.com

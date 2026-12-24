@@ -1,7 +1,7 @@
 # NAME: ChinaIPs
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-23 07:49:21
+# UPDATED: 2026-12-25 07:27:19
 # IP-CIDR: 7149
 # IP-CIDR6: 3947
 # IP-ASN: 5231
@@ -3378,7 +3378,7 @@ ip_cidr_set:
   - 138.113.108.0/24
   - 138.113.127.0/24
   - 138.113.151.0/24
-  - 138.113.16.0/24
+  - 138.113.16.0/23
   - 138.113.216.0/24
   - 138.113.221.0/24
   - 138.113.222.0/24

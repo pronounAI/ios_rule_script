@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
+# UPDATED: 2026-12-25 07:27:19
 # HOST: 502
-# HOST-SUFFIX: 115232
+# HOST-SUFFIX: 115239
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
 # IP-CIDR: 8308
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133873
+# TOTAL: 133880
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -9468,6 +9468,7 @@ HOST-SUFFIX,95021.com,ChinaMaxNoMedia
 HOST-SUFFIX,950901.com,ChinaMaxNoMedia
 HOST-SUFFIX,95095.com,ChinaMaxNoMedia
 HOST-SUFFIX,950c6df3c6ee90b1.com,ChinaMaxNoMedia
+HOST-SUFFIX,950k835945.cc,ChinaMaxNoMedia
 HOST-SUFFIX,95105105.com,ChinaMaxNoMedia
 HOST-SUFFIX,95105369.com,ChinaMaxNoMedia
 HOST-SUFFIX,95105555.com,ChinaMaxNoMedia
@@ -45002,6 +45003,7 @@ HOST-SUFFIX,haoappa.com,ChinaMaxNoMedia
 HOST-SUFFIX,haoayi.xyz,ChinaMaxNoMedia
 HOST-SUFFIX,haobangni.com,ChinaMaxNoMedia
 HOST-SUFFIX,haobangscm.com,ChinaMaxNoMedia
+HOST-SUFFIX,haobird.site,ChinaMaxNoMedia
 HOST-SUFFIX,haobtc.com,ChinaMaxNoMedia
 HOST-SUFFIX,haocai.com,ChinaMaxNoMedia
 HOST-SUFFIX,haocaiqi.net,ChinaMaxNoMedia
@@ -90958,6 +90960,7 @@ HOST-SUFFIX,tegongji.com,ChinaMaxNoMedia
 HOST-SUFFIX,tegoushe.com,ChinaMaxNoMedia
 HOST-SUFFIX,tegvzpvz.com,ChinaMaxNoMedia
 HOST-SUFFIX,tehang.com,ChinaMaxNoMedia
+HOST-SUFFIX,tehd2r.com,ChinaMaxNoMedia
 HOST-SUFFIX,tehlin-bj.com,ChinaMaxNoMedia
 HOST-SUFFIX,tehub.com,ChinaMaxNoMedia
 HOST-SUFFIX,tehuituan.com,ChinaMaxNoMedia
@@ -107622,6 +107625,7 @@ HOST-SUFFIX,yinuochina.com,ChinaMaxNoMedia
 HOST-SUFFIX,yinuoedu.net,ChinaMaxNoMedia
 HOST-SUFFIX,yinuofuli.com,ChinaMaxNoMedia
 HOST-SUFFIX,yinuotech.com,ChinaMaxNoMedia
+HOST-SUFFIX,yinxhu.com,ChinaMaxNoMedia
 HOST-SUFFIX,yinxiang.com,ChinaMaxNoMedia
 HOST-SUFFIX,yinxiangart.com,ChinaMaxNoMedia
 HOST-SUFFIX,yinxianggame.com,ChinaMaxNoMedia
@@ -107676,6 +107680,7 @@ HOST-SUFFIX,yiq.com,ChinaMaxNoMedia
 HOST-SUFFIX,yiqi.com,ChinaMaxNoMedia
 HOST-SUFFIX,yiqi35.com,ChinaMaxNoMedia
 HOST-SUFFIX,yiqi4.com,ChinaMaxNoMedia
+HOST-SUFFIX,yiqiaigc.com,ChinaMaxNoMedia
 HOST-SUFFIX,yiqianbao.com,ChinaMaxNoMedia
 HOST-SUFFIX,yiqianbao.com.cn,ChinaMaxNoMedia
 HOST-SUFFIX,yiqianbao.net,ChinaMaxNoMedia
@@ -111400,6 +111405,7 @@ HOST-SUFFIX,zemismart.com,ChinaMaxNoMedia
 HOST-SUFFIX,zen-est.com,ChinaMaxNoMedia
 HOST-SUFFIX,zencheer.com,ChinaMaxNoMedia
 HOST-SUFFIX,zengenti.com,ChinaMaxNoMedia
+HOST-SUFFIX,zengjt.com,ChinaMaxNoMedia
 HOST-SUFFIX,zengjunpeng.com,ChinaMaxNoMedia
 HOST-SUFFIX,zengjunyin.com,ChinaMaxNoMedia
 HOST-SUFFIX,zenglong3d.com,ChinaMaxNoMedia
@@ -114153,6 +114159,7 @@ HOST-SUFFIX,zjxhxny.com,ChinaMaxNoMedia
 HOST-SUFFIX,zjxindongyang.com,ChinaMaxNoMedia
 HOST-SUFFIX,zjxindu.com,ChinaMaxNoMedia
 HOST-SUFFIX,zjxinghe.com,ChinaMaxNoMedia
+HOST-SUFFIX,zjxingyun.xin,ChinaMaxNoMedia
 HOST-SUFFIX,zjxinyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,zjxjrc.com,ChinaMaxNoMedia
 HOST-SUFFIX,zjxlmb.com,ChinaMaxNoMedia
@@ -119431,7 +119438,7 @@ IP-CIDR,137.59.88.0/22,ChinaMaxNoMedia
 IP-CIDR,138.113.108.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.127.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.151.0/24,ChinaMaxNoMedia
-IP-CIDR,138.113.16.0/24,ChinaMaxNoMedia
+IP-CIDR,138.113.16.0/23,ChinaMaxNoMedia
 IP-CIDR,138.113.216.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.221.0/24,ChinaMaxNoMedia
 IP-CIDR,138.113.222.0/24,ChinaMaxNoMedia

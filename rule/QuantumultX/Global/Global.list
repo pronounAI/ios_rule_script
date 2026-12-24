@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-22 09:23:27
+# UPDATED: 2026-12-25 07:27:19
 # HOST: 15
-# HOST-SUFFIX: 29427
+# HOST-SUFFIX: 29432
 # HOST-KEYWORD: 43
 # IP-CIDR: 113
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 29648
+# TOTAL: 29653
 HOST,api.together.xyz,Global
 HOST,api.waqi.info,Global
 HOST,aqi.aqicn.org,Global
@@ -3878,6 +3878,7 @@ HOST-SUFFIX,binance.us,Global
 HOST-SUFFIX,binance.vision,Global
 HOST-SUFFIX,binanceapi.com,Global
 HOST-SUFFIX,binancecnt.com,Global
+HOST-SUFFIX,binancefuture.com,Global
 HOST-SUFFIX,binanceru.net,Global
 HOST-SUFFIX,binancezh.be,Global
 HOST-SUFFIX,binancezh.biz,Global
@@ -7099,6 +7100,7 @@ HOST-SUFFIX,delltechcenter.com,Global
 HOST-SUFFIX,delltechnologies.com,Global
 HOST-SUFFIX,delltechnologiescapital.com,Global
 HOST-SUFFIX,delltechnologiesworld.com,Global
+HOST-SUFFIX,delta-dubbing.online,Global
 HOST-SUFFIX,deltacredit.ru,Global
 HOST-SUFFIX,deluxe.com.hk,Global
 HOST-SUFFIX,delvenetworks.com,Global
@@ -21553,6 +21555,7 @@ HOST-SUFFIX,redditmedia.com,Global
 HOST-SUFFIX,redditspace.com,Global
 HOST-SUFFIX,redditstatic.com,Global
 HOST-SUFFIX,redditstatus.com,Global
+HOST-SUFFIX,reddituploads.com,Global
 HOST-SUFFIX,redfaptube.com,Global
 HOST-SUFFIX,redgifs.com,Global
 HOST-SUFFIX,redhat.com,Global
@@ -26208,6 +26211,7 @@ HOST-SUFFIX,veoh.com,Global
 HOST-SUFFIX,veporn.com,Global
 HOST-SUFFIX,vepornhd.club,Global
 HOST-SUFFIX,veporno.net,Global
+HOST-SUFFIX,vercel-analytics.com,Global
 HOST-SUFFIX,vercel-dns.com,Global
 HOST-SUFFIX,vercel-insights.com,Global
 HOST-SUFFIX,vercel-status.com,Global
@@ -26217,6 +26221,7 @@ HOST-SUFFIX,vercel.blog,Global
 HOST-SUFFIX,vercel.com,Global
 HOST-SUFFIX,vercel.dev,Global
 HOST-SUFFIX,vercel.events,Global
+HOST-SUFFIX,vercel.link,Global
 HOST-SUFFIX,vercel.live,Global
 HOST-SUFFIX,vercel.pub,Global
 HOST-SUFFIX,vercel.sh,Global

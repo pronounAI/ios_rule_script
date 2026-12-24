@@ -1,14 +1,13 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
-# HOST: 3
+# UPDATED: 2026-12-25 07:27:19
+# HOST: 2
 # HOST-SUFFIX: 732
 # HOST-KEYWORD: 8
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 748
-HOST,antigravity.static.usercontent.goog,Google
+# TOTAL: 747
 HOST,google-ohttp-relay-safebrowsing.fastly-edge.com,Google
 HOST,voice.telephony.goog,Google
 HOST-SUFFIX,0emm.com,Google

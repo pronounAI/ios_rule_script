@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-24 07:43:42
-# DOMAIN-SUFFIX: 46315
-# TOTAL: 46315
+# UPDATED: 2026-12-25 07:27:19
+# DOMAIN-SUFFIX: 46318
+# TOTAL: 46318
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -5646,6 +5646,7 @@ domain_suffix_set:
   - analytics.fnni.com
   - analytics.footballdb.com
   - analytics.foresee.com
+  - analytics.formassembly.com
   - analytics.freemake.com
   - analytics.freespee.com
   - analytics.futuro360.com
@@ -7742,7 +7743,6 @@ domain_suffix_set:
   - axp.ozarksfirst.com
   - axp.pahomepage.com
   - axp.phl17.com
-  - axp.pix11.com
   - axp.qcnews.com
   - axp.rochesterfirst.com
   - axp.siouxlandproud.com
@@ -21343,6 +21343,7 @@ domain_suffix_set:
   - log.ren.tv
   - log.rhythmtowers.com
   - log.seekda.com
+  - log.shortbread.console.api.aws
   - log.sina.cn
   - log.snapdeal.com
   - log.strawpoll.com
@@ -27919,6 +27920,7 @@ domain_suffix_set:
   - pix.telekom-dienste.de
   - pix.telekom.com
   - pix.telekom.de
+  - pix11.com
   - pixad.com.tr
   - pixanalytics.com
   - pixel-storage.konnektu.ru
@@ -39767,6 +39769,7 @@ domain_suffix_set:
   - toolboxadobe.inter-ikea.com
   - tools.ricoh.co.uk
   - tools.ricoh.de
+  - tools.shortbread.panorama.console.api.aws
   - toonboom.actonservice.com
   - toonboomanimation.actonservice.com
   - top-bloggers.com
