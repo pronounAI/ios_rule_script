@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
-# DOMAIN-SUFFIX: 46318
-# TOTAL: 46318
+# UPDATED: 2026-12-26 07:26:01
+# DOMAIN-SUFFIX: 46331
+# TOTAL: 46331
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -5184,6 +5184,7 @@ domain_suffix_set:
   - airserve.net
   - airtable.com
   - airtel.in
+  - airwallex.com
   - aisiteanalytics.com
   - aitotop.com
   - aiv-delivery.net
@@ -6198,12 +6199,14 @@ domain_suffix_set:
   - api.beleggersbelangen.nl
   - api.bluecore.app
   - api.bookvillage.app
+  - api.browser.lol
   - api.bunzlaucastle.com
   - api.bus-location.1507t.xyz
   - api.cookiewow.com
   - api.country.is
   - api.croct.io
   - api.dappier.com
+  - api.data.pt.mcclatchy.com
   - api.deepai.org
   - api.digitalpiloten.org
   - api.doctolib.fr
@@ -6245,8 +6248,10 @@ domain_suffix_set:
   - api.sae.systems
   - api.samsungfind.com
   - api.sardine.ai
+  - api.sdk.letscooee.com
   - api.sovendus.com
   - api.tacotax.fr
+  - api.tagembed.com
   - api.takealot.com
   - api.tblcontent.com
   - api.tempmailvip.io.vn
@@ -7240,6 +7245,7 @@ domain_suffix_set:
   - apssdc.epoise.com
   - apssdctest.epoise.com
   - aptare.actonservice.com
+  - aptimesi.cmsfly.com
   - aptoide-mmp.aptoide.com
   - aptrinsic.com
   - apwip-dev.actonservice.com
@@ -8832,7 +8838,6 @@ domain_suffix_set:
   - bwkpkx.projectxparis.com
   - bwmxdg.kimono-365.jp
   - bwntyd.neuve-a.net
-  - bws.airwallex.com
   - bwspqc.bloomonline.jp
   - bwujxl.yoga-lava.com
   - bx-cloud.com
@@ -14352,6 +14357,7 @@ domain_suffix_set:
   - ezobam.jdsports.nl
   - ezoic.net
   - ezoicanalytics.com
+  - ezremove.ai
   - ezstat.ru
   - ezuhbd.industrialdiscount.it
   - ezvjys.belezanaweb.com.br
@@ -18766,6 +18772,7 @@ domain_suffix_set:
   - insight.redflashgroup.com
   - insight.velocify.com
   - insight.wittkieffer.com
+  - insightech.com
   - insightera.com
   - insightgrit.com
   - insights-mxp-cdn.coursecareers.com
@@ -21564,6 +21571,7 @@ domain_suffix_set:
   - lrpoland.wolterskluwer.com
   - lrslovakia.wolterskluwer.com
   - lrytas.lt
+  - ls.dycdn.net
   - lsdm.co
   - lsfinteractive.com
   - lsimg.net
@@ -21676,6 +21684,7 @@ domain_suffix_set:
   - m-pathy.com
   - m-t.io
   - m-t.topya.com
+  - m-tag.tver.jp
   - m-test.papertrail.io
   - m.acmgloballab.com
   - m.aecrimecentral.com
@@ -27830,6 +27839,7 @@ domain_suffix_set:
   - photobox.com
   - photography.hursey.com
   - photorank.me
+  - photos.pixlee.co
   - phpmyadmin.toolmonger.net.jumia.co.tz
   - phpstat.cntcm.com.cn
   - phpstat.com
@@ -28608,6 +28618,7 @@ domain_suffix_set:
   - prvizg.shurgard.be
   - prx6.destinia.ch
   - przucu.elkjop.no
+  - ps.log.rw
   - ps.pmu.fr
   - psbiaf.converse.com
   - psfcnf.ochsnersport.ch
@@ -36161,6 +36172,7 @@ domain_suffix_set:
   - sst.fdiintelligence.com
   - sst.koelewijn.nl
   - sst.leroymerlin.pl
+  - sst.merchology.com
   - sst.shopware.com
   - sst.vrijopnaam.nl
   - sstat.3pagen.at
@@ -41269,6 +41281,7 @@ domain_suffix_set:
   - tracker-aa.paf.es
   - tracker-aa.pafbetscore.lv
   - tracker-beam.tempo.co
+  - tracker-ec-force.com
   - tracker-remp.active.radio
   - tracker-remp.premiumtimesng.com
   - tracker-shr.ortb.net

@@ -1,14 +1,14 @@
 # NAME: Proxy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
+# UPDATED: 2026-12-26 07:26:01
 # HOST: 14
-# HOST-SUFFIX: 7377
+# HOST-SUFFIX: 7378
 # HOST-KEYWORD: 32
 # IP-CIDR: 90
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 7525
+# TOTAL: 7526
 HOST,api.groq.com,Proxy
 HOST,api.together.xyz,Proxy
 HOST,api.waqi.info,Proxy
@@ -6893,6 +6893,7 @@ HOST-SUFFIX,weijingsheng.org,Proxy
 HOST-SUFFIX,weiming.info,Proxy
 HOST-SUFFIX,weiquanwang.org,Proxy
 HOST-SUFFIX,weisuo.ws,Proxy
+HOST-SUFFIX,welib.gl,Proxy
 HOST-SUFFIX,welovecock.com,Proxy
 HOST-SUFFIX,welt.de,Proxy
 HOST-SUFFIX,wemigrate.org,Proxy

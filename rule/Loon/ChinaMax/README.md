@@ -8,7 +8,7 @@ ChinaMax 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-25 07:27:19
+最后更新时间：2026-12-26 07:26:01
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -16,14 +16,14 @@ ChinaMax 规则由同步脚本自动生成，数据来自互联网公开的开�
 | DOMAIN-SUFFIX | 113693 |
 | DOMAIN-KEYWORD | 247 |
 | DOMAIN-WILDCARD | 1 |
-| IP-CIDR | 8298 |
+| IP-CIDR | 8302 |
 | IP-CIDR6 | 4313 |
 | IP-ASN | 5231 |
 | GEOIP | 1 |
 | PROCESS-NAME | 14 |
 | USER-AGENT | 68 |
 | URL-REGEX | 1 |
-| TOTAL | 132262 |
+| TOTAL | 132266 |
 
 ## Loon
 

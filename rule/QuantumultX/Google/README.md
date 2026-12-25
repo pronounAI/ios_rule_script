@@ -8,18 +8,18 @@ Google 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-25 07:27:19
+最后更新时间：2026-12-26 07:26:01
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 2 |
-| DOMAIN-SUFFIX | 732 |
+| DOMAIN-SUFFIX | 733 |
 | DOMAIN-KEYWORD | 8 |
 | DOMAIN-REGEX | 2 |
 | IP-CIDR | 2 |
 | PROCESS-NAME | 8 |
 | USER-AGENT | 3 |
-| TOTAL | 757 |
+| TOTAL | 758 |
 
 ## QuantumultX
 

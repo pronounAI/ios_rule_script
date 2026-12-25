@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
-# HOST-SUFFIX: 46318
-# TOTAL: 46318
+# UPDATED: 2026-12-26 07:26:01
+# HOST-SUFFIX: 46331
+# TOTAL: 46331
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -5183,6 +5183,7 @@ HOST-SUFFIX,airpr.com,EasyPrivacy
 HOST-SUFFIX,airserve.net,EasyPrivacy
 HOST-SUFFIX,airtable.com,EasyPrivacy
 HOST-SUFFIX,airtel.in,EasyPrivacy
+HOST-SUFFIX,airwallex.com,EasyPrivacy
 HOST-SUFFIX,aisiteanalytics.com,EasyPrivacy
 HOST-SUFFIX,aitotop.com,EasyPrivacy
 HOST-SUFFIX,aiv-delivery.net,EasyPrivacy
@@ -6197,12 +6198,14 @@ HOST-SUFFIX,api.begenuin.com,EasyPrivacy
 HOST-SUFFIX,api.beleggersbelangen.nl,EasyPrivacy
 HOST-SUFFIX,api.bluecore.app,EasyPrivacy
 HOST-SUFFIX,api.bookvillage.app,EasyPrivacy
+HOST-SUFFIX,api.browser.lol,EasyPrivacy
 HOST-SUFFIX,api.bunzlaucastle.com,EasyPrivacy
 HOST-SUFFIX,api.bus-location.1507t.xyz,EasyPrivacy
 HOST-SUFFIX,api.cookiewow.com,EasyPrivacy
 HOST-SUFFIX,api.country.is,EasyPrivacy
 HOST-SUFFIX,api.croct.io,EasyPrivacy
 HOST-SUFFIX,api.dappier.com,EasyPrivacy
+HOST-SUFFIX,api.data.pt.mcclatchy.com,EasyPrivacy
 HOST-SUFFIX,api.deepai.org,EasyPrivacy
 HOST-SUFFIX,api.digitalpiloten.org,EasyPrivacy
 HOST-SUFFIX,api.doctolib.fr,EasyPrivacy
@@ -6244,8 +6247,10 @@ HOST-SUFFIX,api.ryanyao.design,EasyPrivacy
 HOST-SUFFIX,api.sae.systems,EasyPrivacy
 HOST-SUFFIX,api.samsungfind.com,EasyPrivacy
 HOST-SUFFIX,api.sardine.ai,EasyPrivacy
+HOST-SUFFIX,api.sdk.letscooee.com,EasyPrivacy
 HOST-SUFFIX,api.sovendus.com,EasyPrivacy
 HOST-SUFFIX,api.tacotax.fr,EasyPrivacy
+HOST-SUFFIX,api.tagembed.com,EasyPrivacy
 HOST-SUFFIX,api.takealot.com,EasyPrivacy
 HOST-SUFFIX,api.tblcontent.com,EasyPrivacy
 HOST-SUFFIX,api.tempmailvip.io.vn,EasyPrivacy
@@ -7239,6 +7244,7 @@ HOST-SUFFIX,apsislead.com,EasyPrivacy
 HOST-SUFFIX,apssdc.epoise.com,EasyPrivacy
 HOST-SUFFIX,apssdctest.epoise.com,EasyPrivacy
 HOST-SUFFIX,aptare.actonservice.com,EasyPrivacy
+HOST-SUFFIX,aptimesi.cmsfly.com,EasyPrivacy
 HOST-SUFFIX,aptoide-mmp.aptoide.com,EasyPrivacy
 HOST-SUFFIX,aptrinsic.com,EasyPrivacy
 HOST-SUFFIX,apwip-dev.actonservice.com,EasyPrivacy
@@ -8831,7 +8837,6 @@ HOST-SUFFIX,bwj4.hrhibiza.com,EasyPrivacy
 HOST-SUFFIX,bwkpkx.projectxparis.com,EasyPrivacy
 HOST-SUFFIX,bwmxdg.kimono-365.jp,EasyPrivacy
 HOST-SUFFIX,bwntyd.neuve-a.net,EasyPrivacy
-HOST-SUFFIX,bws.airwallex.com,EasyPrivacy
 HOST-SUFFIX,bwspqc.bloomonline.jp,EasyPrivacy
 HOST-SUFFIX,bwujxl.yoga-lava.com,EasyPrivacy
 HOST-SUFFIX,bx-cloud.com,EasyPrivacy
@@ -14351,6 +14356,7 @@ HOST-SUFFIX,eziccr.dedoles.cz,EasyPrivacy
 HOST-SUFFIX,ezobam.jdsports.nl,EasyPrivacy
 HOST-SUFFIX,ezoic.net,EasyPrivacy
 HOST-SUFFIX,ezoicanalytics.com,EasyPrivacy
+HOST-SUFFIX,ezremove.ai,EasyPrivacy
 HOST-SUFFIX,ezstat.ru,EasyPrivacy
 HOST-SUFFIX,ezuhbd.industrialdiscount.it,EasyPrivacy
 HOST-SUFFIX,ezvjys.belezanaweb.com.br,EasyPrivacy
@@ -18765,6 +18771,7 @@ HOST-SUFFIX,insight.rapid7.com,EasyPrivacy
 HOST-SUFFIX,insight.redflashgroup.com,EasyPrivacy
 HOST-SUFFIX,insight.velocify.com,EasyPrivacy
 HOST-SUFFIX,insight.wittkieffer.com,EasyPrivacy
+HOST-SUFFIX,insightech.com,EasyPrivacy
 HOST-SUFFIX,insightera.com,EasyPrivacy
 HOST-SUFFIX,insightgrit.com,EasyPrivacy
 HOST-SUFFIX,insights-mxp-cdn.coursecareers.com,EasyPrivacy
@@ -21563,6 +21570,7 @@ HOST-SUFFIX,lrp7.carrefour-banque.fr,EasyPrivacy
 HOST-SUFFIX,lrpoland.wolterskluwer.com,EasyPrivacy
 HOST-SUFFIX,lrslovakia.wolterskluwer.com,EasyPrivacy
 HOST-SUFFIX,lrytas.lt,EasyPrivacy
+HOST-SUFFIX,ls.dycdn.net,EasyPrivacy
 HOST-SUFFIX,lsdm.co,EasyPrivacy
 HOST-SUFFIX,lsfinteractive.com,EasyPrivacy
 HOST-SUFFIX,lsimg.net,EasyPrivacy
@@ -21675,6 +21683,7 @@ HOST-SUFFIX,m-oo-m.com,EasyPrivacy
 HOST-SUFFIX,m-pathy.com,EasyPrivacy
 HOST-SUFFIX,m-t.io,EasyPrivacy
 HOST-SUFFIX,m-t.topya.com,EasyPrivacy
+HOST-SUFFIX,m-tag.tver.jp,EasyPrivacy
 HOST-SUFFIX,m-test.papertrail.io,EasyPrivacy
 HOST-SUFFIX,m.acmgloballab.com,EasyPrivacy
 HOST-SUFFIX,m.aecrimecentral.com,EasyPrivacy
@@ -27829,6 +27838,7 @@ HOST-SUFFIX,phonetrack.hukumkaikka.in,EasyPrivacy
 HOST-SUFFIX,photobox.com,EasyPrivacy
 HOST-SUFFIX,photography.hursey.com,EasyPrivacy
 HOST-SUFFIX,photorank.me,EasyPrivacy
+HOST-SUFFIX,photos.pixlee.co,EasyPrivacy
 HOST-SUFFIX,phpmyadmin.toolmonger.net.jumia.co.tz,EasyPrivacy
 HOST-SUFFIX,phpstat.cntcm.com.cn,EasyPrivacy
 HOST-SUFFIX,phpstat.com,EasyPrivacy
@@ -28607,6 +28617,7 @@ HOST-SUFFIX,prunas.openapp.link,EasyPrivacy
 HOST-SUFFIX,prvizg.shurgard.be,EasyPrivacy
 HOST-SUFFIX,prx6.destinia.ch,EasyPrivacy
 HOST-SUFFIX,przucu.elkjop.no,EasyPrivacy
+HOST-SUFFIX,ps.log.rw,EasyPrivacy
 HOST-SUFFIX,ps.pmu.fr,EasyPrivacy
 HOST-SUFFIX,psbiaf.converse.com,EasyPrivacy
 HOST-SUFFIX,psfcnf.ochsnersport.ch,EasyPrivacy
@@ -36160,6 +36171,7 @@ HOST-SUFFIX,sst.cooperativa.cl,EasyPrivacy
 HOST-SUFFIX,sst.fdiintelligence.com,EasyPrivacy
 HOST-SUFFIX,sst.koelewijn.nl,EasyPrivacy
 HOST-SUFFIX,sst.leroymerlin.pl,EasyPrivacy
+HOST-SUFFIX,sst.merchology.com,EasyPrivacy
 HOST-SUFFIX,sst.shopware.com,EasyPrivacy
 HOST-SUFFIX,sst.vrijopnaam.nl,EasyPrivacy
 HOST-SUFFIX,sstat.3pagen.at,EasyPrivacy
@@ -41268,6 +41280,7 @@ HOST-SUFFIX,trackedweb.net,EasyPrivacy
 HOST-SUFFIX,tracker-aa.paf.es,EasyPrivacy
 HOST-SUFFIX,tracker-aa.pafbetscore.lv,EasyPrivacy
 HOST-SUFFIX,tracker-beam.tempo.co,EasyPrivacy
+HOST-SUFFIX,tracker-ec-force.com,EasyPrivacy
 HOST-SUFFIX,tracker-remp.active.radio,EasyPrivacy
 HOST-SUFFIX,tracker-remp.premiumtimesng.com,EasyPrivacy
 HOST-SUFFIX,tracker-shr.ortb.net,EasyPrivacy

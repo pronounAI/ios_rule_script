@@ -1,15 +1,15 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
+# UPDATED: 2026-12-26 07:26:01
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29432
+# DOMAIN-SUFFIX: 29433
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
 # USER-AGENT: 46
-# TOTAL: 29654
+# TOTAL: 29655
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
@@ -27330,6 +27330,7 @@ DOMAIN-SUFFIX,welcomix.com
 DOMAIN-SUFFIX,weldberies.ru
 DOMAIN-SUFFIX,weldberres.ru
 DOMAIN-SUFFIX,weldberric.ru
+DOMAIN-SUFFIX,welib.gl
 DOMAIN-SUFFIX,wellberes.ru
 DOMAIN-SUFFIX,wellberies.ru
 DOMAIN-SUFFIX,wellfuckedwife.com

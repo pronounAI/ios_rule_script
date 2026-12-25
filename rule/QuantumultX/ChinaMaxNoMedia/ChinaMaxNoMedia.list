@@ -1,17 +1,17 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
+# UPDATED: 2026-12-26 07:26:01
 # HOST: 502
 # HOST-SUFFIX: 115239
 # HOST-KEYWORD: 247
 # HOST-WILDCARD: 1
-# IP-CIDR: 8308
+# IP-CIDR: 8312
 # IP6-CIDR: 4284
 # IP-ASN: 5231
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133880
+# TOTAL: 133884
 HOST,1-fss24-s0.streamhoster.com,ChinaMaxNoMedia
 HOST,14033.live.streamtheworld.com,ChinaMaxNoMedia
 HOST,156zy.suyunbo.tv,ChinaMaxNoMedia
@@ -119922,6 +119922,7 @@ IP-CIDR,160.22.230.0/23,ChinaMaxNoMedia
 IP-CIDR,160.22.244.0/22,ChinaMaxNoMedia
 IP-CIDR,160.22.58.0/23,ChinaMaxNoMedia
 IP-CIDR,160.22.82.0/23,ChinaMaxNoMedia
+IP-CIDR,160.222.168.0/21,ChinaMaxNoMedia
 IP-CIDR,160.236.148.0/23,ChinaMaxNoMedia
 IP-CIDR,160.236.162.0/23,ChinaMaxNoMedia
 IP-CIDR,160.236.235.0/24,ChinaMaxNoMedia
@@ -120917,6 +120918,7 @@ IP-CIDR,202.65.96.0/20,ChinaMaxNoMedia
 IP-CIDR,202.66.143.225/32,ChinaMaxNoMedia
 IP-CIDR,202.66.168.0/22,ChinaMaxNoMedia
 IP-CIDR,202.67.0.0/22,ChinaMaxNoMedia
+IP-CIDR,202.68.96.0/21,ChinaMaxNoMedia
 IP-CIDR,202.69.16.0/20,ChinaMaxNoMedia
 IP-CIDR,202.69.4.0/22,ChinaMaxNoMedia
 IP-CIDR,202.69.67.66/32,ChinaMaxNoMedia
@@ -122011,6 +122013,7 @@ IP-CIDR,203.98.210.0/32,ChinaMaxNoMedia
 IP-CIDR,203.99.16.0/20,ChinaMaxNoMedia
 IP-CIDR,203.99.8.0/21,ChinaMaxNoMedia
 IP-CIDR,203.99.80.0/20,ChinaMaxNoMedia
+IP-CIDR,204.10.96.0/21,ChinaMaxNoMedia
 IP-CIDR,204.11.235.251/32,ChinaMaxNoMedia
 IP-CIDR,204.114.176.0/23,ChinaMaxNoMedia
 IP-CIDR,204.217.160.0/23,ChinaMaxNoMedia
@@ -123184,6 +123187,7 @@ IP-CIDR,27.0.160.0/21,ChinaMaxNoMedia
 IP-CIDR,27.0.188.0/22,ChinaMaxNoMedia
 IP-CIDR,27.0.204.0/22,ChinaMaxNoMedia
 IP-CIDR,27.0.208.0/21,ChinaMaxNoMedia
+IP-CIDR,27.0.80.0/21,ChinaMaxNoMedia
 IP-CIDR,27.103.0.0/16,ChinaMaxNoMedia
 IP-CIDR,27.105.61.224/27,ChinaMaxNoMedia
 IP-CIDR,27.106.128.0/18,ChinaMaxNoMedia

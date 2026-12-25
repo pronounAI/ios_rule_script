@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
+# UPDATED: 2026-12-26 07:26:01
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 732
+# DOMAIN-SUFFIX: 733
 # DOMAIN-KEYWORD: 8
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 749
+# TOTAL: 750
 no_resolve: true
 domain_set:
   - google-ohttp-relay-safebrowsing.fastly-edge.com
@@ -36,6 +36,7 @@ domain_suffix_set:
   - adwords-community.com
   - adwords.com
   - adwordsexpress.com
+  - ai.dev
   - ai.studio
   - android.com
   - androidify.com

@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
+# UPDATED: 2026-12-26 07:26:01
 # HOST: 15
-# HOST-SUFFIX: 29432
+# HOST-SUFFIX: 29433
 # HOST-KEYWORD: 43
 # IP-CIDR: 113
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 29653
+# TOTAL: 29654
 HOST,api.together.xyz,Global
 HOST,api.waqi.info,Global
 HOST,aqi.aqicn.org,Global
@@ -27329,6 +27329,7 @@ HOST-SUFFIX,welcomix.com,Global
 HOST-SUFFIX,weldberies.ru,Global
 HOST-SUFFIX,weldberres.ru,Global
 HOST-SUFFIX,weldberric.ru,Global
+HOST-SUFFIX,welib.gl,Global
 HOST-SUFFIX,wellberes.ru,Global
 HOST-SUFFIX,wellberies.ru,Global
 HOST-SUFFIX,wellfuckedwife.com,Global

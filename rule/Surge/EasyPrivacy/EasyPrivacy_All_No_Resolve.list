@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-25 07:27:19
-# DOMAIN-SUFFIX: 46318
-# TOTAL: 46318
+# UPDATED: 2026-12-26 07:26:01
+# DOMAIN-SUFFIX: 46331
+# TOTAL: 46331
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -5183,6 +5183,7 @@ DOMAIN-SUFFIX,airpr.com
 DOMAIN-SUFFIX,airserve.net
 DOMAIN-SUFFIX,airtable.com
 DOMAIN-SUFFIX,airtel.in
+DOMAIN-SUFFIX,airwallex.com
 DOMAIN-SUFFIX,aisiteanalytics.com
 DOMAIN-SUFFIX,aitotop.com
 DOMAIN-SUFFIX,aiv-delivery.net
@@ -6197,12 +6198,14 @@ DOMAIN-SUFFIX,api.begenuin.com
 DOMAIN-SUFFIX,api.beleggersbelangen.nl
 DOMAIN-SUFFIX,api.bluecore.app
 DOMAIN-SUFFIX,api.bookvillage.app
+DOMAIN-SUFFIX,api.browser.lol
 DOMAIN-SUFFIX,api.bunzlaucastle.com
 DOMAIN-SUFFIX,api.bus-location.1507t.xyz
 DOMAIN-SUFFIX,api.cookiewow.com
 DOMAIN-SUFFIX,api.country.is
 DOMAIN-SUFFIX,api.croct.io
 DOMAIN-SUFFIX,api.dappier.com
+DOMAIN-SUFFIX,api.data.pt.mcclatchy.com
 DOMAIN-SUFFIX,api.deepai.org
 DOMAIN-SUFFIX,api.digitalpiloten.org
 DOMAIN-SUFFIX,api.doctolib.fr
@@ -6244,8 +6247,10 @@ DOMAIN-SUFFIX,api.ryanyao.design
 DOMAIN-SUFFIX,api.sae.systems
 DOMAIN-SUFFIX,api.samsungfind.com
 DOMAIN-SUFFIX,api.sardine.ai
+DOMAIN-SUFFIX,api.sdk.letscooee.com
 DOMAIN-SUFFIX,api.sovendus.com
 DOMAIN-SUFFIX,api.tacotax.fr
+DOMAIN-SUFFIX,api.tagembed.com
 DOMAIN-SUFFIX,api.takealot.com
 DOMAIN-SUFFIX,api.tblcontent.com
 DOMAIN-SUFFIX,api.tempmailvip.io.vn
@@ -7239,6 +7244,7 @@ DOMAIN-SUFFIX,apsislead.com
 DOMAIN-SUFFIX,apssdc.epoise.com
 DOMAIN-SUFFIX,apssdctest.epoise.com
 DOMAIN-SUFFIX,aptare.actonservice.com
+DOMAIN-SUFFIX,aptimesi.cmsfly.com
 DOMAIN-SUFFIX,aptoide-mmp.aptoide.com
 DOMAIN-SUFFIX,aptrinsic.com
 DOMAIN-SUFFIX,apwip-dev.actonservice.com
@@ -8831,7 +8837,6 @@ DOMAIN-SUFFIX,bwj4.hrhibiza.com
 DOMAIN-SUFFIX,bwkpkx.projectxparis.com
 DOMAIN-SUFFIX,bwmxdg.kimono-365.jp
 DOMAIN-SUFFIX,bwntyd.neuve-a.net
-DOMAIN-SUFFIX,bws.airwallex.com
 DOMAIN-SUFFIX,bwspqc.bloomonline.jp
 DOMAIN-SUFFIX,bwujxl.yoga-lava.com
 DOMAIN-SUFFIX,bx-cloud.com
@@ -14351,6 +14356,7 @@ DOMAIN-SUFFIX,eziccr.dedoles.cz
 DOMAIN-SUFFIX,ezobam.jdsports.nl
 DOMAIN-SUFFIX,ezoic.net
 DOMAIN-SUFFIX,ezoicanalytics.com
+DOMAIN-SUFFIX,ezremove.ai
 DOMAIN-SUFFIX,ezstat.ru
 DOMAIN-SUFFIX,ezuhbd.industrialdiscount.it
 DOMAIN-SUFFIX,ezvjys.belezanaweb.com.br
@@ -18765,6 +18771,7 @@ DOMAIN-SUFFIX,insight.rapid7.com
 DOMAIN-SUFFIX,insight.redflashgroup.com
 DOMAIN-SUFFIX,insight.velocify.com
 DOMAIN-SUFFIX,insight.wittkieffer.com
+DOMAIN-SUFFIX,insightech.com
 DOMAIN-SUFFIX,insightera.com
 DOMAIN-SUFFIX,insightgrit.com
 DOMAIN-SUFFIX,insights-mxp-cdn.coursecareers.com
@@ -21563,6 +21570,7 @@ DOMAIN-SUFFIX,lrp7.carrefour-banque.fr
 DOMAIN-SUFFIX,lrpoland.wolterskluwer.com
 DOMAIN-SUFFIX,lrslovakia.wolterskluwer.com
 DOMAIN-SUFFIX,lrytas.lt
+DOMAIN-SUFFIX,ls.dycdn.net
 DOMAIN-SUFFIX,lsdm.co
 DOMAIN-SUFFIX,lsfinteractive.com
 DOMAIN-SUFFIX,lsimg.net
@@ -21675,6 +21683,7 @@ DOMAIN-SUFFIX,m-oo-m.com
 DOMAIN-SUFFIX,m-pathy.com
 DOMAIN-SUFFIX,m-t.io
 DOMAIN-SUFFIX,m-t.topya.com
+DOMAIN-SUFFIX,m-tag.tver.jp
 DOMAIN-SUFFIX,m-test.papertrail.io
 DOMAIN-SUFFIX,m.acmgloballab.com
 DOMAIN-SUFFIX,m.aecrimecentral.com
@@ -27829,6 +27838,7 @@ DOMAIN-SUFFIX,phonetrack.hukumkaikka.in
 DOMAIN-SUFFIX,photobox.com
 DOMAIN-SUFFIX,photography.hursey.com
 DOMAIN-SUFFIX,photorank.me
+DOMAIN-SUFFIX,photos.pixlee.co
 DOMAIN-SUFFIX,phpmyadmin.toolmonger.net.jumia.co.tz
 DOMAIN-SUFFIX,phpstat.cntcm.com.cn
 DOMAIN-SUFFIX,phpstat.com
@@ -28607,6 +28617,7 @@ DOMAIN-SUFFIX,prunas.openapp.link
 DOMAIN-SUFFIX,prvizg.shurgard.be
 DOMAIN-SUFFIX,prx6.destinia.ch
 DOMAIN-SUFFIX,przucu.elkjop.no
+DOMAIN-SUFFIX,ps.log.rw
 DOMAIN-SUFFIX,ps.pmu.fr
 DOMAIN-SUFFIX,psbiaf.converse.com
 DOMAIN-SUFFIX,psfcnf.ochsnersport.ch
@@ -36160,6 +36171,7 @@ DOMAIN-SUFFIX,sst.cooperativa.cl
 DOMAIN-SUFFIX,sst.fdiintelligence.com
 DOMAIN-SUFFIX,sst.koelewijn.nl
 DOMAIN-SUFFIX,sst.leroymerlin.pl
+DOMAIN-SUFFIX,sst.merchology.com
 DOMAIN-SUFFIX,sst.shopware.com
 DOMAIN-SUFFIX,sst.vrijopnaam.nl
 DOMAIN-SUFFIX,sstat.3pagen.at
@@ -41268,6 +41280,7 @@ DOMAIN-SUFFIX,trackedweb.net
 DOMAIN-SUFFIX,tracker-aa.paf.es
 DOMAIN-SUFFIX,tracker-aa.pafbetscore.lv
 DOMAIN-SUFFIX,tracker-beam.tempo.co
+DOMAIN-SUFFIX,tracker-ec-force.com
 DOMAIN-SUFFIX,tracker-remp.active.radio
 DOMAIN-SUFFIX,tracker-remp.premiumtimesng.com
 DOMAIN-SUFFIX,tracker-shr.ortb.net

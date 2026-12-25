@@ -8,7 +8,7 @@ Cloud 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-25 07:27:19
+最后更新时间：2026-12-26 07:26:01
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -33,6 +33,18 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/Cl
 
 | 子规则 |
 | ---- |
+| Cloud/360Cloud |
+| Cloud/AkamaiCloud |
+| Cloud/AmazonCloud |
+| Cloud/BaiduCloud |
+| Cloud/CloudCN |
+| Cloud/CloudGlobal |
+| Cloud/HiNet |
+| Cloud/HuaweiCloud |
+| Cloud/JingDongCloud |
+| Cloud/KingsoftCloud |
+| Cloud/NeteaseCloud |
+| Cloud/TencentCloud |
 | Cloud/360Cloud |
 | Cloud/AkamaiCloud |
 | Cloud/AmazonCloud |

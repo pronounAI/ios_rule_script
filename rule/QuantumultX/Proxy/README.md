@@ -8,17 +8,17 @@ Proxy 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-26 07:26:01
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 14 |
-| DOMAIN-SUFFIX | 7377 |
+| DOMAIN-SUFFIX | 7378 |
 | DOMAIN-KEYWORD | 32 |
 | IP-CIDR | 90 |
 | IP-CIDR6 | 4 |
 | USER-AGENT | 8 |
-| TOTAL | 7525 |
+| TOTAL | 7526 |
 
 ## QuantumultX
 
