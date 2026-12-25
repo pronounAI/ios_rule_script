@@ -1,39 +1,29 @@
 # NAME: MetaAI
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:13:56
-# DOMAIN: 19
-# DOMAIN-SUFFIX: 15
-# TOTAL: 34
+# UPDATED: 2026-12-25 10:32:00
+# DOMAIN: 14
+# DOMAIN-SUFFIX: 10
+# TOTAL: 24
 domain_set:
   - accountscenter.meta.com
-  - ai.developer.meta.com
   - ai.meta.com
-  - aidemos.meta.com
   - ar-genai.graph.meta.com
   - ar.graph.meta.com
   - auth.meta.com
   - b-graph.facebook.com
-  - developer.meta.com
   - genai-hatch-realtime.facebook.com
   - graph.facebook.com
   - imagine.meta.com
-  - llama.developer.meta.com
   - meta-ai-realtime.facebook.com
   - meta-ohttp-config-prod.fastly-edge.com
   - meta-ohttp-relay-prod.fastly-edge.com
   - meta.graph.meta.com
   - shortwave.facebook.com
-  - www.facebook.com
 domain_suffix_set:
-  - atmeta.com
-  - cdninstagram.com
   - ecto1.ai
   - ecto1usercontent.com
-  - fbcdn.net
   - hatch.club
-  - llama.com
-  - llamameta.net
   - meta-agents-apps.workers.dev
   - meta.ai
   - metaaiusercontent.com

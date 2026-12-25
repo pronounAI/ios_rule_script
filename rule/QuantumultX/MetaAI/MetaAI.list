@@ -1,37 +1,27 @@
 # NAME: MetaAI
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:13:56
-# HOST: 19
-# HOST-SUFFIX: 15
-# TOTAL: 34
+# UPDATED: 2026-12-25 10:32:00
+# HOST: 14
+# HOST-SUFFIX: 10
+# TOTAL: 24
 HOST,accountscenter.meta.com,MetaAI
-HOST,ai.developer.meta.com,MetaAI
 HOST,ai.meta.com,MetaAI
-HOST,aidemos.meta.com,MetaAI
 HOST,ar-genai.graph.meta.com,MetaAI
 HOST,ar.graph.meta.com,MetaAI
 HOST,auth.meta.com,MetaAI
 HOST,b-graph.facebook.com,MetaAI
-HOST,developer.meta.com,MetaAI
 HOST,genai-hatch-realtime.facebook.com,MetaAI
 HOST,graph.facebook.com,MetaAI
 HOST,imagine.meta.com,MetaAI
-HOST,llama.developer.meta.com,MetaAI
 HOST,meta-ai-realtime.facebook.com,MetaAI
 HOST,meta-ohttp-config-prod.fastly-edge.com,MetaAI
 HOST,meta-ohttp-relay-prod.fastly-edge.com,MetaAI
 HOST,meta.graph.meta.com,MetaAI
 HOST,shortwave.facebook.com,MetaAI
-HOST,www.facebook.com,MetaAI
-HOST-SUFFIX,atmeta.com,MetaAI
-HOST-SUFFIX,cdninstagram.com,MetaAI
 HOST-SUFFIX,ecto1.ai,MetaAI
 HOST-SUFFIX,ecto1usercontent.com,MetaAI
-HOST-SUFFIX,fbcdn.net,MetaAI
 HOST-SUFFIX,hatch.club,MetaAI
-HOST-SUFFIX,llama.com,MetaAI
-HOST-SUFFIX,llamameta.net,MetaAI
 HOST-SUFFIX,meta-agents-apps.workers.dev,MetaAI
 HOST-SUFFIX,meta.ai,MetaAI
 HOST-SUFFIX,metaaiusercontent.com,MetaAI
