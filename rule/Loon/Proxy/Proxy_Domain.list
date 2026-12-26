@@ -1,14 +1,14 @@
 # NAME: Proxy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
+# UPDATED: 2026-12-27 06:46:44
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 7378
+# DOMAIN-SUFFIX: 7417
 # DOMAIN-KEYWORD: 32
 # IP-CIDR: 90
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 7526
+# TOTAL: 7565
 .000webhost.com
 .0rz.tw
 .1-apple.com.tw
@@ -353,6 +353,7 @@
 .annas-archive.gl
 .annas-archive.pk
 .annatam.com
+.anntw.com
 .anobii.com
 .anonfiles.com
 .anontext.com
@@ -469,6 +470,7 @@
 .asiaone.com
 .asiasociety.org
 .asiatgp.com
+.asiatimes.com
 .asiatoday.us
 .ask.com
 .askstudent.com
@@ -922,11 +924,13 @@
 .bullogger.com
 .bumingbai.net
 .bunbunhk.com
+.bunshun.jp
 .busayari.com
 .business-humanrights.org
 .business.page
 .business.site
 .businessinsider.com
+.businessinsider.jp
 .businesstoday.com.tw
 .businessweek.com
 .businessweekly.com.tw
@@ -1054,6 +1058,7 @@
 .cdn1.lp.saboom.com
 .cdnews.com.tw
 .cdninstagram.com
+.cdns.com.tw
 .cdnst.net
 .cdp1989.org
 .cdp1998.org
@@ -1111,6 +1116,8 @@
 .chenpokongvip.com
 .cherrysave.com
 .chhongbi.org
+.chiangraitimes.com
+.chibanippo.co.jp
 .chicagoncmtv.com
 .chii.in
 .china-mmm.jp.net
@@ -1210,6 +1217,7 @@
 .chuang-yen.org
 .chubold.com
 .chubun.com
+.chugoku-np.co.jp
 .chuizi.net
 .churchinhongkong.org
 .chushigangdrug.ch
@@ -1296,6 +1304,7 @@
 .cnbeta.com.tw
 .cnd.org
 .cnet.com
+.cnews.com.tw
 .cnex.org.cn
 .cnineu.com
 .cnn.com
@@ -1561,6 +1570,7 @@
 .dharamsalanet.com
 .dharmakara.net
 .dhcp.biz
+.diamond.jp
 .diaoyuislands.org
 .difangwenge.org
 .dify.ai
@@ -2497,6 +2507,7 @@
 .globaljihad.net
 .globalmediaoutreach.com
 .globalmuseumoncommunism.org
+.globalnewstv.com.tw
 .globalrescue.net
 .globalsign.com
 .globaltm.org
@@ -2906,6 +2917,7 @@
 .guishan.org
 .gumroad.com
 .gun-world.net
+.gunosy.com
 .gunsamerica.com
 .gunsandammo.com
 .guo.media
@@ -3112,6 +3124,7 @@
 .hnntube.com
 .hockeyapp.net
 .hojemacau.com.mo
+.hokkaido-np.co.jp
 .hola.com
 .hola.org
 .holymountaincn.com
@@ -3238,6 +3251,7 @@
 .hyread.com.tw
 .hysteria.network
 .i-cable.com
+.i-meihua.com
 .i-part.com.tw
 .i-scmp.com
 .i1.hk
@@ -3476,6 +3490,7 @@
 .izihost.org
 .izles.net
 .izlesem.org
+.j-cast.com
 .j.mp
 .jable.tv
 .jackjia.com
@@ -3510,6 +3525,7 @@
 .javtag.com
 .javzoo.com
 .javzz.com
+.jbpress.ismedia.jp
 .jbtalks.cc
 .jbtalks.com
 .jbtalks.my
@@ -3612,6 +3628,7 @@
 .kakaocdn.net
 .kalachakralugano.org
 .kanald.com.tr
+.kanaloco.jp
 .kankan.today
 .kannewyork.com
 .kanshifang.com
@@ -3672,6 +3689,7 @@
 .kmuh.org.tw
 .knowledgerush.com
 .knowyourmeme.com
+.kobe-np.co.jp
 .kobo.com
 .kobobooks.com
 .kodingen.com
@@ -3705,6 +3723,7 @@
 .kxsw.life
 .kyofun.com
 .kyohk.net
+.kyoto-np.co.jp
 .kyoyue.com
 .kyzyhello.com
 .kzaobao.com
@@ -3941,6 +3960,7 @@
 .mailchimp.com
 .maildns.xyz
 .mailfence.com
+.mainichi.jp
 .maiplus.com
 .maizhong.org
 .makemymood.com
@@ -4409,7 +4429,9 @@
 .newlandmagazine.com.au
 .newmitbbs.com
 .newnews.ca
+.news.livedoor.com
 .news.nationalgeographic.com
+.news.ntv.co.jp
 .news.omy.sg
 .news.sina.com.tw
 .news.singtao.ca
@@ -4422,9 +4444,11 @@
 .newscn.org
 .newsdetox.ca
 .newsdh.com
+.newsdig.tbs.co.jp
 .newshub.co.nz
 .newsmax.com
 .newspeak.cc
+.newspicks.com
 .newstamago.com
 .newstapa.org
 .newstarnet.com
@@ -4465,6 +4489,7 @@
 .nic.gov
 .nicoseiga.jp
 .nicovideo.jp
+.nifty.com
 .nighost.org
 .nightlife141.com
 .nightswatch.top
@@ -4484,6 +4509,7 @@
 .nintendo.net
 .ninth.biz
 .nirsoft.net
+.nishinippon.co.jp
 .nitter.cc
 .nitter.net
 .niu.moe
@@ -4623,6 +4649,7 @@
 .okayfreedom.com
 .okcoin.com
 .okex.com
+.okinawatimes.co.jp
 .okk.tw
 .oklink.com
 .okpool.me
@@ -4891,6 +4918,7 @@
 .pinterest.ph
 .pinterest.pt
 .pinterest.se
+.pinview.com.tw
 .pioneer-worker.forums-free.com
 .pipii.tv
 .piposay.com
@@ -5006,6 +5034,7 @@
 .presentation.new
 .presentationzen.com
 .president.ir
+.president.jp
 .presidentlee.tw
 .prestige-av.com
 .primevideo.com
@@ -5572,6 +5601,7 @@
 .slides.new
 .slideshare.net
 .slinkset.com
+.slownews.com
 .slutload.com
 .slutmoonbeam.com
 .slyip.com
@@ -5581,6 +5611,7 @@
 .smartdnsproxy.com
 .smarthide.com
 .smartmailcloud.com
+.smartnews.com
 .smchbooks.com
 .smh.com.au
 .smhric.org
@@ -5875,6 +5906,7 @@
 .taiwanncf.org.tw
 .taiwannews.com.tw
 .taiwanonline.cc
+.taiwantimes.com.tw
 .taiwantoday.tw
 .taiwantp.net
 .taiwantt.org.tw
@@ -5903,6 +5935,7 @@
 .taptap.tw
 .tardigrade.io
 .target.com
+.taronews.tw
 .tascn.com.au
 .taup.net
 .taweet.com
@@ -5983,6 +6016,9 @@
 .tgfcer.com
 .tgstat.com
 .thaicn.com
+.thaiexaminer.com
+.thaipbsworld.com
+.thaipublica.org
 .the-sun.com
 .theatlantic.com
 .theatrum-belli.com
@@ -6214,6 +6250,7 @@
 .tokenplus.app
 .tokyo-247.com
 .tokyo-hot.com
+.tokyo-np.co.jp
 .tokyo-porn-tube.com
 .tokyocn.com
 .tomp3.cc
@@ -6473,6 +6510,7 @@
 .twurl.nl
 .twyac.org
 .tx.me
+.txbiz.tv-tokyo.co.jp
 .txmblr.com
 .txxx.com
 .tybio.com.tw
@@ -7058,6 +7096,7 @@
 .www1.biz
 .www2.ohchr.org
 .www2.rocketbbs.com
+.www3.nhk.or.jp
 .wxw.cat
 .wxw.moe
 .wzyboy.im

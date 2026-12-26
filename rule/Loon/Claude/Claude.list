@@ -1,22 +1,22 @@
 # NAME: Claude
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-27 06:46:44
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 27
+# DOMAIN-SUFFIX: 26
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 1
 # IP-CIDR6: 1
 # IP-ASN: 1
 # PROCESS-NAME: 5
-# TOTAL: 45
+# TOTAL: 44
 DOMAIN,anthropic-com.ghost.io
 DOMAIN,anthropic.auth0.com
 DOMAIN,anthropic.com.cdn.cloudflare.net
-DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
 DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,o1158394.ingest.us.sentry.io
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,ant.dev
 DOMAIN-SUFFIX,anthropic.com
@@ -43,7 +43,6 @@ DOMAIN-SUFFIX,modelcontextprotocol.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
-DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sift

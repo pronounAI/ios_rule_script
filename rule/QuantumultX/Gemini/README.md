@@ -8,14 +8,14 @@ Gemini 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:17:39
+最后更新时间：2026-12-27 06:46:44
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 21 |
-| DOMAIN-SUFFIX | 37 |
+| DOMAIN | 30 |
+| DOMAIN-SUFFIX | 32 |
 | PROCESS-NAME | 3 |
-| TOTAL | 61 |
+| TOTAL | 65 |
 
 ## QuantumultX
 

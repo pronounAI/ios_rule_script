@@ -1,12 +1,18 @@
 # NAME: Lan
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 11:06:43
-# DOMAIN-SUFFIX: 125
-# IP-CIDR: 17
-# IP-CIDR6: 12
-# TOTAL: 154
+# UPDATED: 2026-12-27 06:46:44
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 117
+# IP-CIDR: 10
+# IP-CIDR6: 3
+# TOTAL: 134
 no_resolve: true
+domain_set:
+  - instant.arubanetworks.com
+  - router.asus.com
+  - setmeup.arubanetworks.com
+  - www.asusrouter.com
 domain_suffix_set:
   - 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
   - 10.in-addr.arpa
@@ -102,31 +108,23 @@ domain_suffix_set:
   - 99.100.in-addr.arpa
   - a.e.f.ip6.arpa
   - acl4.ssr
-  - asusrouter.com
   - b.e.f.ip6.arpa
   - d.f.ip6.arpa
   - hiwifi.com
   - home.arpa
-  - instant.arubanetworks.com
   - kis.v2.scr.kaspersky-labs.com
   - leike.cc
-  - local.adguard.org
   - localhost
   - localhost.ptlogin2.qq.com
   - localhost.sec.qq.com
-  - localhost.weixin.qq.com
-  - localhost.work.weixin.qq.com
   - miwifi.com
   - my.router
-  - oasisauth.h3c.com
   - p.to
   - peiluyou.com
   - phicomm.me
   - plex.direct
-  - router.asus.com
   - router.ctc
   - routerlogin.com
-  - setmeup.arubanetworks.com
   - tendawifi.com
   - tplinkwifi.net
   - tplogin.cn
@@ -141,26 +139,10 @@ ip_cidr_set:
   - 169.254.0.0/16
   - 17.0.0.0/8
   - 172.16.0.0/12
-  - 192.0.0.0/24
-  - 192.0.2.0/24
   - 192.168.0.0/16
-  - 192.31.196.0/24
-  - 192.52.193.0/24
-  - 192.88.99.0/24
-  - 198.18.0.0/15
-  - 198.51.100.0/24
-  - 203.0.113.0/24
-  - 224.0.0.0/3
+  - 198.18.0.0/16
+  - 224.0.0.0/4
 ip_cidr6_set:
-  - 100::/64
-  - 2001::/23
-  - 2001:db8::/32
-  - 2620:4f:8000::/48
-  - 3fff::/20
-  - 5f00::/16
-  - 64:ff9b:1::/48
-  - 64:ff9b::/96
-  - ::/127
+  - ::1/128
   - fc00::/7
   - fe80::/10
-  - ff00::/8

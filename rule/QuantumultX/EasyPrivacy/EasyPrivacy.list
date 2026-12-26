@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
-# HOST-SUFFIX: 46331
-# TOTAL: 46331
+# UPDATED: 2026-12-27 06:46:44
+# HOST-SUFFIX: 46335
+# TOTAL: 46335
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -7723,7 +7723,6 @@ HOST-SUFFIX,axp.kfor.com,EasyPrivacy
 HOST-SUFFIX,axp.khon2.com,EasyPrivacy
 HOST-SUFFIX,axp.klfy.com,EasyPrivacy
 HOST-SUFFIX,axp.koin.com,EasyPrivacy
-HOST-SUFFIX,axp.kron4.com,EasyPrivacy
 HOST-SUFFIX,axp.krqe.com,EasyPrivacy
 HOST-SUFFIX,axp.ksn.com,EasyPrivacy
 HOST-SUFFIX,axp.ksnt.com,EasyPrivacy
@@ -13586,6 +13585,7 @@ HOST-SUFFIX,emarketing.zulkiepartners.com,EasyPrivacy
 HOST-SUFFIX,emb.soothe.com,EasyPrivacy
 HOST-SUFFIX,embeddedanalytics.com,EasyPrivacy
 HOST-SUFFIX,embedme.top,EasyPrivacy
+HOST-SUFFIX,embedo.cc,EasyPrivacy
 HOST-SUFFIX,embknh.perriconemd.com,EasyPrivacy
 HOST-SUFFIX,embot.takaratomymall.jp,EasyPrivacy
 HOST-SUFFIX,emc.dr-stick.shop,EasyPrivacy
@@ -17876,6 +17876,7 @@ HOST-SUFFIX,inboxtag.com,EasyPrivacy
 HOST-SUFFIX,incapdns.net,EasyPrivacy
 HOST-SUFFIX,incentivesnetwork.net,EasyPrivacy
 HOST-SUFFIX,incisive.actonservice.com,EasyPrivacy
+HOST-SUFFIX,incogni.com,EasyPrivacy
 HOST-SUFFIX,incomaker.com,EasyPrivacy
 HOST-SUFFIX,increasingcustomers-tag.com,EasyPrivacy
 HOST-SUFFIX,incs.get-go.com,EasyPrivacy
@@ -19814,6 +19815,7 @@ HOST-SUFFIX,krgoad.mauboussin.fr,EasyPrivacy
 HOST-SUFFIX,kristechwire.actonservice.com,EasyPrivacy
 HOST-SUFFIX,krm22.actonservice.com,EasyPrivacy
 HOST-SUFFIX,kroger.com,EasyPrivacy
+HOST-SUFFIX,kron4.com,EasyPrivacy
 HOST-SUFFIX,krskux.newhaircaps.com.br,EasyPrivacy
 HOST-SUFFIX,krushmedia.com,EasyPrivacy
 HOST-SUFFIX,krxd.net,EasyPrivacy
@@ -26038,6 +26040,7 @@ HOST-SUFFIX,nasi.etherscan.com,EasyPrivacy
 HOST-SUFFIX,nasscom.epoise.com,EasyPrivacy
 HOST-SUFFIX,nasscomtest.epoise.com,EasyPrivacy
 HOST-SUFFIX,nastydollars.com,EasyPrivacy
+HOST-SUFFIX,nasubi-no-oniwa.com,EasyPrivacy
 HOST-SUFFIX,nasza-klasa.pl,EasyPrivacy
 HOST-SUFFIX,natero.com,EasyPrivacy
 HOST-SUFFIX,nationalaccounts.adp.com,EasyPrivacy
@@ -28054,6 +28057,7 @@ HOST-SUFFIX,pl.volunteeringhb.org.nz,EasyPrivacy
 HOST-SUFFIX,pl.weinshops.online,EasyPrivacy
 HOST-SUFFIX,pla.fwdcdn.com,EasyPrivacy
 HOST-SUFFIX,pla.pearlinsurance.com,EasyPrivacy
+HOST-SUFFIX,pla.uqload.vc,EasyPrivacy
 HOST-SUFFIX,pla.wigglepixel.nl,EasyPrivacy
 HOST-SUFFIX,placemypixel.com,EasyPrivacy
 HOST-SUFFIX,pladform.ru,EasyPrivacy

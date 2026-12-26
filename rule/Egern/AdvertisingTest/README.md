@@ -8,18 +8,18 @@ AdvertisingTest 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-26 07:26:01
+最后更新时间：2026-12-27 06:46:44
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 1897 |
-| DOMAIN-SUFFIX | 342459 |
+| DOMAIN | 1909 |
+| DOMAIN-SUFFIX | 342313 |
 | DOMAIN-KEYWORD | 128 |
 | IP-CIDR | 473 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 344974 |
+| TOTAL | 344840 |
 
 ## Egern
 

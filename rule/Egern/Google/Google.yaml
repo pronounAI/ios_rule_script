@@ -1,16 +1,17 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 733
+# UPDATED: 2026-12-27 06:46:44
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 744
 # DOMAIN-KEYWORD: 8
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 750
+# TOTAL: 762
 no_resolve: true
 domain_set:
+  - antigravity.static.usercontent.goog
   - google-ohttp-relay-safebrowsing.fastly-edge.com
   - voice.telephony.goog
 domain_suffix_set:
@@ -42,6 +43,8 @@ domain_suffix_set:
   - androidify.com
   - androidtv.com
   - angulardart.org
+  - antigravity-unleash.goog
+  - antigravity.google
   - api.ai
   - apigee.com
   - app-ads-services.com
@@ -202,6 +205,7 @@ domain_suffix_set:
   - debug.com
   - debugproject.com
   - deepmind.com
+  - deepmind.google
   - deja.com
   - delivery.dmkt-sp.jp
   - deps.dev
@@ -239,6 +243,7 @@ domain_suffix_set:
   - firebaseapp.com
   - firebaseio.com
   - fitbit.com
+  - flow.google
   - flutter.dev
   - flutterapp.com
   - foofle.com
@@ -252,7 +257,9 @@ domain_suffix_set:
   - g.page
   - gateway.dev
   - gcr.io
+  - gemini.google
   - gemma.ai
+  - generativeai.google
   - gerritcodereview.com
   - get.app
   - get.dev
@@ -581,6 +588,7 @@ domain_suffix_set:
   - itasoftware.com
   - j2objc.org
   - jibemobile.com
+  - jules.google
   - kaggle.com
   - kaggle.io
   - kaggle.net
@@ -589,6 +597,7 @@ domain_suffix_set:
   - keytransparency.com
   - keytransparency.foo
   - keytransparency.org
+  - labs.google
   - lanternal.com
   - like.com
   - m-78.jp
@@ -606,6 +615,8 @@ domain_suffix_set:
   - nichibenren.or.jp
   - nicorette.co.kr
   - nomulus.foo
+  - notebook.google
+  - notebooklm.google
   - oasisfeng.com
   - oauthz.com
   - ok.gle
@@ -614,6 +625,7 @@ domain_suffix_set:
   - onefifteen.net
   - onefifteen.org
   - oneworldmanystories.com
+  - opal.google
   - opensourceinsight.dev
   - opensourceinsights.dev
   - openthread.io

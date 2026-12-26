@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
+# UPDATED: 2026-12-27 06:46:44
 # HOST: 15
-# HOST-SUFFIX: 29433
+# HOST-SUFFIX: 29469
 # HOST-KEYWORD: 43
 # IP-CIDR: 113
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 29654
+# TOTAL: 29690
 HOST,api.together.xyz,Global
 HOST,api.waqi.info,Global
 HOST,aqi.aqicn.org,Global
@@ -1941,6 +1941,7 @@ HOST-SUFFIX,annas-archive.pk,Global
 HOST-SUFFIX,annas-archive.se,Global
 HOST-SUFFIX,annatam.com,Global
 HOST-SUFFIX,annstores.net,Global
+HOST-SUFFIX,anntw.com,Global
 HOST-SUFFIX,annualpelvicexam.com,Global
 HOST-SUFFIX,anobii.com,Global
 HOST-SUFFIX,anon-v.com,Global
@@ -2565,6 +2566,7 @@ HOST-SUFFIX,asianxxxvideos.cc,Global
 HOST-SUFFIX,asiaone.com,Global
 HOST-SUFFIX,asiasociety.org,Global
 HOST-SUFFIX,asiatgp.com,Global
+HOST-SUFFIX,asiatimes.com,Global
 HOST-SUFFIX,asiatoday.us,Global
 HOST-SUFFIX,asjmapihost.cc,Global
 HOST-SUFFIX,ask.com,Global
@@ -4965,6 +4967,7 @@ HOST-SUFFIX,bunbunhk.com,Global
 HOST-SUFFIX,bunny.net,Global
 HOST-SUFFIX,bunnycdn.com,Global
 HOST-SUFFIX,bunnylust.com,Global
+HOST-SUFFIX,bunshun.jp,Global
 HOST-SUFFIX,burningcamel.com,Global
 HOST-SUFFIX,burstly.net,Global
 HOST-SUFFIX,burstlyrewards.com,Global
@@ -5509,6 +5512,7 @@ HOST-SUFFIX,cdnmail.ru,Global
 HOST-SUFFIX,cdnmhws.cc,Global
 HOST-SUFFIX,cdnmhwscc.vip,Global
 HOST-SUFFIX,cdnpure.com,Global
+HOST-SUFFIX,cdns.com.tw,Global
 HOST-SUFFIX,cdnst.net,Global
 HOST-SUFFIX,cdnuc.vip,Global
 HOST-SUFFIX,cdnvideo.ru,Global
@@ -5730,9 +5734,11 @@ HOST-SUFFIX,cherrysave.com,Global
 HOST-SUFFIX,chess.com,Global
 HOST-SUFFIX,chesscomfiles.com,Global
 HOST-SUFFIX,chhongbi.org,Global
+HOST-SUFFIX,chiangraitimes.com,Global
 HOST-SUFFIX,chianxv.buzz,Global
 HOST-SUFFIX,chibabank.co.jp,Global
 HOST-SUFFIX,chibakogyo-bank.co.jp,Global
+HOST-SUFFIX,chibanippo.co.jp,Global
 HOST-SUFFIX,chicagolandbmw.com,Global
 HOST-SUFFIX,chicagoncmtv.com,Global
 HOST-SUFFIX,chicksonblackdicks.com,Global
@@ -5868,6 +5874,7 @@ HOST-SUFFIX,chuangb15.xyz,Global
 HOST-SUFFIX,chubbypornonly.com,Global
 HOST-SUFFIX,chubold.com,Global
 HOST-SUFFIX,chubun.com,Global
+HOST-SUFFIX,chugoku-np.co.jp,Global
 HOST-SUFFIX,chugokubank.co.jp,Global
 HOST-SUFFIX,chuneo.xyz,Global
 HOST-SUFFIX,chunja19.net,Global
@@ -6158,6 +6165,7 @@ HOST-SUFFIX,cnet.co.kr,Global
 HOST-SUFFIX,cnet.com,Global
 HOST-SUFFIX,cnet.de,Global
 HOST-SUFFIX,cnetfrance.fr,Global
+HOST-SUFFIX,cnews.com.tw,Global
 HOST-SUFFIX,cnex.org.cn,Global
 HOST-SUFFIX,cnineu.com,Global
 HOST-SUFFIX,cnivogue.com.au,Global
@@ -7252,6 +7260,7 @@ HOST-SUFFIX,diabrowser.engineering,Global
 HOST-SUFFIX,dialga.com,Global
 HOST-SUFFIX,dialogflow.com,Global
 HOST-SUFFIX,diamantewebcam.com,Global
+HOST-SUFFIX,diamond.jp,Global
 HOST-SUFFIX,diamondgirls.co.uk,Global
 HOST-SUFFIX,diamondgirlstudio.com,Global
 HOST-SUFFIX,dianapost.com,Global
@@ -11030,6 +11039,7 @@ HOST-SUFFIX,globaledu.org,Global
 HOST-SUFFIX,globaljihad.net,Global
 HOST-SUFFIX,globalmediaoutreach.com,Global
 HOST-SUFFIX,globalmuseumoncommunism.org,Global
+HOST-SUFFIX,globalnewstv.com.tw,Global
 HOST-SUFFIX,globalrescue.net,Global
 HOST-SUFFIX,globalriskregulator.com,Global
 HOST-SUFFIX,globalsecurity.org,Global
@@ -11736,6 +11746,7 @@ HOST-SUFFIX,gumroad.com,Global
 HOST-SUFFIX,gumtree.sg,Global
 HOST-SUFFIX,gun-world.net,Global
 HOST-SUFFIX,gunmabank.co.jp,Global
+HOST-SUFFIX,gunosy.com,Global
 HOST-SUFFIX,gunsamerica.com,Global
 HOST-SUFFIX,gunsandammo.com,Global
 HOST-SUFFIX,guo.media,Global
@@ -12465,6 +12476,7 @@ HOST-SUFFIX,hockeyapp.net,Global
 HOST-SUFFIX,hoes.com,Global
 HOST-SUFFIX,hoge.7jp.info,Global
 HOST-SUFFIX,hojemacau.com.mo,Global
+HOST-SUFFIX,hokkaido-np.co.jp,Global
 HOST-SUFFIX,hokkoku.co.jp,Global
 HOST-SUFFIX,hokuetsubank.co.jp,Global
 HOST-SUFFIX,hokutobank.co.jp,Global
@@ -13046,6 +13058,7 @@ HOST-SUFFIX,i-book.com,Global
 HOST-SUFFIX,i-book.net,Global
 HOST-SUFFIX,i-cable.com,Global
 HOST-SUFFIX,i-cablecomm.com,Global
+HOST-SUFFIX,i-meihua.com,Global
 HOST-SUFFIX,i-o-u.info,Global
 HOST-SUFFIX,i-part.com.tw,Global
 HOST-SUFFIX,i-scmp.com,Global
@@ -14327,6 +14340,7 @@ HOST-SUFFIX,izihost.org,Global
 HOST-SUFFIX,izles.net,Global
 HOST-SUFFIX,izlesem.org,Global
 HOST-SUFFIX,izmirautodeskegitimleri.com,Global
+HOST-SUFFIX,j-cast.com,Global
 HOST-SUFFIX,j.mp,Global
 HOST-SUFFIX,j2objc.org,Global
 HOST-SUFFIX,jabcomix.com,Global
@@ -14541,6 +14555,7 @@ HOST-SUFFIX,jayspov.net,Global
 HOST-SUFFIX,jb.gg,Global
 HOST-SUFFIX,jb22.lol,Global
 HOST-SUFFIX,jbe-platform.com,Global
+HOST-SUFFIX,jbpress.ismedia.jp,Global
 HOST-SUFFIX,jbtalks.cc,Global
 HOST-SUFFIX,jbtalks.com,Global
 HOST-SUFFIX,jbtalks.my,Global
@@ -14907,6 +14922,7 @@ HOST-SUFFIX,kamisama-maeda-lab.com,Global
 HOST-SUFFIX,kamkombank.ru,Global
 HOST-SUFFIX,kampalaexclusiveescorts.com,Global
 HOST-SUFFIX,kanald.com.tr,Global
+HOST-SUFFIX,kanaloco.jp,Global
 HOST-SUFFIX,kanav.info,Global
 HOST-SUFFIX,kangye.org,Global
 HOST-SUFFIX,kankan.today,Global
@@ -15167,6 +15183,7 @@ HOST-SUFFIX,knowyourmeme.com,Global
 HOST-SUFFIX,knoxemm.com,Global
 HOST-SUFFIX,koalaporn.com,Global
 HOST-SUFFIX,kobbeatssbydredk.com,Global
+HOST-SUFFIX,kobe-np.co.jp,Global
 HOST-SUFFIX,kobe-pastel.com,Global
 HOST-SUFFIX,kobo.com,Global
 HOST-SUFFIX,kobobooks.com,Global
@@ -15285,6 +15302,7 @@ HOST-SUFFIX,kyodonews.jp,Global
 HOST-SUFFIX,kyodonews.net,Global
 HOST-SUFFIX,kyofun.com,Global
 HOST-SUFFIX,kyohk.net,Global
+HOST-SUFFIX,kyoto-np.co.jp,Global
 HOST-SUFFIX,kyotobank.co.jp,Global
 HOST-SUFFIX,kyoyue.com,Global
 HOST-SUFFIX,kyurem.com,Global
@@ -18228,7 +18246,9 @@ HOST-SUFFIX,newpipe.net,Global
 HOST-SUFFIX,newpppp.com,Global
 HOST-SUFFIX,news.co.uk,Global
 HOST-SUFFIX,news.com.au,Global
+HOST-SUFFIX,news.livedoor.com,Global
 HOST-SUFFIX,news.net.au,Global
+HOST-SUFFIX,news.ntv.co.jp,Global
 HOST-SUFFIX,news1.kr,Global
 HOST-SUFFIX,news100.com.tw,Global
 HOST-SUFFIX,news18.com,Global
@@ -18248,6 +18268,7 @@ HOST-SUFFIX,newscorp.com,Global
 HOST-SUFFIX,newscorpaustralia.com,Global
 HOST-SUFFIX,newsdetox.ca,Global
 HOST-SUFFIX,newsdh.com,Global
+HOST-SUFFIX,newsdig.tbs.co.jp,Global
 HOST-SUFFIX,newsensations.com,Global
 HOST-SUFFIX,newsextv.com,Global
 HOST-SUFFIX,newsexwap.com,Global
@@ -18263,6 +18284,7 @@ HOST-SUFFIX,newsmax.in,Global
 HOST-SUFFIX,newsmaxtv.com,Global
 HOST-SUFFIX,newsnowfox.com,Global
 HOST-SUFFIX,newspeak.cc,Global
+HOST-SUFFIX,newspicks.com,Global
 HOST-SUFFIX,newsprestigenetwork.com.au,Global
 HOST-SUFFIX,newsprinters.co.uk,Global
 HOST-SUFFIX,newssyndication.com,Global
@@ -18394,6 +18416,7 @@ HOST-SUFFIX,nicomanga.jp,Global
 HOST-SUFFIX,niconico.com,Global
 HOST-SUFFIX,nicoseiga.jp,Global
 HOST-SUFFIX,nicovideo.jp,Global
+HOST-SUFFIX,nifty.com,Global
 HOST-SUFFIX,nighost.org,Global
 HOST-SUFFIX,night.livedoor.biz,Global
 HOST-SUFFIX,nightclub.eu,Global
@@ -18615,6 +18638,7 @@ HOST-SUFFIX,niosii.com,Global
 HOST-SUFFIX,niosii.net,Global
 HOST-SUFFIX,nipbank.ru,Global
 HOST-SUFFIX,nirsoft.net,Global
+HOST-SUFFIX,nishinippon.co.jp,Global
 HOST-SUFFIX,nishinipponbank.co.jp,Global
 HOST-SUFFIX,nist.gov,Global
 HOST-SUFFIX,nitter.cc,Global
@@ -19136,6 +19160,7 @@ HOST-SUFFIX,okcdn.ru,Global
 HOST-SUFFIX,okcoin.com,Global
 HOST-SUFFIX,okex.com,Global
 HOST-SUFFIX,okinawabank.co.jp,Global
+HOST-SUFFIX,okinawatimes.co.jp,Global
 HOST-SUFFIX,okiwine.jp,Global
 HOST-SUFFIX,okk.tw,Global
 HOST-SUFFIX,okkisokuho.com,Global
@@ -20156,6 +20181,7 @@ HOST-SUFFIX,pinterest.uk,Global
 HOST-SUFFIX,pinterest.vn,Global
 HOST-SUFFIX,pinterestmail.com,Global
 HOST-SUFFIX,pintool.com,Global
+HOST-SUFFIX,pinview.com.tw,Global
 HOST-SUFFIX,pipii.tv,Global
 HOST-SUFFIX,piposay.com,Global
 HOST-SUFFIX,piraattilahti.org,Global
@@ -20824,6 +20850,7 @@ HOST-SUFFIX,prepsure.com,Global
 HOST-SUFFIX,presentation.new,Global
 HOST-SUFFIX,presentationzen.com,Global
 HOST-SUFFIX,president.ir,Global
+HOST-SUFFIX,president.jp,Global
 HOST-SUFFIX,presidentlee.tw,Global
 HOST-SUFFIX,press.vin,Global
 HOST-SUFFIX,pressria.ru,Global
@@ -23108,6 +23135,7 @@ HOST-SUFFIX,slinginternational.com,Global
 HOST-SUFFIX,slinkset.com,Global
 HOST-SUFFIX,slobodnaevropa.mk,Global
 HOST-SUFFIX,slotbitches.com,Global
+HOST-SUFFIX,slownews.com,Global
 HOST-SUFFIX,slutclit.com,Global
 HOST-SUFFIX,slutdump.com,Global
 HOST-SUFFIX,slutload.com,Global
@@ -23138,6 +23166,7 @@ HOST-SUFFIX,smarthide.com,Global
 HOST-SUFFIX,smartline.com.au,Global
 HOST-SUFFIX,smartmailcloud.com,Global
 HOST-SUFFIX,smartnastran.com,Global
+HOST-SUFFIX,smartnews.com,Global
 HOST-SUFFIX,smartone.com,Global
 HOST-SUFFIX,smartoneholdings.com,Global
 HOST-SUFFIX,smartonerobotics.com,Global
@@ -24238,6 +24267,7 @@ HOST-SUFFIX,taiwanncf.org.tw,Global
 HOST-SUFFIX,taiwannews.com.tw,Global
 HOST-SUFFIX,taiwanonline.cc,Global
 HOST-SUFFIX,taiwansex.tw,Global
+HOST-SUFFIX,taiwantimes.com.tw,Global
 HOST-SUFFIX,taiwantoday.tw,Global
 HOST-SUFFIX,taiwantp.net,Global
 HOST-SUFFIX,taiwantt.org.tw,Global
@@ -24292,6 +24322,7 @@ HOST-SUFFIX,tardigrade.io,Global
 HOST-SUFFIX,target.com,Global
 HOST-SUFFIX,targetimg1.com,Global
 HOST-SUFFIX,tarkov.com,Global
+HOST-SUFFIX,taronews.tw,Global
 HOST-SUFFIX,tascn.com.au,Global
 HOST-SUFFIX,tasexy.com,Global
 HOST-SUFFIX,tasexy.top,Global
@@ -24548,8 +24579,11 @@ HOST-SUFFIX,thai69.com,Global
 HOST-SUFFIX,thaicherry.com,Global
 HOST-SUFFIX,thaichix.com,Global
 HOST-SUFFIX,thaicuties.com,Global
+HOST-SUFFIX,thaiexaminer.com,Global
 HOST-SUFFIX,thaigirls.net,Global
 HOST-SUFFIX,thaigirls100.net,Global
+HOST-SUFFIX,thaipbsworld.com,Global
+HOST-SUFFIX,thaipublica.org,Global
 HOST-SUFFIX,thanksloyalty.com,Global
 HOST-SUFFIX,thawte.com,Global
 HOST-SUFFIX,thawte.de,Global
@@ -25045,6 +25079,7 @@ HOST-SUFFIX,tokenlon.im,Global
 HOST-SUFFIX,tokenplus.app,Global
 HOST-SUFFIX,tokyo-247.com,Global
 HOST-SUFFIX,tokyo-hot.com,Global
+HOST-SUFFIX,tokyo-np.co.jp,Global
 HOST-SUFFIX,tokyo-porn-tube.com,Global
 HOST-SUFFIX,tokyo-sports.co.jp,Global
 HOST-SUFFIX,tokyo-tosho.net,Global
@@ -25641,6 +25676,7 @@ HOST-SUFFIX,twyac.org,Global
 HOST-SUFFIX,tx.me,Global
 HOST-SUFFIX,tx5254.com,Global
 HOST-SUFFIX,tx5ptbp7.com,Global
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,Global
 HOST-SUFFIX,txcloud.net,Global
 HOST-SUFFIX,txdirectv.com,Global
 HOST-SUFFIX,txmblr.com,Global

@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
-# DOMAIN-SUFFIX: 46331
-# TOTAL: 46331
+# UPDATED: 2026-12-27 06:46:44
+# DOMAIN-SUFFIX: 46335
+# TOTAL: 46335
 domain_suffix_set:
   - 0.0.0.0
   - 0.0.0.1
@@ -7724,7 +7724,6 @@ domain_suffix_set:
   - axp.khon2.com
   - axp.klfy.com
   - axp.koin.com
-  - axp.kron4.com
   - axp.krqe.com
   - axp.ksn.com
   - axp.ksnt.com
@@ -13587,6 +13586,7 @@ domain_suffix_set:
   - emb.soothe.com
   - embeddedanalytics.com
   - embedme.top
+  - embedo.cc
   - embknh.perriconemd.com
   - embot.takaratomymall.jp
   - emc.dr-stick.shop
@@ -17877,6 +17877,7 @@ domain_suffix_set:
   - incapdns.net
   - incentivesnetwork.net
   - incisive.actonservice.com
+  - incogni.com
   - incomaker.com
   - increasingcustomers-tag.com
   - incs.get-go.com
@@ -19815,6 +19816,7 @@ domain_suffix_set:
   - kristechwire.actonservice.com
   - krm22.actonservice.com
   - kroger.com
+  - kron4.com
   - krskux.newhaircaps.com.br
   - krushmedia.com
   - krxd.net
@@ -26039,6 +26041,7 @@ domain_suffix_set:
   - nasscom.epoise.com
   - nasscomtest.epoise.com
   - nastydollars.com
+  - nasubi-no-oniwa.com
   - nasza-klasa.pl
   - natero.com
   - nationalaccounts.adp.com
@@ -28055,6 +28058,7 @@ domain_suffix_set:
   - pl.weinshops.online
   - pla.fwdcdn.com
   - pla.pearlinsurance.com
+  - pla.uqload.vc
   - pla.wigglepixel.nl
   - placemypixel.com
   - pladform.ru

@@ -8,19 +8,19 @@ OpenAI 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:17:39
+最后更新时间：2026-12-27 06:46:44
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 8 |
-| DOMAIN-SUFFIX | 30 |
+| DOMAIN | 16 |
+| DOMAIN-SUFFIX | 29 |
 | DOMAIN-KEYWORD | 3 |
 | DOMAIN-REGEX | 1 |
 | IP-CIDR | 3 |
 | IP-CIDR6 | 1 |
 | IP-ASN | 1 |
 | PROCESS-NAME | 7 |
-| TOTAL | 54 |
+| TOTAL | 61 |
 
 ## Loon
 
