@@ -8,18 +8,18 @@ Advertising 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-27 06:46:44
+最后更新时间：2026-12-28 06:52:14
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 3619 |
-| DOMAIN-SUFFIX | 296115 |
+| DOMAIN-SUFFIX | 296525 |
 | DOMAIN-KEYWORD | 122 |
 | IP-CIDR | 450 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 300323 |
+| TOTAL | 300733 |
 
 ## Surge
 
