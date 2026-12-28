@@ -481,7 +481,21 @@ QX_MAP = {
 QX_DROP = ("PROCESS-NAME", "GEOIP", "DOMAIN-REGEX", "DEST-PORT")
 
 
+def is_ip_prefix_keyword(rule_type, value):
+    """True for DOMAIN-KEYWORD values that are IPv4 prefixes like 117.41.224.
+
+    Surge matches those against IP-literal hostnames, but QuantumultX
+    skips host rules for pure-IP requests, so they can never match there.
+    """
+    if rule_type != "DOMAIN-KEYWORD":
+        return False
+    parts = value.rstrip(".").split(".")
+    return (2 <= len(parts) <= 4
+            and all(p.isdigit() and int(p) <= 255 for p in parts))
+
+
 def render_qx(cat, rules, now):
+    rules = {(t, v) for t, v in rules if not is_ip_prefix_keyword(t, v)}
     body = []
     for rule_type, value in sorted_rules(rules):
         if rule_type in QX_DROP:
@@ -825,7 +839,7 @@ def main():
         # (process names, user agents, wildcards) that upstream sources
         # do not carry; keep those from the previous data.
         manual_types = ("PROCESS-NAME", "USER-AGENT", "GEOIP",
-                        "DEST-PORT", "DOMAIN-WILDCARD")
+                        "DEST-PORT", "DOMAIN-WILDCARD", "IP-ASN")
         rules |= {(t, v) for t, v in legacy[cat] if t in manual_types}
         rules = prune(rules)
         old = prune(set(legacy[cat]))

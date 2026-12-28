@@ -1,0 +1,5 @@
+# WeChat hand-kept rules that upstream sources do not carry.
+# IP-ASN 132203 is Tencent's ASN; the original blackmatrix7 WeChat
+# category used it so pure-IP WeChat connections match by ASN, since
+# QuantumultX skips host rules for pure-IP requests.
+IP-ASN,132203

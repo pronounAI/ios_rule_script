@@ -43,4 +43,5 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Surge/We
 - https://raw.githubusercontent.com/NobyDa/Script/master/Surge/WeChat.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wechat.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Wechat.yaml
+- https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/source/rule/WeChat/WeChat.list
 
