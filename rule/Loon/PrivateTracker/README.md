@@ -8,15 +8,15 @@ PrivateTracker 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-27 06:46:44
+最后更新时间：2026-12-28 23:55:27
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 52 |
+| DOMAIN | 50 |
 | DOMAIN-SUFFIX | 119 |
 | DOMAIN-KEYWORD | 3 |
 | IP-CIDR | 2 |
-| TOTAL | 176 |
+| TOTAL | 174 |
 
 ## Loon
 

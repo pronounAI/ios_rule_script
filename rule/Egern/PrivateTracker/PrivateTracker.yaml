@@ -1,12 +1,12 @@
 # NAME: PrivateTracker
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-28 06:52:14
-# DOMAIN: 52
+# UPDATED: 2026-12-28 23:55:27
+# DOMAIN: 50
 # DOMAIN-SUFFIX: 119
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 2
-# TOTAL: 176
+# TOTAL: 174
 no_resolve: true
 domain_set:
   - 004430.xyz
@@ -27,7 +27,6 @@ domain_set:
   - t1.hloli.org
   - torrentsmd.com
   - tr.abiir.top
-  - tr.abir.ga
   - tr.highstar.shop
   - tr.nyacat.pw
   - track3r.site
@@ -35,7 +34,6 @@ domain_set:
   - tracker.7471.top
   - tracker.aburaya.live
   - tracker.augrains.com
-  - tracker.bittor.pw
   - tracker.dler.com
   - tracker.dler.org
   - tracker.edkj.club

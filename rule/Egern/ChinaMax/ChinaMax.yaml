@@ -1,17 +1,17 @@
 # NAME: ChinaMax
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-26 07:26:01
+# UPDATED: 2026-12-28 23:55:27
 # DOMAIN: 395
 # DOMAIN-SUFFIX: 113693
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
-# IP-CIDR: 8302
+# IP-CIDR: 8304
 # IP-CIDR6: 4313
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 132251
+# TOTAL: 132253
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -117547,6 +117547,7 @@ ip_cidr_set:
   - 122.10.247.0/24
   - 122.10.250.0/23
   - 122.10.60.0/23
+  - 122.10.91.0/24
   - 122.102.0.0/20
   - 122.102.64.0/19
   - 122.11.0.0/17
@@ -117875,6 +117876,7 @@ ip_cidr_set:
   - 140.250.0.0/16
   - 140.255.0.0/16
   - 140.75.0.0/16
+  - 141.11.51.0/24
   - 142.70.0.0/16
   - 142.86.0.0/16
   - 143.191.188.0/22

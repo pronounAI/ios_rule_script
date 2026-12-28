@@ -8,7 +8,7 @@ WeChat 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-28 23:55:27
 
 | 类型 | 数量(条) |
 | ---- | ---- |
@@ -17,8 +17,9 @@ WeChat 规则由同步脚本自动生成，数据来自互联网公开的开源�
 | DOMAIN-KEYWORD | 233 |
 | IP-CIDR | 12 |
 | IP-CIDR6 | 66 |
+| IP-ASN | 1 |
 | USER-AGENT | 2 |
-| TOTAL | 343 |
+| TOTAL | 344 |
 
 ## QuantumultX
 
@@ -37,4 +38,5 @@ https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/rule/Quantumu
 - https://raw.githubusercontent.com/NobyDa/Script/master/Surge/WeChat.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wechat.list
 - https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Wechat.yaml
+- https://raw.githubusercontent.com/pronounAI/ios_rule_script/master/source/rule/WeChat/WeChat.list
 
