@@ -8,18 +8,18 @@ Global 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-27 06:46:44
+最后更新时间：2026-12-29 10:23:50
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 15 |
-| DOMAIN-SUFFIX | 29469 |
+| DOMAIN-SUFFIX | 29487 |
 | DOMAIN-KEYWORD | 43 |
 | IP-CIDR | 113 |
 | IP-CIDR6 | 4 |
 | PROCESS-NAME | 1 |
 | USER-AGENT | 46 |
-| TOTAL | 29691 |
+| TOTAL | 29709 |
 
 ## QuantumultX
 

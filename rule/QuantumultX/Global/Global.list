@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-29 10:23:50
 # HOST: 15
-# HOST-SUFFIX: 29469
+# HOST-SUFFIX: 29487
 # HOST-KEYWORD: 43
 # IP-CIDR: 113
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 29690
+# TOTAL: 29708
 HOST,api.together.xyz,Global
 HOST,api.waqi.info,Global
 HOST,aqi.aqicn.org,Global
@@ -1039,6 +1039,7 @@ HOST-SUFFIX,adorevids.com,Global
 HOST-SUFFIX,adpl.org.hk,Global
 HOST-SUFFIX,adporn.cc,Global
 HOST-SUFFIX,adpornu.xyz,Global
+HOST-SUFFIX,ads.yandex,Global
 HOST-SUFFIX,adsadvisor.io,Global
 HOST-SUFFIX,adsense.com,Global
 HOST-SUFFIX,adsensecustomsearchads.com,Global
@@ -1053,6 +1054,7 @@ HOST-SUFFIX,adskengpr.net,Global
 HOST-SUFFIX,adtcc.com,Global
 HOST-SUFFIX,adtidy.net,Global
 HOST-SUFFIX,adtidy.org,Global
+HOST-SUFFIX,adtrafficquality.google,Global
 HOST-SUFFIX,adult-doujin-free-information-bureau.officialblog.jp,Global
 HOST-SUFFIX,adult-h.com,Global
 HOST-SUFFIX,adult-home-videos.com,Global
@@ -23840,6 +23842,7 @@ HOST-SUFFIX,steemitwallet.com,Global
 HOST-SUFFIX,steezylist.com,Global
 HOST-SUFFIX,steganos.com,Global
 HOST-SUFFIX,steganos.net,Global
+HOST-SUFFIX,stel.com,Global
 HOST-SUFFIX,stellasora.global,Global
 HOST-SUFFIX,stellasora.jp,Global
 HOST-SUFFIX,stepchina.com,Global
@@ -26066,6 +26069,7 @@ HOST-SUFFIX,v0.dev,Global
 HOST-SUFFIX,v2.help,Global
 HOST-SUFFIX,v2ex.co,Global
 HOST-SUFFIX,v2ex.com,Global
+HOST-SUFFIX,v2ex.pro,Global
 HOST-SUFFIX,v2fly.org,Global
 HOST-SUFFIX,v2mm.tech,Global
 HOST-SUFFIX,v2ph.com,Global
@@ -28993,11 +28997,16 @@ HOST-SUFFIX,youtube.co.hu,Global
 HOST-SUFFIX,youtube.co.id,Global
 HOST-SUFFIX,youtube.co.il,Global
 HOST-SUFFIX,youtube.co.in,Global
+HOST-SUFFIX,youtube.co.it,Global
 HOST-SUFFIX,youtube.co.jp,Global
 HOST-SUFFIX,youtube.co.ke,Global
 HOST-SUFFIX,youtube.co.kr,Global
 HOST-SUFFIX,youtube.co.ma,Global
+HOST-SUFFIX,youtube.co.me,Global
+HOST-SUFFIX,youtube.co.ni,Global
+HOST-SUFFIX,youtube.co.nl,Global
 HOST-SUFFIX,youtube.co.nz,Global
+HOST-SUFFIX,youtube.co.rs,Global
 HOST-SUFFIX,youtube.co.th,Global
 HOST-SUFFIX,youtube.co.tz,Global
 HOST-SUFFIX,youtube.co.ug,Global
@@ -29015,6 +29024,7 @@ HOST-SUFFIX,youtube.com.bo,Global
 HOST-SUFFIX,youtube.com.br,Global
 HOST-SUFFIX,youtube.com.by,Global
 HOST-SUFFIX,youtube.com.co,Global
+HOST-SUFFIX,youtube.com.cy,Global
 HOST-SUFFIX,youtube.com.do,Global
 HOST-SUFFIX,youtube.com.ec,Global
 HOST-SUFFIX,youtube.com.ee,Global
@@ -29028,6 +29038,7 @@ HOST-SUFFIX,youtube.com.hn,Global
 HOST-SUFFIX,youtube.com.hr,Global
 HOST-SUFFIX,youtube.com.jm,Global
 HOST-SUFFIX,youtube.com.jo,Global
+HOST-SUFFIX,youtube.com.kh,Global
 HOST-SUFFIX,youtube.com.kw,Global
 HOST-SUFFIX,youtube.com.lb,Global
 HOST-SUFFIX,youtube.com.lv,Global
@@ -29060,6 +29071,7 @@ HOST-SUFFIX,youtube.cr,Global
 HOST-SUFFIX,youtube.cz,Global
 HOST-SUFFIX,youtube.de,Global
 HOST-SUFFIX,youtube.dk,Global
+HOST-SUFFIX,youtube.ec,Global
 HOST-SUFFIX,youtube.ee,Global
 HOST-SUFFIX,youtube.es,Global
 HOST-SUFFIX,youtube.fi,Global
@@ -29068,8 +29080,10 @@ HOST-SUFFIX,youtube.ge,Global
 HOST-SUFFIX,youtube.gr,Global
 HOST-SUFFIX,youtube.gt,Global
 HOST-SUFFIX,youtube.hk,Global
+HOST-SUFFIX,youtube.hn,Global
 HOST-SUFFIX,youtube.hr,Global
 HOST-SUFFIX,youtube.hu,Global
+HOST-SUFFIX,youtube.id,Global
 HOST-SUFFIX,youtube.ie,Global
 HOST-SUFFIX,youtube.in,Global
 HOST-SUFFIX,youtube.iq,Global
@@ -29080,6 +29094,7 @@ HOST-SUFFIX,youtube.jp,Global
 HOST-SUFFIX,youtube.kr,Global
 HOST-SUFFIX,youtube.kz,Global
 HOST-SUFFIX,youtube.la,Global
+HOST-SUFFIX,youtube.li,Global
 HOST-SUFFIX,youtube.lk,Global
 HOST-SUFFIX,youtube.lt,Global
 HOST-SUFFIX,youtube.lu,Global
@@ -29121,6 +29136,7 @@ HOST-SUFFIX,youtube.ua,Global
 HOST-SUFFIX,youtube.ug,Global
 HOST-SUFFIX,youtube.uy,Global
 HOST-SUFFIX,youtube.vn,Global
+HOST-SUFFIX,youtubebrandcast.com,Global
 HOST-SUFFIX,youtubecisco.com,Global
 HOST-SUFFIX,youtubecn.com,Global
 HOST-SUFFIX,youtubeeducation.com,Global
@@ -29134,6 +29150,8 @@ HOST-SUFFIX,youtubego.id,Global
 HOST-SUFFIX,youtubego.in,Global
 HOST-SUFFIX,youtubekids.com,Global
 HOST-SUFFIX,youtubemobilesupport.com,Global
+HOST-SUFFIX,youtubemusic.com,Global
+HOST-SUFFIX,youtubetv.com,Global
 HOST-SUFFIX,youversion.com,Global
 HOST-SUFFIX,youversionapi.com,Global
 HOST-SUFFIX,youwin.com,Global

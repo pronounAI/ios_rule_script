@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-29 10:23:50
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29469
+# DOMAIN-SUFFIX: 29487
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 29690
+# TOTAL: 29708
 no_resolve: true
 domain_set:
   - api.together.xyz
@@ -1042,6 +1042,7 @@ domain_suffix_set:
   - adpl.org.hk
   - adporn.cc
   - adpornu.xyz
+  - ads.yandex
   - adsadvisor.io
   - adsense.com
   - adsensecustomsearchads.com
@@ -1056,6 +1057,7 @@ domain_suffix_set:
   - adtcc.com
   - adtidy.net
   - adtidy.org
+  - adtrafficquality.google
   - adult-doujin-free-information-bureau.officialblog.jp
   - adult-h.com
   - adult-home-videos.com
@@ -23843,6 +23845,7 @@ domain_suffix_set:
   - steezylist.com
   - steganos.com
   - steganos.net
+  - stel.com
   - stellasora.global
   - stellasora.jp
   - stepchina.com
@@ -26069,6 +26072,7 @@ domain_suffix_set:
   - v2.help
   - v2ex.co
   - v2ex.com
+  - v2ex.pro
   - v2fly.org
   - v2mm.tech
   - v2ph.com
@@ -28996,11 +29000,16 @@ domain_suffix_set:
   - youtube.co.id
   - youtube.co.il
   - youtube.co.in
+  - youtube.co.it
   - youtube.co.jp
   - youtube.co.ke
   - youtube.co.kr
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.ni
+  - youtube.co.nl
   - youtube.co.nz
+  - youtube.co.rs
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -29018,6 +29027,7 @@ domain_suffix_set:
   - youtube.com.br
   - youtube.com.by
   - youtube.com.co
+  - youtube.com.cy
   - youtube.com.do
   - youtube.com.ec
   - youtube.com.ee
@@ -29031,6 +29041,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -29063,6 +29074,7 @@ domain_suffix_set:
   - youtube.cz
   - youtube.de
   - youtube.dk
+  - youtube.ec
   - youtube.ee
   - youtube.es
   - youtube.fi
@@ -29071,8 +29083,10 @@ domain_suffix_set:
   - youtube.gr
   - youtube.gt
   - youtube.hk
+  - youtube.hn
   - youtube.hr
   - youtube.hu
+  - youtube.id
   - youtube.ie
   - youtube.in
   - youtube.iq
@@ -29083,6 +29097,7 @@ domain_suffix_set:
   - youtube.kr
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -29124,6 +29139,7 @@ domain_suffix_set:
   - youtube.ug
   - youtube.uy
   - youtube.vn
+  - youtubebrandcast.com
   - youtubecisco.com
   - youtubecn.com
   - youtubeeducation.com
@@ -29137,6 +29153,8 @@ domain_suffix_set:
   - youtubego.in
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - youversion.com
   - youversionapi.com
   - youwin.com
