@@ -8,18 +8,18 @@ AdvertisingTest 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-28 23:55:27
+最后更新时间：2026-12-29 08:57:50
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 1905 |
-| DOMAIN-SUFFIX | 345923 |
+| DOMAIN-SUFFIX | 346099 |
 | DOMAIN-KEYWORD | 128 |
 | IP-CIDR | 473 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 348446 |
+| TOTAL | 348622 |
 
 ## QuantumultX
 

@@ -1,9 +1,9 @@
 # NAME: AdGuardSDNSFilter
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-28 23:55:27
-# HOST-SUFFIX: 211165
-# TOTAL: 211165
+# UPDATED: 2026-12-29 08:57:50
+# HOST-SUFFIX: 211341
+# TOTAL: 211341
 HOST-SUFFIX,0.avmarket.rs,AdGuardSDNSFilter
 HOST-SUFFIX,0.myikas.com,AdGuardSDNSFilter
 HOST-SUFFIX,000491b06a.com,AdGuardSDNSFilter
@@ -1859,7 +1859,6 @@ HOST-SUFFIX,3y1r1wu8qqguznl.hy1jf5i4nkymqfnm3tqqg7u.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,3yj762zel0.com,AdGuardSDNSFilter
 HOST-SUFFIX,3ylj411rdn.com,AdGuardSDNSFilter
 HOST-SUFFIX,3yww9ue5ec1iqn3w.edge41.testandtarget.omniture.com,AdGuardSDNSFilter
-HOST-SUFFIX,3zcqpg1nt1q.75myro85izl8nb5uhyl7cf21qlh.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,4.7tg1vx2gobjurl9jpn9yb.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,4.9orrhu9wxt9qv3fie5txy.cyou,AdGuardSDNSFilter
@@ -2381,6 +2380,7 @@ HOST-SUFFIX,5icim50.de,AdGuardSDNSFilter
 HOST-SUFFIX,5ipifco2tf.com,AdGuardSDNSFilter
 HOST-SUFFIX,5ivy3ikkt.com,AdGuardSDNSFilter
 HOST-SUFFIX,5j01ouj0l.com,AdGuardSDNSFilter
+HOST-SUFFIX,5j51to71mclcp3.rest,AdGuardSDNSFilter
 HOST-SUFFIX,5jj6zcxpo.com,AdGuardSDNSFilter
 HOST-SUFFIX,5k1cyldc9.com,AdGuardSDNSFilter
 HOST-SUFFIX,5kflgiu.eg59mvbxykwqqf4i3x.cyou,AdGuardSDNSFilter
@@ -2886,6 +2886,7 @@ HOST-SUFFIX,75bg8nhzf4kngjg.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,75c9773718.com,AdGuardSDNSFilter
 HOST-SUFFIX,75fe.nm3tgtebhqp45hf.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,75g4iplzyv.com,AdGuardSDNSFilter
+HOST-SUFFIX,75myro85izl8nb5uhyl7cf21qlh.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,75wdm82a69.com,AdGuardSDNSFilter
 HOST-SUFFIX,76236osm1.ru,AdGuardSDNSFilter
 HOST-SUFFIX,7625ef40ff.760a131226.com,AdGuardSDNSFilter
@@ -3298,6 +3299,7 @@ HOST-SUFFIX,8lj6g9gz4.com,AdGuardSDNSFilter
 HOST-SUFFIX,8lmggang9.com,AdGuardSDNSFilter
 HOST-SUFFIX,8lrmj4k28nte2v5.rest,AdGuardSDNSFilter
 HOST-SUFFIX,8m96jlrph4z8xgxy1ie.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,8mk7ixmcwmnxbnr5xxuookzgctr.rest,AdGuardSDNSFilter
 HOST-SUFFIX,8mp.2vlg1rg5fjyuycrm674b.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,8mv.jf7y5erhc86g62ozvlbj.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,8n2iu6djx6.com,AdGuardSDNSFilter
@@ -10848,6 +10850,7 @@ HOST-SUFFIX,airmailmalacca.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,airmassdalethsdisbar.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,airoboteth.vip,AdGuardSDNSFilter
 HOST-SUFFIX,airplanecoffee.com,AdGuardSDNSFilter
+HOST-SUFFIX,airplaybotoyan.com,AdGuardSDNSFilter
 HOST-SUFFIX,airplayfallenjoel.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,airport89.com,AdGuardSDNSFilter
 HOST-SUFFIX,airpr.com,AdGuardSDNSFilter
@@ -11040,6 +11043,7 @@ HOST-SUFFIX,akcze.dysoncanada.ca,AdGuardSDNSFilter
 HOST-SUFFIX,akdaoewigjkvx.space,AdGuardSDNSFilter
 HOST-SUFFIX,akdbr.com,AdGuardSDNSFilter
 HOST-SUFFIX,akdpwzesvrlnb.space,AdGuardSDNSFilter
+HOST-SUFFIX,akedhoom.click,AdGuardSDNSFilter
 HOST-SUFFIX,akegb.trinitymeds.com,AdGuardSDNSFilter
 HOST-SUFFIX,akepiroflaunchanguis.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,akercyprid.click,AdGuardSDNSFilter
@@ -11314,6 +11318,7 @@ HOST-SUFFIX,albatross.ohseesoftware.com,AdGuardSDNSFilter
 HOST-SUFFIX,albbwlhyjotcs.website,AdGuardSDNSFilter
 HOST-SUFFIX,albdg.smartassproducts.net,AdGuardSDNSFilter
 HOST-SUFFIX,albertosective.click,AdGuardSDNSFilter
+HOST-SUFFIX,albertunpoise.com,AdGuardSDNSFilter
 HOST-SUFFIX,albinoeuxine.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,albinosungrasp.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,albinovisory.com,AdGuardSDNSFilter
@@ -12057,6 +12062,7 @@ HOST-SUFFIX,amusedlamp.com,AdGuardSDNSFilter
 HOST-SUFFIX,amusedlotus.com,AdGuardSDNSFilter
 HOST-SUFFIX,amusedradish.com,AdGuardSDNSFilter
 HOST-SUFFIX,amusedrock.info,AdGuardSDNSFilter
+HOST-SUFFIX,amusedstone.com,AdGuardSDNSFilter
 HOST-SUFFIX,amuseulteriorpair.com,AdGuardSDNSFilter
 HOST-SUFFIX,amusingbase.com,AdGuardSDNSFilter
 HOST-SUFFIX,amusingbell.com,AdGuardSDNSFilter
@@ -14874,6 +14880,7 @@ HOST-SUFFIX,animositycapitalist.com,AdGuardSDNSFilter
 HOST-SUFFIX,aninter.net,AdGuardSDNSFilter
 HOST-SUFFIX,anionsourdre.com,AdGuardSDNSFilter
 HOST-SUFFIX,anisatetowheespeans.qpon,AdGuardSDNSFilter
+HOST-SUFFIX,anisescharpaistulm.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,anisif.happy-card.jp,AdGuardSDNSFilter
 HOST-SUFFIX,anisilsamiel.com,AdGuardSDNSFilter
 HOST-SUFFIX,anisoltawse.qpon,AdGuardSDNSFilter
@@ -15030,6 +15037,7 @@ HOST-SUFFIX,antelope.hoap.dev,AdGuardSDNSFilter
 HOST-SUFFIX,antelope.journeyofanurse.com,AdGuardSDNSFilter
 HOST-SUFFIX,antelope.targetinternet.com,AdGuardSDNSFilter
 HOST-SUFFIX,antelope.u3a.com.au,AdGuardSDNSFilter
+HOST-SUFFIX,antelopebranch.com,AdGuardSDNSFilter
 HOST-SUFFIX,antelopespice.com,AdGuardSDNSFilter
 HOST-SUFFIX,antevenio.com,AdGuardSDNSFilter
 HOST-SUFFIX,antge.eternallightco.com,AdGuardSDNSFilter
@@ -17719,6 +17727,7 @@ HOST-SUFFIX,arf.fs2.dk,AdGuardSDNSFilter
 HOST-SUFFIX,arffksfrxxwpm.online,AdGuardSDNSFilter
 HOST-SUFFIX,argalalirate.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,argalleve.cyou,AdGuardSDNSFilter
+HOST-SUFFIX,argasidsha.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,argeersattical.click,AdGuardSDNSFilter
 HOST-SUFFIX,argeerskubanka.com,AdGuardSDNSFilter
 HOST-SUFFIX,argilsmarsh.com,AdGuardSDNSFilter
@@ -19015,6 +19024,7 @@ HOST-SUFFIX,auraodin.com,AdGuardSDNSFilter
 HOST-SUFFIX,aurapurify-ss.olladeals.com,AdGuardSDNSFilter
 HOST-SUFFIX,aurasmorisco.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,aurasport.net,AdGuardSDNSFilter
+HOST-SUFFIX,aurasujbfvzsj.site,AdGuardSDNSFilter
 HOST-SUFFIX,aurelia-il.com,AdGuardSDNSFilter
 HOST-SUFFIX,aureliatmeses.com,AdGuardSDNSFilter
 HOST-SUFFIX,aureolahookies.com,AdGuardSDNSFilter
@@ -19127,6 +19137,7 @@ HOST-SUFFIX,auusjuyhulimb.space,AdGuardSDNSFilter
 HOST-SUFFIX,auvcrhzgsjdem.online,AdGuardSDNSFilter
 HOST-SUFFIX,auvsqmezygxso.space,AdGuardSDNSFilter
 HOST-SUFFIX,auvto.venusetfleur.com,AdGuardSDNSFilter
+HOST-SUFFIX,auvyecfsmrpnv.online,AdGuardSDNSFilter
 HOST-SUFFIX,auwdff.dyfashion.ro,AdGuardSDNSFilter
 HOST-SUFFIX,auwfjo.danetti.com,AdGuardSDNSFilter
 HOST-SUFFIX,auwkmubk.www.gazons-synthetiques.net,AdGuardSDNSFilter
@@ -19679,6 +19690,7 @@ HOST-SUFFIX,aymjzv.maybins.com,AdGuardSDNSFilter
 HOST-SUFFIX,aynaenowglesp.online,AdGuardSDNSFilter
 HOST-SUFFIX,ayon.impressofits.com,AdGuardSDNSFilter
 HOST-SUFFIX,ayooaocjysnpg.site,AdGuardSDNSFilter
+HOST-SUFFIX,ayoxvtripduvn.website,AdGuardSDNSFilter
 HOST-SUFFIX,ayparnarzt.com,AdGuardSDNSFilter
 HOST-SUFFIX,aypyhwfzvexlr.website,AdGuardSDNSFilter
 HOST-SUFFIX,ayqkfkajfwjar.website,AdGuardSDNSFilter
@@ -21220,6 +21232,7 @@ HOST-SUFFIX,bedcaseflexohusheen.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,beddingdownbaby.com,AdGuardSDNSFilter
 HOST-SUFFIX,beddingfetched.com,AdGuardSDNSFilter
 HOST-SUFFIX,beddn.gundrymd.com,AdGuardSDNSFilter
+HOST-SUFFIX,bedenbucca.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,bedewerknorhmndjinni.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,bedikahpoleathrive.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,bedimsmandoer.click,AdGuardSDNSFilter
@@ -21267,6 +21280,7 @@ HOST-SUFFIX,beetfeedway.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,beethoven.musicaviva.com.au,AdGuardSDNSFilter
 HOST-SUFFIX,beetle.enlacepermanente.es,AdGuardSDNSFilter
 HOST-SUFFIX,beetleaurora.mobi,AdGuardSDNSFilter
+HOST-SUFFIX,beetleflower.info,AdGuardSDNSFilter
 HOST-SUFFIX,beetlefreelylong.com,AdGuardSDNSFilter
 HOST-SUFFIX,beetlestaircaselobster.com,AdGuardSDNSFilter
 HOST-SUFFIX,beetraf.ru,AdGuardSDNSFilter
@@ -21345,6 +21359,7 @@ HOST-SUFFIX,beknowngluerszymoses.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,bekxamptznio.com,AdGuardSDNSFilter
 HOST-SUFFIX,belabortechousyappers.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,belamicash.com,AdGuardSDNSFilter
+HOST-SUFFIX,belashjubiles.com,AdGuardSDNSFilter
 HOST-SUFFIX,belated-knowledge.pro,AdGuardSDNSFilter
 HOST-SUFFIX,belatedexternal.com,AdGuardSDNSFilter
 HOST-SUFFIX,belavoplay.com,AdGuardSDNSFilter
@@ -21491,6 +21506,7 @@ HOST-SUFFIX,berkpengun.com,AdGuardSDNSFilter
 HOST-SUFFIX,berlipurplin.com,AdGuardSDNSFilter
 HOST-SUFFIX,bermnowy.rest,AdGuardSDNSFilter
 HOST-SUFFIX,berninischulz.anunciojuridico.com.br,AdGuardSDNSFilter
+HOST-SUFFIX,bernunquote.click,AdGuardSDNSFilter
 HOST-SUFFIX,beroll.ru,AdGuardSDNSFilter
 HOST-SUFFIX,berritiber.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,berry.strathberry.com,AdGuardSDNSFilter
@@ -21854,6 +21870,7 @@ HOST-SUFFIX,bgtma.favorites.com,AdGuardSDNSFilter
 HOST-SUFFIX,bgtpzv.vardvaskan.se,AdGuardSDNSFilter
 HOST-SUFFIX,bgtwknxqlpp.com,AdGuardSDNSFilter
 HOST-SUFFIX,bgugeaaizftuv.space,AdGuardSDNSFilter
+HOST-SUFFIX,bguigzphsccee.online,AdGuardSDNSFilter
 HOST-SUFFIX,bguzl.rockstaroriginal.com,AdGuardSDNSFilter
 HOST-SUFFIX,bgverrhitahtfy.com,AdGuardSDNSFilter
 HOST-SUFFIX,bgvytjmmawtpq.website,AdGuardSDNSFilter
@@ -22912,6 +22929,7 @@ HOST-SUFFIX,ble7orbnz.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleachbubble.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleachscarecrow.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleakerspace.rest,AdGuardSDNSFilter
+HOST-SUFFIX,bleakserve.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleatedgeek.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleaterpolys.com,AdGuardSDNSFilter
 HOST-SUFFIX,bleatstringinch.com,AdGuardSDNSFilter
@@ -23629,6 +23647,7 @@ HOST-SUFFIX,bollocksulfas.com,AdGuardSDNSFilter
 HOST-SUFFIX,bollsflorae.com,AdGuardSDNSFilter
 HOST-SUFFIX,bollyocean.com,AdGuardSDNSFilter
 HOST-SUFFIX,boloderolo.sintta.com.br,AdGuardSDNSFilter
+HOST-SUFFIX,bolokines.com,AdGuardSDNSFilter
 HOST-SUFFIX,bolshi.gorecon.com,AdGuardSDNSFilter
 HOST-SUFFIX,bolshoykush.ru,AdGuardSDNSFilter
 HOST-SUFFIX,bolsterate.net,AdGuardSDNSFilter
@@ -23747,6 +23766,7 @@ HOST-SUFFIX,boostlo.xyz,AdGuardSDNSFilter
 HOST-SUFFIX,boostog.net,AdGuardSDNSFilter
 HOST-SUFFIX,boostquery.com,AdGuardSDNSFilter
 HOST-SUFFIX,boothmythevergreen.com,AdGuardSDNSFilter
+HOST-SUFFIX,bootieslap.rest,AdGuardSDNSFilter
 HOST-SUFFIX,bootingunpickedusable.com,AdGuardSDNSFilter
 HOST-SUFFIX,bootstraplugin.com,AdGuardSDNSFilter
 HOST-SUFFIX,boottopyogis.qpon,AdGuardSDNSFilter
@@ -25284,6 +25304,7 @@ HOST-SUFFIX,bws.schoonenberg.nl,AdGuardSDNSFilter
 HOST-SUFFIX,bwsafzyq.mosserawatches.com,AdGuardSDNSFilter
 HOST-SUFFIX,bwspqc.bloomonline.jp,AdGuardSDNSFilter
 HOST-SUFFIX,bwstatistics.sapoapps.vn,AdGuardSDNSFilter
+HOST-SUFFIX,bwtgaezvlmhpf.online,AdGuardSDNSFilter
 HOST-SUFFIX,bwtixtex.com,AdGuardSDNSFilter
 HOST-SUFFIX,bwtsrv.com,AdGuardSDNSFilter
 HOST-SUFFIX,bwtubspjogxsz.space,AdGuardSDNSFilter
@@ -27003,6 +27024,7 @@ HOST-SUFFIX,carambo.la,AdGuardSDNSFilter
 HOST-SUFFIX,carapussq.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,caraunmete.com,AdGuardSDNSFilter
 HOST-SUFFIX,caravanexhale.com,AdGuardSDNSFilter
+HOST-SUFFIX,carawayceyx.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,carbonads.com,AdGuardSDNSFilter
 HOST-SUFFIX,carbonads.net,AdGuardSDNSFilter
 HOST-SUFFIX,carbonatix.com,AdGuardSDNSFilter
@@ -27013,6 +27035,7 @@ HOST-SUFFIX,carcassarnadistrix.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,carceagrowel.com,AdGuardSDNSFilter
 HOST-SUFFIX,carcflma.de,AdGuardSDNSFilter
 HOST-SUFFIX,carcheetah.com,AdGuardSDNSFilter
+HOST-SUFFIX,carconqueror.com,AdGuardSDNSFilter
 HOST-SUFFIX,card-tindung-vp.com,AdGuardSDNSFilter
 HOST-SUFFIX,card-tindung.com,AdGuardSDNSFilter
 HOST-SUFFIX,cardality-ss.checkoutera.com,AdGuardSDNSFilter
@@ -27059,6 +27082,7 @@ HOST-SUFFIX,carefulbasket.mobi,AdGuardSDNSFilter
 HOST-SUFFIX,carefulcoffee.info,AdGuardSDNSFilter
 HOST-SUFFIX,carefulcoffee.org,AdGuardSDNSFilter
 HOST-SUFFIX,carefuldolls.com,AdGuardSDNSFilter
+HOST-SUFFIX,carefulmeadow.mobi,AdGuardSDNSFilter
 HOST-SUFFIX,carefulorchid.com,AdGuardSDNSFilter
 HOST-SUFFIX,carefulpearl.com,AdGuardSDNSFilter
 HOST-SUFFIX,carefultiger.com,AdGuardSDNSFilter
@@ -28747,6 +28771,7 @@ HOST-SUFFIX,chalkdream.com,AdGuardSDNSFilter
 HOST-SUFFIX,chalkoil.com,AdGuardSDNSFilter
 HOST-SUFFIX,chalkstudio.quest,AdGuardSDNSFilter
 HOST-SUFFIX,chalktutor.com,AdGuardSDNSFilter
+HOST-SUFFIX,chalukasated.com,AdGuardSDNSFilter
 HOST-SUFFIX,cham-soc-the-truc-tuyen.com.vn,AdGuardSDNSFilter
 HOST-SUFFIX,chambredeserts.com,AdGuardSDNSFilter
 HOST-SUFFIX,champagne.futurecdn.net,AdGuardSDNSFilter
@@ -29186,6 +29211,7 @@ HOST-SUFFIX,churchillgcp.mywellnessoffer.com,AdGuardSDNSFilter
 HOST-SUFFIX,churchkhela.site,AdGuardSDNSFilter
 HOST-SUFFIX,churchyardlikinglockdown.com,AdGuardSDNSFilter
 HOST-SUFFIX,churllouies.click,AdGuardSDNSFilter
+HOST-SUFFIX,churnedstenion.com,AdGuardSDNSFilter
 HOST-SUFFIX,churro.noteapps.info,AdGuardSDNSFilter
 HOST-SUFFIX,churromisos.com,AdGuardSDNSFilter
 HOST-SUFFIX,chushoushijian.cn,AdGuardSDNSFilter
@@ -33477,6 +33503,7 @@ HOST-SUFFIX,cqmodiigwrolu.site,AdGuardSDNSFilter
 HOST-SUFFIX,cqnehbxviuboz.space,AdGuardSDNSFilter
 HOST-SUFFIX,cqnkz.bestpoolsupplies.com.au,AdGuardSDNSFilter
 HOST-SUFFIX,cqnnp.tginatural.com,AdGuardSDNSFilter
+HOST-SUFFIX,cqodflflwbkqj.website,AdGuardSDNSFilter
 HOST-SUFFIX,cqokn.smarter-reviews.com,AdGuardSDNSFilter
 HOST-SUFFIX,cqoqpcc.icu,AdGuardSDNSFilter
 HOST-SUFFIX,cqpjt.glucachill.com,AdGuardSDNSFilter
@@ -45467,6 +45494,7 @@ HOST-SUFFIX,dexchangegenius.com,AdGuardSDNSFilter
 HOST-SUFFIX,dexchangeinc.com,AdGuardSDNSFilter
 HOST-SUFFIX,dexpredict.com,AdGuardSDNSFilter
 HOST-SUFFIX,dextralravi.cyou,AdGuardSDNSFilter
+HOST-SUFFIX,dextraniddio.com,AdGuardSDNSFilter
 HOST-SUFFIX,dextromaught.com,AdGuardSDNSFilter
 HOST-SUFFIX,dexzik.intfarming.com,AdGuardSDNSFilter
 HOST-SUFFIX,deymalaise.com,AdGuardSDNSFilter
@@ -46782,6 +46810,7 @@ HOST-SUFFIX,dknnlu3s1bnz7.cloudfront.net,AdGuardSDNSFilter
 HOST-SUFFIX,dkno.netpartnering.com,AdGuardSDNSFilter
 HOST-SUFFIX,dkno.on-channel.com,AdGuardSDNSFilter
 HOST-SUFFIX,dkoccyhty.in,AdGuardSDNSFilter
+HOST-SUFFIX,dkofmntshs.click,AdGuardSDNSFilter
 HOST-SUFFIX,dkogasrysffmn.space,AdGuardSDNSFilter
 HOST-SUFFIX,dkomm.westcoastkids.ca,AdGuardSDNSFilter
 HOST-SUFFIX,dkotrack.com,AdGuardSDNSFilter
@@ -47647,6 +47676,7 @@ HOST-SUFFIX,dpovcw.the-body-shop.co.jp,AdGuardSDNSFilter
 HOST-SUFFIX,dppaivsn6f9dy.cloudfront.net,AdGuardSDNSFilter
 HOST-SUFFIX,dppesulohfqre.cloudfront.net,AdGuardSDNSFilter
 HOST-SUFFIX,dpprm.braincare-usa.com,AdGuardSDNSFilter
+HOST-SUFFIX,dpptvbpaernzj.space,AdGuardSDNSFilter
 HOST-SUFFIX,dprgvgcoztsvz.site,AdGuardSDNSFilter
 HOST-SUFFIX,dpropomuvzmal.online,AdGuardSDNSFilter
 HOST-SUFFIX,dprwd.adorama.com,AdGuardSDNSFilter
@@ -49007,6 +49037,7 @@ HOST-SUFFIX,dvboost.sunshinechevy.com,AdGuardSDNSFilter
 HOST-SUFFIX,dvboost.tiptonfordrocks.com,AdGuardSDNSFilter
 HOST-SUFFIX,dvc8653ec6uyk.cloudfront.net,AdGuardSDNSFilter
 HOST-SUFFIX,dvcdya.jaunter.co,AdGuardSDNSFilter
+HOST-SUFFIX,dvclwgpptftpf.website,AdGuardSDNSFilter
 HOST-SUFFIX,dvdata.totalacesso.com,AdGuardSDNSFilter
 HOST-SUFFIX,dvdcmi.lojavivavida.com,AdGuardSDNSFilter
 HOST-SUFFIX,dvdienmayxanh.com,AdGuardSDNSFilter
@@ -49600,6 +49631,7 @@ HOST-SUFFIX,dzuthv.fahrrad-xxl.de,AdGuardSDNSFilter
 HOST-SUFFIX,dzv1ekshu2vbs.cloudfront.net,AdGuardSDNSFilter
 HOST-SUFFIX,dzvhig.novaflor.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,dzvnirqek.com,AdGuardSDNSFilter
+HOST-SUFFIX,dzvoiobwsclgy.space,AdGuardSDNSFilter
 HOST-SUFFIX,dzvwsv.lampade.it,AdGuardSDNSFilter
 HOST-SUFFIX,dzwjy.questoutdoors.com.au,AdGuardSDNSFilter
 HOST-SUFFIX,dzwqfq.alpitour.it,AdGuardSDNSFilter
@@ -50484,6 +50516,7 @@ HOST-SUFFIX,ecm.agravis.de,AdGuardSDNSFilter
 HOST-SUFFIX,ecm.ecurepairebooks.com,AdGuardSDNSFilter
 HOST-SUFFIX,ecma.bdimg.com,AdGuardSDNSFilter
 HOST-SUFFIX,ecmb.bdimg.com,AdGuardSDNSFilter
+HOST-SUFFIX,ecmckeueinovd.space,AdGuardSDNSFilter
 HOST-SUFFIX,ecmcza.phiten-store.com,AdGuardSDNSFilter
 HOST-SUFFIX,ecmdrejarpbyh.online,AdGuardSDNSFilter
 HOST-SUFFIX,ecmlevzhgcdwh.online,AdGuardSDNSFilter
@@ -51376,6 +51409,7 @@ HOST-SUFFIX,eightcontented.com,AdGuardSDNSFilter
 HOST-SUFFIX,eightgreens.com,AdGuardSDNSFilter
 HOST-SUFFIX,eighthlayer.net,AdGuardSDNSFilter
 HOST-SUFFIX,eighthpowerfully.com,AdGuardSDNSFilter
+HOST-SUFFIX,eighthsjalapic.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,eightslaired.click,AdGuardSDNSFilter
 HOST-SUFFIX,eiglvuts.eu.malinandgoetz.com,AdGuardSDNSFilter
 HOST-SUFFIX,eiglvuts.www.malinandgoetz.ca,AdGuardSDNSFilter
@@ -51411,6 +51445,7 @@ HOST-SUFFIX,eipuan.knockaround.com,AdGuardSDNSFilter
 HOST-SUFFIX,eirci.kafene.com,AdGuardSDNSFilter
 HOST-SUFFIX,eirqltkfddttl.website,AdGuardSDNSFilter
 HOST-SUFFIX,eisdog.shape.com,AdGuardSDNSFilter
+HOST-SUFFIX,eisellcittern.com,AdGuardSDNSFilter
 HOST-SUFFIX,eisellgawking.rest,AdGuardSDNSFilter
 HOST-SUFFIX,eisif.greenleafblends.se,AdGuardSDNSFilter
 HOST-SUFFIX,eisys-bcs.jp,AdGuardSDNSFilter
@@ -51623,6 +51658,7 @@ HOST-SUFFIX,eleavers.com,AdGuardSDNSFilter
 HOST-SUFFIX,electclasses.com,AdGuardSDNSFilter
 HOST-SUFFIX,electcocktail.com,AdGuardSDNSFilter
 HOST-SUFFIX,electoutnook.com,AdGuardSDNSFilter
+HOST-SUFFIX,electraguiseslutings.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,electranowel.com,AdGuardSDNSFilter
 HOST-SUFFIX,electricalbicyclelistnonfiction.com,AdGuardSDNSFilter
 HOST-SUFFIX,electrician25.com,AdGuardSDNSFilter
@@ -55024,6 +55060,7 @@ HOST-SUFFIX,exportdialog.com,AdGuardSDNSFilter
 HOST-SUFFIX,exposalmund.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,exposebox.com,AdGuardSDNSFilter
 HOST-SUFFIX,exposeboxwallashops.blob.core.windows.net,AdGuardSDNSFilter
+HOST-SUFFIX,exposedabeliarostrum.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,exposuretigerphilip.com,AdGuardSDNSFilter
 HOST-SUFFIX,expressjustifierlent.com,AdGuardSDNSFilter
 HOST-SUFFIX,expressmoney.cc,AdGuardSDNSFilter
@@ -58165,6 +58202,7 @@ HOST-SUFFIX,fly.caljetelite.com,AdGuardSDNSFilter
 HOST-SUFFIX,fly.pid.edu.pl,AdGuardSDNSFilter
 HOST-SUFFIX,fly.studia-online.pl,AdGuardSDNSFilter
 HOST-SUFFIX,fly0g99vw.com,AdGuardSDNSFilter
+HOST-SUFFIX,flyboatbract.com,AdGuardSDNSFilter
 HOST-SUFFIX,flybolezposxy.space,AdGuardSDNSFilter
 HOST-SUFFIX,flyersquare.com,AdGuardSDNSFilter
 HOST-SUFFIX,flyflightstar.com,AdGuardSDNSFilter
@@ -59221,6 +59259,7 @@ HOST-SUFFIX,fraelaputback.com,AdGuardSDNSFilter
 HOST-SUFFIX,fraenumchaine.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,fraesem.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,fragrance.poshfragrance.shop,AdGuardSDNSFilter
+HOST-SUFFIX,fragrance96.com,AdGuardSDNSFilter
 HOST-SUFFIX,fragranceguardtrim.com,AdGuardSDNSFilter
 HOST-SUFFIX,fragrancenemesisprovolone.com,AdGuardSDNSFilter
 HOST-SUFFIX,fragrantanger.com,AdGuardSDNSFilter
@@ -59420,6 +59459,8 @@ HOST-SUFFIX,fresh.wonkybox.nz,AdGuardSDNSFilter
 HOST-SUFFIX,fresh8.co,AdGuardSDNSFilter
 HOST-SUFFIX,freshalpaca.com,AdGuardSDNSFilter
 HOST-SUFFIX,freshatl.azurewebsites.net,AdGuardSDNSFilter
+HOST-SUFFIX,freshcheese.mobi,AdGuardSDNSFilter
+HOST-SUFFIX,freshcheese.pro,AdGuardSDNSFilter
 HOST-SUFFIX,freshcoffee.info,AdGuardSDNSFilter
 HOST-SUFFIX,freshcoffee.pro,AdGuardSDNSFilter
 HOST-SUFFIX,freshcounter.com,AdGuardSDNSFilter
@@ -59671,6 +59712,7 @@ HOST-SUFFIX,fszvo.kidsfootlocker.com,AdGuardSDNSFilter
 HOST-SUFFIX,ft.freetoursbyfoot.com,AdGuardSDNSFilter
 HOST-SUFFIX,ft114i56v.com,AdGuardSDNSFilter
 HOST-SUFFIX,ftaysn.meinekette.de,AdGuardSDNSFilter
+HOST-SUFFIX,ftbkqfjkfgiki.online,AdGuardSDNSFilter
 HOST-SUFFIX,ftblltrck.com,AdGuardSDNSFilter
 HOST-SUFFIX,ftbpro.com,AdGuardSDNSFilter
 HOST-SUFFIX,ftc.alshechacademy.org,AdGuardSDNSFilter
@@ -59753,6 +59795,7 @@ HOST-SUFFIX,ftyspctyrjenw.space,AdGuardSDNSFilter
 HOST-SUFFIX,ftysya.aboutyou.de,AdGuardSDNSFilter
 HOST-SUFFIX,ftytib.sharebatake.com,AdGuardSDNSFilter
 HOST-SUFFIX,ftzblwbirevog.website,AdGuardSDNSFilter
+HOST-SUFFIX,ftzfvbeopiwoi.site,AdGuardSDNSFilter
 HOST-SUFFIX,ftzgeyzkhae.com,AdGuardSDNSFilter
 HOST-SUFFIX,fu.oc263j1v4i76i9l.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,fu9v9kac4f.com,AdGuardSDNSFilter
@@ -60259,6 +60302,7 @@ HOST-SUFFIX,fypwkoozuozwc.website,AdGuardSDNSFilter
 HOST-SUFFIX,fyqvlsvraskhk.online,AdGuardSDNSFilter
 HOST-SUFFIX,fyrdungbos.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,fyreball.com,AdGuardSDNSFilter
+HOST-SUFFIX,fyrjckkcfayol.website,AdGuardSDNSFilter
 HOST-SUFFIX,fyrkglgzbnwww.online,AdGuardSDNSFilter
 HOST-SUFFIX,fyrsbckgi-c.global.ssl.fastly.net,AdGuardSDNSFilter
 HOST-SUFFIX,fysdch.rezervasyonsitesi.com,AdGuardSDNSFilter
@@ -61087,6 +61131,7 @@ HOST-SUFFIX,gbf77po03m.com,AdGuardSDNSFilter
 HOST-SUFFIX,gbfhww.princesseboutique.com,AdGuardSDNSFilter
 HOST-SUFFIX,gbfkb.ktmroofs.com,AdGuardSDNSFilter
 HOST-SUFFIX,gbfty.gopoly.com,AdGuardSDNSFilter
+HOST-SUFFIX,gbgcxytrsatza.space,AdGuardSDNSFilter
 HOST-SUFFIX,gbgpaffsfayqz.site,AdGuardSDNSFilter
 HOST-SUFFIX,gbgr.hedgy-heckenpflanzen.ch,AdGuardSDNSFilter
 HOST-SUFFIX,gbguqrbokfdlz.space,AdGuardSDNSFilter
@@ -61360,6 +61405,7 @@ HOST-SUFFIX,geecradv.com,AdGuardSDNSFilter
 HOST-SUFFIX,geegad.com,AdGuardSDNSFilter
 HOST-SUFFIX,geekactive.com,AdGuardSDNSFilter
 HOST-SUFFIX,geekbackyard.com,AdGuardSDNSFilter
+HOST-SUFFIX,geekexcess.com,AdGuardSDNSFilter
 HOST-SUFFIX,geenvqqqccffg.online,AdGuardSDNSFilter
 HOST-SUFFIX,geerahyasmak.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,geesfgyf.specialistiparodontite.com,AdGuardSDNSFilter
@@ -62516,6 +62562,7 @@ HOST-SUFFIX,gkbfrss.geekbuying.com,AdGuardSDNSFilter
 HOST-SUFFIX,gkbhuss.geekbuying.com,AdGuardSDNSFilter
 HOST-SUFFIX,gkbusss.geekbuying.com,AdGuardSDNSFilter
 HOST-SUFFIX,gkc5gh8wg7mve6zyp87nxb6p.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,gkcjqhhdgkcee.site,AdGuardSDNSFilter
 HOST-SUFFIX,gkcmok.superx.co.kr,AdGuardSDNSFilter
 HOST-SUFFIX,gkcqyo.aquazzura.com,AdGuardSDNSFilter
 HOST-SUFFIX,gkdfqaetgjufu.site,AdGuardSDNSFilter
@@ -64353,6 +64400,7 @@ HOST-SUFFIX,granatenauset.com,AdGuardSDNSFilter
 HOST-SUFFIX,granbbkzs3.com,AdGuardSDNSFilter
 HOST-SUFFIX,grandband.biz,AdGuardSDNSFilter
 HOST-SUFFIX,grandband.pro,AdGuardSDNSFilter
+HOST-SUFFIX,grandbonsai.com,AdGuardSDNSFilter
 HOST-SUFFIX,grandbook.pro,AdGuardSDNSFilter
 HOST-SUFFIX,grandchildsaint.com,AdGuardSDNSFilter
 HOST-SUFFIX,granddadfindsponderous.com,AdGuardSDNSFilter
@@ -70975,6 +71023,7 @@ HOST-SUFFIX,gunebodigger.rest,AdGuardSDNSFilter
 HOST-SUFFIX,gunfireendorse.com,AdGuardSDNSFilter
 HOST-SUFFIX,gunft.com,AdGuardSDNSFilter
 HOST-SUFFIX,gunglacings.com,AdGuardSDNSFilter
+HOST-SUFFIX,gunhccijppehj.com,AdGuardSDNSFilter
 HOST-SUFFIX,gunitertievinefurrows.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,gunlcheerio.com,AdGuardSDNSFilter
 HOST-SUFFIX,gunont.xyz,AdGuardSDNSFilter
@@ -71247,6 +71296,7 @@ HOST-SUFFIX,gxevbrfdmzkcq.space,AdGuardSDNSFilter
 HOST-SUFFIX,gxezhaet.asiashop.hu,AdGuardSDNSFilter
 HOST-SUFFIX,gxfftsdvmekwu.site,AdGuardSDNSFilter
 HOST-SUFFIX,gxfrctjcgfstn.website,AdGuardSDNSFilter
+HOST-SUFFIX,gxfyffrfe23uz2iunu.rest,AdGuardSDNSFilter
 HOST-SUFFIX,gxfymazebhlln.site,AdGuardSDNSFilter
 HOST-SUFFIX,gxgyon.cereshome.co.kr,AdGuardSDNSFilter
 HOST-SUFFIX,gxiqwq.aptitus.com,AdGuardSDNSFilter
@@ -71636,6 +71686,7 @@ HOST-SUFFIX,hakbgofalvjbs.space,AdGuardSDNSFilter
 HOST-SUFFIX,hakdowress.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,hakeemjobarbe.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,hakgwoliuzcmq.site,AdGuardSDNSFilter
+HOST-SUFFIX,hakimbabi.com,AdGuardSDNSFilter
 HOST-SUFFIX,hakluqornnp.in,AdGuardSDNSFilter
 HOST-SUFFIX,haktrs.nationalpen.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,hakurei.cdnbo.org,AdGuardSDNSFilter
@@ -72910,6 +72961,7 @@ HOST-SUFFIX,hgtnv.bvnk.com,AdGuardSDNSFilter
 HOST-SUFFIX,hgtpidptdpxmo.space,AdGuardSDNSFilter
 HOST-SUFFIX,hgtvp.laithwaites.com,AdGuardSDNSFilter
 HOST-SUFFIX,hguxiazuttoqz.site,AdGuardSDNSFilter
+HOST-SUFFIX,hguzhsdbrcspq.website,AdGuardSDNSFilter
 HOST-SUFFIX,hgvfzp.sportbazar.pl,AdGuardSDNSFilter
 HOST-SUFFIX,hgvigqjolbnnt.store,AdGuardSDNSFilter
 HOST-SUFFIX,hgws.cvketelprobleem.nl,AdGuardSDNSFilter
@@ -73006,6 +73058,7 @@ HOST-SUFFIX,hhyasfwivol.in,AdGuardSDNSFilter
 HOST-SUFFIX,hhzkzyskjyqja.online,AdGuardSDNSFilter
 HOST-SUFFIX,hhznb.habrokathletics.com,AdGuardSDNSFilter
 HOST-SUFFIX,hhztfzqnmduga.space,AdGuardSDNSFilter
+HOST-SUFFIX,hhzvgrexqbzhry.com,AdGuardSDNSFilter
 HOST-SUFFIX,hi-go.shop,AdGuardSDNSFilter
 HOST-SUFFIX,hi.b8yvq45cv8x9oho9czqe51u6kv3q.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,hi.baudot.io,AdGuardSDNSFilter
@@ -73705,6 +73758,7 @@ HOST-SUFFIX,hodrefers.com,AdGuardSDNSFilter
 HOST-SUFFIX,hoebchzyhnrqy.space,AdGuardSDNSFilter
 HOST-SUFFIX,hoeinstitutionbye.com,AdGuardSDNSFilter
 HOST-SUFFIX,hoeishbniy.icu,AdGuardSDNSFilter
+HOST-SUFFIX,hoeishbniy.top,AdGuardSDNSFilter
 HOST-SUFFIX,hoelikeissuers.rest,AdGuardSDNSFilter
 HOST-SUFFIX,hoerenjs.b-cdn.net,AdGuardSDNSFilter
 HOST-SUFFIX,hoeshinkc.com,AdGuardSDNSFilter
@@ -73896,6 +73950,7 @@ HOST-SUFFIX,hopcleftirradiate.com,AdGuardSDNSFilter
 HOST-SUFFIX,hopdream.com,AdGuardSDNSFilter
 HOST-SUFFIX,hopghpfa.com,AdGuardSDNSFilter
 HOST-SUFFIX,hopgp.com,AdGuardSDNSFilter
+HOST-SUFFIX,hopjfhksltzyh.site,AdGuardSDNSFilter
 HOST-SUFFIX,hoppedscruffyswing.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,hoppingutopias.com,AdGuardSDNSFilter
 HOST-SUFFIX,hoppledcpus.com,AdGuardSDNSFilter
@@ -74498,6 +74553,7 @@ HOST-SUFFIX,htneakzcupxkt.space,AdGuardSDNSFilter
 HOST-SUFFIX,htnibirsppwyx.online,AdGuardSDNSFilter
 HOST-SUFFIX,htogibvazka.in,AdGuardSDNSFilter
 HOST-SUFFIX,htpgfceptxrel.online,AdGuardSDNSFilter
+HOST-SUFFIX,htphhoyfjjupe.site,AdGuardSDNSFilter
 HOST-SUFFIX,htplayground.com,AdGuardSDNSFilter
 HOST-SUFFIX,htpubmceczzdl.space,AdGuardSDNSFilter
 HOST-SUFFIX,htqfxh.vuch.cz,AdGuardSDNSFilter
@@ -75175,6 +75231,7 @@ HOST-SUFFIX,hz.shouyoutv.com,AdGuardSDNSFilter
 HOST-SUFFIX,hz5pbhctkjgnvhm.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,hzaiz.blissworld.com,AdGuardSDNSFilter
 HOST-SUFFIX,hzbvu.fewmoda.com,AdGuardSDNSFilter
+HOST-SUFFIX,hzcexkvwglffa.space,AdGuardSDNSFilter
 HOST-SUFFIX,hzcizi.estyle.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,hzcjelplyiidts.com,AdGuardSDNSFilter
 HOST-SUFFIX,hzckfr472tn.bk4q9cfvzummpuqk1x7q9yn.cyou,AdGuardSDNSFilter
@@ -75430,6 +75487,7 @@ HOST-SUFFIX,iarwhrkocyeku.site,AdGuardSDNSFilter
 HOST-SUFFIX,iarxfhusvjjfn.online,AdGuardSDNSFilter
 HOST-SUFFIX,iasbetaffiliates.com,AdGuardSDNSFilter
 HOST-SUFFIX,iasparing.cyou,AdGuardSDNSFilter
+HOST-SUFFIX,iasrxfmga.click,AdGuardSDNSFilter
 HOST-SUFFIX,iastrology.net,AdGuardSDNSFilter
 HOST-SUFFIX,iasveslyhtcir.site,AdGuardSDNSFilter
 HOST-SUFFIX,iatnhdrzpqrwv.online,AdGuardSDNSFilter
@@ -76313,6 +76371,7 @@ HOST-SUFFIX,iklwdj.modaferraro.com.tr,AdGuardSDNSFilter
 HOST-SUFFIX,ikmkwdeciaszs.website,AdGuardSDNSFilter
 HOST-SUFFIX,ikmykotdc.com,AdGuardSDNSFilter
 HOST-SUFFIX,ikneio.aquantindia.com,AdGuardSDNSFilter
+HOST-SUFFIX,ikoblhvqgimsk.online,AdGuardSDNSFilter
 HOST-SUFFIX,ikppwwzhuputo.website,AdGuardSDNSFilter
 HOST-SUFFIX,ikpslwlu.viralspot.ai,AdGuardSDNSFilter
 HOST-SUFFIX,ikquaycaaygib.space,AdGuardSDNSFilter
@@ -76372,6 +76431,7 @@ HOST-SUFFIX,iljapb.urhairfr.com,AdGuardSDNSFilter
 HOST-SUFFIX,iljcnkfiowzqw.site,AdGuardSDNSFilter
 HOST-SUFFIX,iljdyu.orteka.ru,AdGuardSDNSFilter
 HOST-SUFFIX,iljfnr.vhmall.net,AdGuardSDNSFilter
+HOST-SUFFIX,iljivfltjnlmn.site,AdGuardSDNSFilter
 HOST-SUFFIX,iljmp.com,AdGuardSDNSFilter
 HOST-SUFFIX,iljsqkmk.dalgas.com,AdGuardSDNSFilter
 HOST-SUFFIX,iljxpapuowifx.online,AdGuardSDNSFilter
@@ -81420,6 +81480,7 @@ HOST-SUFFIX,jibstayicefishberne.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,jibwelcnme.com,AdGuardSDNSFilter
 HOST-SUFFIX,jibxceatwdcbr.online,AdGuardSDNSFilter
 HOST-SUFFIX,jibyrm.jeep-official.it,AdGuardSDNSFilter
+HOST-SUFFIX,jicabpbtzqezh.online,AdGuardSDNSFilter
 HOST-SUFFIX,jicamasmiscrop.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,jiciqm.antalyahomes.com,AdGuardSDNSFilter
 HOST-SUFFIX,jicypigra.com,AdGuardSDNSFilter
@@ -81895,6 +81956,7 @@ HOST-SUFFIX,jogca.nautica.com,AdGuardSDNSFilter
 HOST-SUFFIX,jogkvi.majisports.com,AdGuardSDNSFilter
 HOST-SUFFIX,jogylc.primalkitchen.com,AdGuardSDNSFilter
 HOST-SUFFIX,johannes.voith.com,AdGuardSDNSFilter
+HOST-SUFFIX,johannkoskaramu.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,johdmaiovefmu.online,AdGuardSDNSFilter
 HOST-SUFFIX,johduqncmymvy.website,AdGuardSDNSFilter
 HOST-SUFFIX,johfzlcuzlzve.site,AdGuardSDNSFilter
@@ -82164,6 +82226,7 @@ HOST-SUFFIX,jpusbppvgksvv.website,AdGuardSDNSFilter
 HOST-SUFFIX,jpush.cn,AdGuardSDNSFilter
 HOST-SUFFIX,jpush.io,AdGuardSDNSFilter
 HOST-SUFFIX,jpuwjffpkbcjk.online,AdGuardSDNSFilter
+HOST-SUFFIX,jpvfjokggmrhv.space,AdGuardSDNSFilter
 HOST-SUFFIX,jpvijgojgkgyk.online,AdGuardSDNSFilter
 HOST-SUFFIX,jpvudgcumfgff.website,AdGuardSDNSFilter
 HOST-SUFFIX,jpwasxhgyrzjy.online,AdGuardSDNSFilter
@@ -82281,6 +82344,7 @@ HOST-SUFFIX,jraqvedgjkznw.space,AdGuardSDNSFilter
 HOST-SUFFIX,jraum.highereducation.shop,AdGuardSDNSFilter
 HOST-SUFFIX,jrcmlyfezriii.online,AdGuardSDNSFilter
 HOST-SUFFIX,jrconttxvpmsz.com,AdGuardSDNSFilter
+HOST-SUFFIX,jrcrdxpgaoqqq.space,AdGuardSDNSFilter
 HOST-SUFFIX,jrdxhaom.nveda.in,AdGuardSDNSFilter
 HOST-SUFFIX,jreiep.flamingoslife.com,AdGuardSDNSFilter
 HOST-SUFFIX,jreomcxavh.in,AdGuardSDNSFilter
@@ -82892,6 +82956,7 @@ HOST-SUFFIX,jwegptdhydbhd.space,AdGuardSDNSFilter
 HOST-SUFFIX,jweqai.amen.fr,AdGuardSDNSFilter
 HOST-SUFFIX,jwestzlioaqo.com,AdGuardSDNSFilter
 HOST-SUFFIX,jwfaregtarvql.space,AdGuardSDNSFilter
+HOST-SUFFIX,jwgcxv44ne5mcmw.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,jwgvnw.haus-life.com,AdGuardSDNSFilter
 HOST-SUFFIX,jwhlsi.jsdang.com,AdGuardSDNSFilter
 HOST-SUFFIX,jwjmtm2im.rw5retqfgb18c3.cyou,AdGuardSDNSFilter
@@ -83321,6 +83386,7 @@ HOST-SUFFIX,kalganscope.com,AdGuardSDNSFilter
 HOST-SUFFIX,kalisseries.com,AdGuardSDNSFilter
 HOST-SUFFIX,kalitereklam.com,AdGuardSDNSFilter
 HOST-SUFFIX,kallegereland.rest,AdGuardSDNSFilter
+HOST-SUFFIX,kallimawashup.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,kalooga.com,AdGuardSDNSFilter
 HOST-SUFFIX,kalsnyivgripw.site,AdGuardSDNSFilter
 HOST-SUFFIX,kalstats.kaltura.com,AdGuardSDNSFilter
@@ -84815,6 +84881,7 @@ HOST-SUFFIX,knfssst.knifestock.sk,AdGuardSDNSFilter
 HOST-SUFFIX,knga.kekanaturals.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,kngkxk.around101.com,AdGuardSDNSFilter
 HOST-SUFFIX,kngnfobo.wyldaway.de,AdGuardSDNSFilter
+HOST-SUFFIX,knguhcokhxpum.space,AdGuardSDNSFilter
 HOST-SUFFIX,knhccb.revivalanimal.com,AdGuardSDNSFilter
 HOST-SUFFIX,knhtqq.tpmn.kr,AdGuardSDNSFilter
 HOST-SUFFIX,knibdwdnrpupa.site,AdGuardSDNSFilter
@@ -85354,6 +85421,7 @@ HOST-SUFFIX,ksezswovesyyb.online,AdGuardSDNSFilter
 HOST-SUFFIX,ksgpdp.shopagh.com,AdGuardSDNSFilter
 HOST-SUFFIX,kshprzqhpkesu.website,AdGuardSDNSFilter
 HOST-SUFFIX,kshtn.red-equipment.com.au,AdGuardSDNSFilter
+HOST-SUFFIX,ksibrfblkasqv.website,AdGuardSDNSFilter
 HOST-SUFFIX,ksiolvcitumph.space,AdGuardSDNSFilter
 HOST-SUFFIX,ksjjog.xspo.de,AdGuardSDNSFilter
 HOST-SUFFIX,kskbpvqhwamtu.site,AdGuardSDNSFilter
@@ -85529,6 +85597,7 @@ HOST-SUFFIX,kugqwiarq.in,AdGuardSDNSFilter
 HOST-SUFFIX,kuheju.com,AdGuardSDNSFilter
 HOST-SUFFIX,kuichuamultani.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,kuifc.altrx.com,AdGuardSDNSFilter
+HOST-SUFFIX,kuiqdqccxmguv.website,AdGuardSDNSFilter
 HOST-SUFFIX,kuitcqem.attriato.com,AdGuardSDNSFilter
 HOST-SUFFIX,kujaflzus.in,AdGuardSDNSFilter
 HOST-SUFFIX,kujhfycpovlsj.space,AdGuardSDNSFilter
@@ -86055,6 +86124,7 @@ HOST-SUFFIX,l7bcsnwc7nzr3uo.icu,AdGuardSDNSFilter
 HOST-SUFFIX,l7n5uc7at.com,AdGuardSDNSFilter
 HOST-SUFFIX,l7vbcj59r8ztxe.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,l7xk21bftn2imgt.rest,AdGuardSDNSFilter
+HOST-SUFFIX,l83ag8vxw.com,AdGuardSDNSFilter
 HOST-SUFFIX,l855he4291rkrngfp63ul.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,l8opsdgim.com,AdGuardSDNSFilter
 HOST-SUFFIX,l8rbwdji18.com,AdGuardSDNSFilter
@@ -86419,6 +86489,7 @@ HOST-SUFFIX,larnox.info,AdGuardSDNSFilter
 HOST-SUFFIX,larohfop.in,AdGuardSDNSFilter
 HOST-SUFFIX,larp.larplay.com,AdGuardSDNSFilter
 HOST-SUFFIX,larpollicwilli.club,AdGuardSDNSFilter
+HOST-SUFFIX,laruscatsups.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,laruv.jlobeauty.com,AdGuardSDNSFilter
 HOST-SUFFIX,larvapeasstretched.com,AdGuardSDNSFilter
 HOST-SUFFIX,las.lasemo.be,AdGuardSDNSFilter
@@ -86684,6 +86755,8 @@ HOST-SUFFIX,lbqbwe.wigsis.com,AdGuardSDNSFilter
 HOST-SUFFIX,lbqoewlxbeydk.site,AdGuardSDNSFilter
 HOST-SUFFIX,lbr3rnhge.com,AdGuardSDNSFilter
 HOST-SUFFIX,lbrlp.mojosportswearcompany.com,AdGuardSDNSFilter
+HOST-SUFFIX,lbrmdbmwglyon.site,AdGuardSDNSFilter
+HOST-SUFFIX,lbrqpgwtxwwbu.space,AdGuardSDNSFilter
 HOST-SUFFIX,lbrsg.freepeople.com,AdGuardSDNSFilter
 HOST-SUFFIX,lbsdj.tatebytm.com,AdGuardSDNSFilter
 HOST-SUFFIX,lbsfcygxcjhok.online,AdGuardSDNSFilter
@@ -86947,6 +87020,7 @@ HOST-SUFFIX,leadimmensely.com,AdGuardSDNSFilter
 HOST-SUFFIX,leadin.com,AdGuardSDNSFilter
 HOST-SUFFIX,leadinfo.net,AdGuardSDNSFilter
 HOST-SUFFIX,leading-back.com,AdGuardSDNSFilter
+HOST-SUFFIX,leading-permit.com,AdGuardSDNSFilter
 HOST-SUFFIX,leadintelligence.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,leadium.com,AdGuardSDNSFilter
 HOST-SUFFIX,leadlab.click,AdGuardSDNSFilter
@@ -87102,6 +87176,7 @@ HOST-SUFFIX,leektiylpi.com,AdGuardSDNSFilter
 HOST-SUFFIX,leekycicalas.com,AdGuardSDNSFilter
 HOST-SUFFIX,leerailmen.com,AdGuardSDNSFilter
 HOST-SUFFIX,leeriergrf.com,AdGuardSDNSFilter
+HOST-SUFFIX,leerysabutan.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,leesealish.rest,AdGuardSDNSFilter
 HOST-SUFFIX,leet61t2.hprvwf66vvr5kbc7ztgf17kelvc.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,leetlinkage.com,AdGuardSDNSFilter
@@ -87576,6 +87651,7 @@ HOST-SUFFIX,lht8yhbbl.com,AdGuardSDNSFilter
 HOST-SUFFIX,lhtgm.cymbiotika.ca,AdGuardSDNSFilter
 HOST-SUFFIX,lhuckewm.tacoshop.it,AdGuardSDNSFilter
 HOST-SUFFIX,lhujcmbpyvbdc.site,AdGuardSDNSFilter
+HOST-SUFFIX,lhumgrmirjcrg.online,AdGuardSDNSFilter
 HOST-SUFFIX,lhvavsdsnhxgz.website,AdGuardSDNSFilter
 HOST-SUFFIX,lhvptjkotfnkm.website,AdGuardSDNSFilter
 HOST-SUFFIX,lhvzh.vvsjewelry.com,AdGuardSDNSFilter
@@ -88191,6 +88267,7 @@ HOST-SUFFIX,liveviewer.ez.no,AdGuardSDNSFilter
 HOST-SUFFIX,livewebstats.dk,AdGuardSDNSFilter
 HOST-SUFFIX,livexxx.me,AdGuardSDNSFilter
 HOST-SUFFIX,livezombymil.com,AdGuardSDNSFilter
+HOST-SUFFIX,livigaenutumc.website,AdGuardSDNSFilter
 HOST-SUFFIX,living.chartwell.com,AdGuardSDNSFilter
 HOST-SUFFIX,livingoff.com,AdGuardSDNSFilter
 HOST-SUFFIX,livingskantars.click,AdGuardSDNSFilter
@@ -97554,6 +97631,7 @@ HOST-SUFFIX,lwashh.hessischer-jobanzeiger.de,AdGuardSDNSFilter
 HOST-SUFFIX,lwdipkupxshsz.online,AdGuardSDNSFilter
 HOST-SUFFIX,lwdkfp.dreamcloudsleep.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,lwdla7fjns.com,AdGuardSDNSFilter
+HOST-SUFFIX,lwewkwwyghqcj.website,AdGuardSDNSFilter
 HOST-SUFFIX,lwf.lendwysefinancial.com,AdGuardSDNSFilter
 HOST-SUFFIX,lwfdlv.icu,AdGuardSDNSFilter
 HOST-SUFFIX,lwfnfwgbkgryv.site,AdGuardSDNSFilter
@@ -97578,6 +97656,7 @@ HOST-SUFFIX,lwnmgacf.bump-enabling-research.org,AdGuardSDNSFilter
 HOST-SUFFIX,lwnpj.youngla.com,AdGuardSDNSFilter
 HOST-SUFFIX,lwoffilapu.com,AdGuardSDNSFilter
 HOST-SUFFIX,lwonclbench.com,AdGuardSDNSFilter
+HOST-SUFFIX,lwoxhsmcfknev.online,AdGuardSDNSFilter
 HOST-SUFFIX,lwoxtlpudauka.site,AdGuardSDNSFilter
 HOST-SUFFIX,lwozzk.legacy.com,AdGuardSDNSFilter
 HOST-SUFFIX,lwpyptqrdgxdr.space,AdGuardSDNSFilter
@@ -100549,6 +100628,7 @@ HOST-SUFFIX,mastertag.q-sis.de,AdGuardSDNSFilter
 HOST-SUFFIX,mastertarget.ru,AdGuardSDNSFilter
 HOST-SUFFIX,masterwanker.com,AdGuardSDNSFilter
 HOST-SUFFIX,mastharkens.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,masticfbi.com,AdGuardSDNSFilter
 HOST-SUFFIX,mastinstungmoreal.com,AdGuardSDNSFilter
 HOST-SUFFIX,mastleven.com,AdGuardSDNSFilter
 HOST-SUFFIX,mastodon.internalnewsletters.co,AdGuardSDNSFilter
@@ -102962,6 +103042,7 @@ HOST-SUFFIX,mazerscuraceuprun.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,mazguqfimdwa.in,AdGuardSDNSFilter
 HOST-SUFFIX,mazilk.pacificpeche.com,AdGuardSDNSFilter
 HOST-SUFFIX,maznsshrpkind.space,AdGuardSDNSFilter
+HOST-SUFFIX,maztvaxrelwbo.website,AdGuardSDNSFilter
 HOST-SUFFIX,mazu.sec.miui.com,AdGuardSDNSFilter
 HOST-SUFFIX,mb-edge.marmerbutik.com,AdGuardSDNSFilter
 HOST-SUFFIX,mb-npltfpro.com,AdGuardSDNSFilter
@@ -103005,6 +103086,7 @@ HOST-SUFFIX,mbdkb.com,AdGuardSDNSFilter
 HOST-SUFFIX,mbeiax.lojarafarillo.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,mbelia.underarmour.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,mbeoxt.perfumesclub.pt,AdGuardSDNSFilter
+HOST-SUFFIX,mbfhnidwvllysy.com,AdGuardSDNSFilter
 HOST-SUFFIX,mbfic-plus.com,AdGuardSDNSFilter
 HOST-SUFFIX,mbfkd.patricianashdesigns.com,AdGuardSDNSFilter
 HOST-SUFFIX,mbfn-fic.com,AdGuardSDNSFilter
@@ -103469,6 +103551,7 @@ HOST-SUFFIX,meander29.top,AdGuardSDNSFilter
 HOST-SUFFIX,meander32.com,AdGuardSDNSFilter
 HOST-SUFFIX,meaninglessaptly.com,AdGuardSDNSFilter
 HOST-SUFFIX,meanlytics.com,AdGuardSDNSFilter
+HOST-SUFFIX,meansfrisklespeels.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,meantimenourishclothes.com,AdGuardSDNSFilter
 HOST-SUFFIX,meanwhilecalculateconsistent.com,AdGuardSDNSFilter
 HOST-SUFFIX,meanwhilelest.com,AdGuardSDNSFilter
@@ -107843,6 +107926,7 @@ HOST-SUFFIX,metricsjs.link,AdGuardSDNSFilter
 HOST-SUFFIX,metricskey.com,AdGuardSDNSFilter
 HOST-SUFFIX,metricslinks.com,AdGuardSDNSFilter
 HOST-SUFFIX,metricsnadtc.haworth.com,AdGuardSDNSFilter
+HOST-SUFFIX,metricsoboles.com,AdGuardSDNSFilter
 HOST-SUFFIX,metricss.bibliotheek.nl,AdGuardSDNSFilter
 HOST-SUFFIX,metricssecure.empiretoday.com,AdGuardSDNSFilter
 HOST-SUFFIX,metricssecure.luna.com,AdGuardSDNSFilter
@@ -107967,6 +108051,7 @@ HOST-SUFFIX,mftkh.trustcache.com,AdGuardSDNSFilter
 HOST-SUFFIX,mftnsjsenkwau.online,AdGuardSDNSFilter
 HOST-SUFFIX,mfttqgbrerczx.site,AdGuardSDNSFilter
 HOST-SUFFIX,mfualzfripfhl.website,AdGuardSDNSFilter
+HOST-SUFFIX,mfuazkgtirid.de,AdGuardSDNSFilter
 HOST-SUFFIX,mfuqmubyjlktg.space,AdGuardSDNSFilter
 HOST-SUFFIX,mfvskuommxwep.online,AdGuardSDNSFilter
 HOST-SUFFIX,mfwmud.winelivery.com,AdGuardSDNSFilter
@@ -108501,6 +108586,7 @@ HOST-SUFFIX,misoaphides.com,AdGuardSDNSFilter
 HOST-SUFFIX,misovxorsrti.in,AdGuardSDNSFilter
 HOST-SUFFIX,mispagejaraguasaple.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,missaffiliate.com,AdGuardSDNSFilter
+HOST-SUFFIX,missaidbangala.com,AdGuardSDNSFilter
 HOST-SUFFIX,missaidshielsculebra.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,missbeyshipplaster.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,missherself.com,AdGuardSDNSFilter
@@ -109067,7 +109153,6 @@ HOST-SUFFIX,mmz3.beinsports.com,AdGuardSDNSFilter
 HOST-SUFFIX,mmzanjxhvcgub.online,AdGuardSDNSFilter
 HOST-SUFFIX,mmzmhggnqdzbs.site,AdGuardSDNSFilter
 HOST-SUFFIX,mmzuidfhzk.com,AdGuardSDNSFilter
-HOST-SUFFIX,mmzy.jwgcxv44ne5mcmw.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,mn-tz.com,AdGuardSDNSFilter
 HOST-SUFFIX,mn.doorsfixedfast.com,AdGuardSDNSFilter
 HOST-SUFFIX,mn.homecoming.be,AdGuardSDNSFilter
@@ -110112,6 +110197,7 @@ HOST-SUFFIX,mquwyx.engelhorn.de,AdGuardSDNSFilter
 HOST-SUFFIX,mqvfeluelrzej.space,AdGuardSDNSFilter
 HOST-SUFFIX,mqvhpi.fruties.pl,AdGuardSDNSFilter
 HOST-SUFFIX,mqvnmbgburfti.website,AdGuardSDNSFilter
+HOST-SUFFIX,mqvpohlmwh.click,AdGuardSDNSFilter
 HOST-SUFFIX,mqvyob.vidaxl.fi,AdGuardSDNSFilter
 HOST-SUFFIX,mqwaoumfgexuq.site,AdGuardSDNSFilter
 HOST-SUFFIX,mqwdgnbntkgen.space,AdGuardSDNSFilter
@@ -110587,6 +110673,7 @@ HOST-SUFFIX,mtsvh.victoriarosepark.com,AdGuardSDNSFilter
 HOST-SUFFIX,mtswui.b-stylejob.jp,AdGuardSDNSFilter
 HOST-SUFFIX,mttag.com,AdGuardSDNSFilter
 HOST-SUFFIX,mttcoin.com,AdGuardSDNSFilter
+HOST-SUFFIX,mttgouixacvca.online,AdGuardSDNSFilter
 HOST-SUFFIX,mttkrmejmzbpu.space,AdGuardSDNSFilter
 HOST-SUFFIX,mttpsy6666.cc,AdGuardSDNSFilter
 HOST-SUFFIX,mtueecezoqlmx.site,AdGuardSDNSFilter
@@ -111369,6 +111456,7 @@ HOST-SUFFIX,mynahsterfez.shop,AdGuardSDNSFilter
 HOST-SUFFIX,mynewcounter.com,AdGuardSDNSFilter
 HOST-SUFFIX,myntelligence.com,AdGuardSDNSFilter
 HOST-SUFFIX,mynutraresearch.com,AdGuardSDNSFilter
+HOST-SUFFIX,myocdialere.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,myocytespas.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,myomayeshiva.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,myomnistar.com,AdGuardSDNSFilter
@@ -112088,6 +112176,7 @@ HOST-SUFFIX,natural.shifa.bonggomart.com,AdGuardSDNSFilter
 HOST-SUFFIX,naturalloaf.pro,AdGuardSDNSFilter
 HOST-SUFFIX,naturalotter.info,AdGuardSDNSFilter
 HOST-SUFFIX,naturalotter.me,AdGuardSDNSFilter
+HOST-SUFFIX,naturaloval.com,AdGuardSDNSFilter
 HOST-SUFFIX,naturalpals.com,AdGuardSDNSFilter
 HOST-SUFFIX,naturalstorm.info,AdGuardSDNSFilter
 HOST-SUFFIX,naturaltoast.com,AdGuardSDNSFilter
@@ -112140,6 +112229,7 @@ HOST-SUFFIX,naxjnymlyqqqw.website,AdGuardSDNSFilter
 HOST-SUFFIX,naxkxfttjeouq.space,AdGuardSDNSFilter
 HOST-SUFFIX,naxqhla.com,AdGuardSDNSFilter
 HOST-SUFFIX,naya.hightouchshop.com,AdGuardSDNSFilter
+HOST-SUFFIX,nayaiuzgxgirt.space,AdGuardSDNSFilter
 HOST-SUFFIX,nayaritshows.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,nayeem.knsbizlab.com,AdGuardSDNSFilter
 HOST-SUFFIX,naytev.com,AdGuardSDNSFilter
@@ -113609,6 +113699,7 @@ HOST-SUFFIX,niwooghu.com,AdGuardSDNSFilter
 HOST-SUFFIX,niwrtodujaz.in,AdGuardSDNSFilter
 HOST-SUFFIX,niwugewicyzire.com,AdGuardSDNSFilter
 HOST-SUFFIX,nixagnyzswhct.online,AdGuardSDNSFilter
+HOST-SUFFIX,niyecladnocec.online,AdGuardSDNSFilter
 HOST-SUFFIX,niyimu.xyz,AdGuardSDNSFilter
 HOST-SUFFIX,niyogazinebs.rest,AdGuardSDNSFilter
 HOST-SUFFIX,nizamunstarlamano.cyou,AdGuardSDNSFilter
@@ -114567,6 +114658,7 @@ HOST-SUFFIX,nqx.kitchen4all.nl,AdGuardSDNSFilter
 HOST-SUFFIX,nqxnvy.levi.com.hk,AdGuardSDNSFilter
 HOST-SUFFIX,nqxxtc.bravosport.ro,AdGuardSDNSFilter
 HOST-SUFFIX,nqynkyprrdjei.website,AdGuardSDNSFilter
+HOST-SUFFIX,nqynsbhjfjcbj.space,AdGuardSDNSFilter
 HOST-SUFFIX,nqyvanxrvjfng.website,AdGuardSDNSFilter
 HOST-SUFFIX,nqywl.adoreme.com,AdGuardSDNSFilter
 HOST-SUFFIX,nqz6wor4.xyz,AdGuardSDNSFilter
@@ -115427,6 +115519,7 @@ HOST-SUFFIX,nzexaxmpiqu.in,AdGuardSDNSFilter
 HOST-SUFFIX,nzezezqjwortv.website,AdGuardSDNSFilter
 HOST-SUFFIX,nzfbv.topline.com,AdGuardSDNSFilter
 HOST-SUFFIX,nzfhttwighvmr.online,AdGuardSDNSFilter
+HOST-SUFFIX,nzfqwyqnjxmik.site,AdGuardSDNSFilter
 HOST-SUFFIX,nzgtquhbfvhnp.site,AdGuardSDNSFilter
 HOST-SUFFIX,nzhgy.farrow-ball.com,AdGuardSDNSFilter
 HOST-SUFFIX,nzhmyq.beiam.co,AdGuardSDNSFilter
@@ -115632,6 +115725,7 @@ HOST-SUFFIX,oavgofyxwyryj.online,AdGuardSDNSFilter
 HOST-SUFFIX,oavqowdsenguy.online,AdGuardSDNSFilter
 HOST-SUFFIX,oavsgdmtbealk.website,AdGuardSDNSFilter
 HOST-SUFFIX,oavyctdvbrlpz.space,AdGuardSDNSFilter
+HOST-SUFFIX,oawlxdgjusakn.space,AdGuardSDNSFilter
 HOST-SUFFIX,oawzql.pursuefitness.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,oayagpeemifgu.online,AdGuardSDNSFilter
 HOST-SUFFIX,oayxuyvcihpqa.site,AdGuardSDNSFilter
@@ -118144,6 +118238,7 @@ HOST-SUFFIX,orgfh.getspeks.com,AdGuardSDNSFilter
 HOST-SUFFIX,orgmdx.systemthree.com,AdGuardSDNSFilter
 HOST-SUFFIX,orgqogld.momentuminvestments.io,AdGuardSDNSFilter
 HOST-SUFFIX,orgqogld.motusinvestmentgroup.com,AdGuardSDNSFilter
+HOST-SUFFIX,orhsdusozhmii.website,AdGuardSDNSFilter
 HOST-SUFFIX,orhvk.lenspure.com,AdGuardSDNSFilter
 HOST-SUFFIX,orhzm.mythical.com,AdGuardSDNSFilter
 HOST-SUFFIX,oriel.io,AdGuardSDNSFilter
@@ -119021,6 +119116,7 @@ HOST-SUFFIX,oysdzwzivk.com,AdGuardSDNSFilter
 HOST-SUFFIX,oyshsqsoyrexh.site,AdGuardSDNSFilter
 HOST-SUFFIX,oyssqe.easyvoyage.com,AdGuardSDNSFilter
 HOST-SUFFIX,oysteremim.com,AdGuardSDNSFilter
+HOST-SUFFIX,oystergrass.pro,AdGuardSDNSFilter
 HOST-SUFFIX,oysterspottery.com,AdGuardSDNSFilter
 HOST-SUFFIX,oyswfrgkhzeuh.space,AdGuardSDNSFilter
 HOST-SUFFIX,oyszek.weddingnews.jp,AdGuardSDNSFilter
@@ -119328,6 +119424,7 @@ HOST-SUFFIX,p6jz26hyq9m6wr466w4961.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,p6kw8oizo.com,AdGuardSDNSFilter
 HOST-SUFFIX,p6n0g0ia.xyz,AdGuardSDNSFilter
 HOST-SUFFIX,p6p5.ej8ngv9zu2x7vb56bq.cyou,AdGuardSDNSFilter
+HOST-SUFFIX,p6p5ux6ki.com,AdGuardSDNSFilter
 HOST-SUFFIX,p6q6qpze3f.com,AdGuardSDNSFilter
 HOST-SUFFIX,p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,p6w5tqi4.rhqjre576jfjl1.cyou,AdGuardSDNSFilter
@@ -119424,6 +119521,7 @@ HOST-SUFFIX,pacificduff.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,pacifictuckercloak.com,AdGuardSDNSFilter
 HOST-SUFFIX,packagebellysmoothly.com,AdGuardSDNSFilter
 HOST-SUFFIX,packagingsolutions.filamatic.com,AdGuardSDNSFilter
+HOST-SUFFIX,packetgarden.com,AdGuardSDNSFilter
 HOST-SUFFIX,packetspoisesbally.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,packingmolters.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,packlenseavesdrop.com,AdGuardSDNSFilter
@@ -121044,6 +121142,7 @@ HOST-SUFFIX,peacebanana.com,AdGuardSDNSFilter
 HOST-SUFFIX,peacefulcandy.me,AdGuardSDNSFilter
 HOST-SUFFIX,peacefulcandy.org,AdGuardSDNSFilter
 HOST-SUFFIX,peacefulcello.com,AdGuardSDNSFilter
+HOST-SUFFIX,peacefulfrost.com,AdGuardSDNSFilter
 HOST-SUFFIX,peacefulhillwalk.com,AdGuardSDNSFilter
 HOST-SUFFIX,peacefullimit.com,AdGuardSDNSFilter
 HOST-SUFFIX,peacefulmanta.com,AdGuardSDNSFilter
@@ -122017,6 +122116,7 @@ HOST-SUFFIX,pijsrixbgcqqe.site,AdGuardSDNSFilter
 HOST-SUFFIX,pik.ad-zahnzentrum-dortmund.de,AdGuardSDNSFilter
 HOST-SUFFIX,pikbni.zoopers.pl,AdGuardSDNSFilter
 HOST-SUFFIX,pikeletherbletlard.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,pikeletvaunts.com,AdGuardSDNSFilter
 HOST-SUFFIX,pikeshyenia.com,AdGuardSDNSFilter
 HOST-SUFFIX,pikleimbalms.com,AdGuardSDNSFilter
 HOST-SUFFIX,pikleluxe.com,AdGuardSDNSFilter
@@ -122196,6 +122296,7 @@ HOST-SUFFIX,piranha.mediumsuite.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,piranha.minnmyatsoe.com,AdGuardSDNSFilter
 HOST-SUFFIX,piranhaclavolapewing.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,pirategailycauldron.com,AdGuardSDNSFilter
+HOST-SUFFIX,piratekarma.com,AdGuardSDNSFilter
 HOST-SUFFIX,piratepc.net,AdGuardSDNSFilter
 HOST-SUFFIX,piratespc.net,AdGuardSDNSFilter
 HOST-SUFFIX,pircsytemxrht.space,AdGuardSDNSFilter
@@ -123202,6 +123303,7 @@ HOST-SUFFIX,plugin.mediavoice.com,AdGuardSDNSFilter
 HOST-SUFFIX,plugin.mobopay.baidu.com,AdGuardSDNSFilter
 HOST-SUFFIX,plugin.ws,AdGuardSDNSFilter
 HOST-SUFFIX,plugins.soclminer.com.br,AdGuardSDNSFilter
+HOST-SUFFIX,pluginsforyou.com,AdGuardSDNSFilter
 HOST-SUFFIX,pluginsjquery.com,AdGuardSDNSFilter
 HOST-SUFFIX,plugmenculverplucker.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,plugrush.com,AdGuardSDNSFilter
@@ -123593,11 +123695,13 @@ HOST-SUFFIX,pompbeacon.com,AdGuardSDNSFilter
 HOST-SUFFIX,pompomceder.rest,AdGuardSDNSFilter
 HOST-SUFFIX,pomponshedersmark.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,pomponstagesebipods.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,pompsschuits.com,AdGuardSDNSFilter
 HOST-SUFFIX,pomxd.com,AdGuardSDNSFilter
 HOST-SUFFIX,pomznrvf.lagur.eu,AdGuardSDNSFilter
 HOST-SUFFIX,pon-prairie.com,AdGuardSDNSFilter
 HOST-SUFFIX,poncesuncoyly.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,pondokiklan.com,AdGuardSDNSFilter
+HOST-SUFFIX,pondsunset.com,AdGuardSDNSFilter
 HOST-SUFFIX,ponebrandon.com,AdGuardSDNSFilter
 HOST-SUFFIX,ponesjaw.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,poneytinosa.rest,AdGuardSDNSFilter
@@ -123733,6 +123837,7 @@ HOST-SUFFIX,porcupine.dvresolve.com,AdGuardSDNSFilter
 HOST-SUFFIX,porespsh.femina.com.au,AdGuardSDNSFilter
 HOST-SUFFIX,porikatha.com,AdGuardSDNSFilter
 HOST-SUFFIX,poringasitia.com,AdGuardSDNSFilter
+HOST-SUFFIX,porkishfouette.com,AdGuardSDNSFilter
 HOST-SUFFIX,porkpenlent.com,AdGuardSDNSFilter
 HOST-SUFFIX,porkpielepidin.com,AdGuardSDNSFilter
 HOST-SUFFIX,porksleevemigraine.com,AdGuardSDNSFilter
@@ -124504,6 +124609,7 @@ HOST-SUFFIX,print.inkpro.se,AdGuardSDNSFilter
 HOST-SUFFIX,print.pixojet.com,AdGuardSDNSFilter
 HOST-SUFFIX,print.pixojet.dk,AdGuardSDNSFilter
 HOST-SUFFIX,print.pixojet.se,AdGuardSDNSFilter
+HOST-SUFFIX,printasylum.com,AdGuardSDNSFilter
 HOST-SUFFIX,printerkidneyethel.com,AdGuardSDNSFilter
 HOST-SUFFIX,printwedding.rest,AdGuardSDNSFilter
 HOST-SUFFIX,prioralmatricrousing.cfd,AdGuardSDNSFilter
@@ -125234,6 +125340,7 @@ HOST-SUFFIX,prugrr.sens-original.com,AdGuardSDNSFilter
 HOST-SUFFIX,prugskh.com,AdGuardSDNSFilter
 HOST-SUFFIX,prugskh.net,AdGuardSDNSFilter
 HOST-SUFFIX,pruip.intotheam.com,AdGuardSDNSFilter
+HOST-SUFFIX,prutahslaneminge.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,prutaozonic.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,prv.heineken.com,AdGuardSDNSFilter
 HOST-SUFFIX,prvc.io,AdGuardSDNSFilter
@@ -125301,6 +125408,7 @@ HOST-SUFFIX,psidrurally.qpon,AdGuardSDNSFilter
 HOST-SUFFIX,psifiufkcnuhd.site,AdGuardSDNSFilter
 HOST-SUFFIX,psiknzxzdbhiw.space,AdGuardSDNSFilter
 HOST-SUFFIX,psilemjexhttc.site,AdGuardSDNSFilter
+HOST-SUFFIX,psirhenkehqfy.website,AdGuardSDNSFilter
 HOST-SUFFIX,psjadixqzliqg.online,AdGuardSDNSFilter
 HOST-SUFFIX,pskatfevttlam.online,AdGuardSDNSFilter
 HOST-SUFFIX,pskzt.cleobella.com,AdGuardSDNSFilter
@@ -125896,6 +126004,7 @@ HOST-SUFFIX,puribreeze-ss.whizahop.com,AdGuardSDNSFilter
 HOST-SUFFIX,purinsproved.com,AdGuardSDNSFilter
 HOST-SUFFIX,purioclean-ss.checkoutera.com,AdGuardSDNSFilter
 HOST-SUFFIX,puririnse-ss.topashopo.com,AdGuardSDNSFilter
+HOST-SUFFIX,puritytowers.com,AdGuardSDNSFilter
 HOST-SUFFIX,purp.sukaporn.com,AdGuardSDNSFilter
 HOST-SUFFIX,purpfhtzp.com,AdGuardSDNSFilter
 HOST-SUFFIX,purple.fitchconnect.com,AdGuardSDNSFilter
@@ -126108,6 +126217,7 @@ HOST-SUFFIX,pvszyovqkuwyn.space,AdGuardSDNSFilter
 HOST-SUFFIX,pvtd.cn,AdGuardSDNSFilter
 HOST-SUFFIX,pvtebufamzfon.site,AdGuardSDNSFilter
 HOST-SUFFIX,pvtjt.ancestralsupplements.com,AdGuardSDNSFilter
+HOST-SUFFIX,pvtlotctorgzh.space,AdGuardSDNSFilter
 HOST-SUFFIX,pvtshsxmbnuei.space,AdGuardSDNSFilter
 HOST-SUFFIX,pvtvv.halfdaytravel.com,AdGuardSDNSFilter
 HOST-SUFFIX,pvuznrtadztxu.space,AdGuardSDNSFilter
@@ -126760,6 +126870,7 @@ HOST-SUFFIX,qdvmb.polosplus.com,AdGuardSDNSFilter
 HOST-SUFFIX,qdvniq.sotf.com,AdGuardSDNSFilter
 HOST-SUFFIX,qdvoltiagcxke.online,AdGuardSDNSFilter
 HOST-SUFFIX,qdxkn.landsend.com,AdGuardSDNSFilter
+HOST-SUFFIX,qdxpwebkgdnkf.online,AdGuardSDNSFilter
 HOST-SUFFIX,qdxvzrjw.nolongerbound.com,AdGuardSDNSFilter
 HOST-SUFFIX,qdygwqnzemupq.space,AdGuardSDNSFilter
 HOST-SUFFIX,qdzqgm.04510.jp,AdGuardSDNSFilter
@@ -126779,6 +126890,7 @@ HOST-SUFFIX,qeezie.folm.de,AdGuardSDNSFilter
 HOST-SUFFIX,qefwqf.chungdamgirl.com,AdGuardSDNSFilter
 HOST-SUFFIX,qehpvmztugavt.site,AdGuardSDNSFilter
 HOST-SUFFIX,qeigr.luluandgeorgia.com,AdGuardSDNSFilter
+HOST-SUFFIX,qejfdbchnitjv.site,AdGuardSDNSFilter
 HOST-SUFFIX,qejhysxugaotd.online,AdGuardSDNSFilter
 HOST-SUFFIX,qejsyzyisvzzg.space,AdGuardSDNSFilter
 HOST-SUFFIX,qekdrdaajvcfx.space,AdGuardSDNSFilter
@@ -127367,6 +127479,7 @@ HOST-SUFFIX,qnjwkwywbkhuq.online,AdGuardSDNSFilter
 HOST-SUFFIX,qnlbs2m0uoto.www.videoath.com,AdGuardSDNSFilter
 HOST-SUFFIX,qnlsfvrds.com,AdGuardSDNSFilter
 HOST-SUFFIX,qnmdejhbr.com,AdGuardSDNSFilter
+HOST-SUFFIX,qnmfswxvuqk.com,AdGuardSDNSFilter
 HOST-SUFFIX,qnmhf.nalgene.com,AdGuardSDNSFilter
 HOST-SUFFIX,qnmjv.sokolovelaw.com,AdGuardSDNSFilter
 HOST-SUFFIX,qnnfk.nakedsundays.com,AdGuardSDNSFilter
@@ -128191,6 +128304,7 @@ HOST-SUFFIX,quotient68.com,AdGuardSDNSFilter
 HOST-SUFFIX,quotient75.com,AdGuardSDNSFilter
 HOST-SUFFIX,qupatrick.click,AdGuardSDNSFilter
 HOST-SUFFIX,qupbkhnlqgw5vyti5.cfd,AdGuardSDNSFilter
+HOST-SUFFIX,qupclkzkfopgd.site,AdGuardSDNSFilter
 HOST-SUFFIX,qupnxsdvarzew.site,AdGuardSDNSFilter
 HOST-SUFFIX,quqowzakf.in,AdGuardSDNSFilter
 HOST-SUFFIX,qurtibenzolsosamine.cyou,AdGuardSDNSFilter
@@ -128411,6 +128525,7 @@ HOST-SUFFIX,qyexjolwpv6wvgbet5wp.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,qyfjeq.anapnet.com,AdGuardSDNSFilter
 HOST-SUFFIX,qyfkhibpaggzg.space,AdGuardSDNSFilter
 HOST-SUFFIX,qygxrh.vandykes.com,AdGuardSDNSFilter
+HOST-SUFFIX,qyhyypnoyzqkr.online,AdGuardSDNSFilter
 HOST-SUFFIX,qyilwubonplyd.website,AdGuardSDNSFilter
 HOST-SUFFIX,qyipyfkzxxgeq.site,AdGuardSDNSFilter
 HOST-SUFFIX,qyjpy.kotomi.com.au,AdGuardSDNSFilter
@@ -128997,6 +129112,7 @@ HOST-SUFFIX,ratterbrazier.click,AdGuardSDNSFilter
 HOST-SUFFIX,rattideletehindgut.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,rattlepteroid.com,AdGuardSDNSFilter
 HOST-SUFFIX,rattlesimply.com,AdGuardSDNSFilter
+HOST-SUFFIX,rattonwaffledalberca.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,rattyichthlvalues.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,ratwapaleola.com,AdGuardSDNSFilter
 HOST-SUFFIX,ratyxz.rebeccaadventuretravel.com,AdGuardSDNSFilter
@@ -129004,6 +129120,7 @@ HOST-SUFFIX,rauaqroqwvaqg.site,AdGuardSDNSFilter
 HOST-SUFFIX,raucitychested.rest,AdGuardSDNSFilter
 HOST-SUFFIX,raucitycreem.rest,AdGuardSDNSFilter
 HOST-SUFFIX,raudk.rainguard.com,AdGuardSDNSFilter
+HOST-SUFFIX,raughtmoot.click,AdGuardSDNSFilter
 HOST-SUFFIX,raukfsubdwcvy.site,AdGuardSDNSFilter
 HOST-SUFFIX,raungeloquat.rest,AdGuardSDNSFilter
 HOST-SUFFIX,raunou.portobellostreet.es,AdGuardSDNSFilter
@@ -129029,6 +129146,7 @@ HOST-SUFFIX,raw.vidyard.com,AdGuardSDNSFilter
 HOST-SUFFIX,rawasy.com,AdGuardSDNSFilter
 HOST-SUFFIX,rawbonebrim.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,rawforcecooperation.com,AdGuardSDNSFilter
+HOST-SUFFIX,rawhideamputee.com,AdGuardSDNSFilter
 HOST-SUFFIX,rawoxhct.in,AdGuardSDNSFilter
 HOST-SUFFIX,raxesmutsje.click,AdGuardSDNSFilter
 HOST-SUFFIX,raxjzvenhzxqd.online,AdGuardSDNSFilter
@@ -129366,6 +129484,7 @@ HOST-SUFFIX,real-feedback.toros.daum.net,AdGuardSDNSFilter
 HOST-SUFFIX,realbig.media,AdGuardSDNSFilter
 HOST-SUFFIX,realclick.co.kr,AdGuardSDNSFilter
 HOST-SUFFIX,realclick.vn,AdGuardSDNSFilter
+HOST-SUFFIX,realcontent.fprime.at,AdGuardSDNSFilter
 HOST-SUFFIX,realcounter.eu,AdGuardSDNSFilter
 HOST-SUFFIX,realdata.joinimpart.com,AdGuardSDNSFilter
 HOST-SUFFIX,realeducation.kangan.edu.au,AdGuardSDNSFilter
@@ -130078,6 +130197,7 @@ HOST-SUFFIX,reliablecherry.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliablecounter.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliablecrown.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliableguardianindifference.com,AdGuardSDNSFilter
+HOST-SUFFIX,reliablehelmet.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliablelinen.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliablemore.com,AdGuardSDNSFilter
 HOST-SUFFIX,reliablepapaya.com,AdGuardSDNSFilter
@@ -130944,6 +131064,7 @@ HOST-SUFFIX,rglaxjffofcme.online,AdGuardSDNSFilter
 HOST-SUFFIX,rglmp.superfeast.com,AdGuardSDNSFilter
 HOST-SUFFIX,rglqcmxaeldgx.site,AdGuardSDNSFilter
 HOST-SUFFIX,rglzligjrivvg.online,AdGuardSDNSFilter
+HOST-SUFFIX,rgmagnylrgoak.site,AdGuardSDNSFilter
 HOST-SUFFIX,rgmam.commercialsitefurnishings.com,AdGuardSDNSFilter
 HOST-SUFFIX,rgmbu.incauthority.com,AdGuardSDNSFilter
 HOST-SUFFIX,rgmhrvwugwlnd.website,AdGuardSDNSFilter
@@ -131209,6 +131330,7 @@ HOST-SUFFIX,rifqdqzreowng.space,AdGuardSDNSFilter
 HOST-SUFFIX,rift.gameboost.com,AdGuardSDNSFilter
 HOST-SUFFIX,riftgrumbly.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,riftharp.com,AdGuardSDNSFilter
+HOST-SUFFIX,rifyibkdvszsq.website,AdGuardSDNSFilter
 HOST-SUFFIX,rigelcabda.com,AdGuardSDNSFilter
 HOST-SUFFIX,rigelink.com,AdGuardSDNSFilter
 HOST-SUFFIX,riggaluntruth.click,AdGuardSDNSFilter
@@ -131453,6 +131575,7 @@ HOST-SUFFIX,rkioyw.bedstu.com,AdGuardSDNSFilter
 HOST-SUFFIX,rkjmhv2lvh.com,AdGuardSDNSFilter
 HOST-SUFFIX,rkkiwlch.ideaputovanja.hr,AdGuardSDNSFilter
 HOST-SUFFIX,rkklrfqjvpe.com,AdGuardSDNSFilter
+HOST-SUFFIX,rkkrhnhfcefzt.site,AdGuardSDNSFilter
 HOST-SUFFIX,rklmkbslgkdji.site,AdGuardSDNSFilter
 HOST-SUFFIX,rklxjd.thegrindfitness.com,AdGuardSDNSFilter
 HOST-SUFFIX,rkmdodaubyhyp.space,AdGuardSDNSFilter
@@ -135510,6 +135633,7 @@ HOST-SUFFIX,sageanalyst.net,AdGuardSDNSFilter
 HOST-SUFFIX,sagemosaicart.com,AdGuardSDNSFilter
 HOST-SUFFIX,sagetrack.net,AdGuardSDNSFilter
 HOST-SUFFIX,sagetrc.com,AdGuardSDNSFilter
+HOST-SUFFIX,saggiergaggerweekwam.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,saggrowledetc.com,AdGuardSDNSFilter
 HOST-SUFFIX,saghandkerchief.com,AdGuardSDNSFilter
 HOST-SUFFIX,sagierplugger.com,AdGuardSDNSFilter
@@ -135525,6 +135649,7 @@ HOST-SUFFIX,sagxlv.daniellashevel.com,AdGuardSDNSFilter
 HOST-SUFFIX,saharanrewin.com,AdGuardSDNSFilter
 HOST-SUFFIX,sahbte.tairtd.ru,AdGuardSDNSFilter
 HOST-SUFFIX,sahqtibw.com,AdGuardSDNSFilter
+HOST-SUFFIX,saiabdasbklar.online,AdGuardSDNSFilter
 HOST-SUFFIX,saida.lovechickids.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,saidairakas.com,AdGuardSDNSFilter
 HOST-SUFFIX,saidithicky.cyou,AdGuardSDNSFilter
@@ -136286,6 +136411,7 @@ HOST-SUFFIX,sbfalhfrcwptz.site,AdGuardSDNSFilter
 HOST-SUFFIX,sbfsdvc.com,AdGuardSDNSFilter
 HOST-SUFFIX,sbgrle.etagi.com,AdGuardSDNSFilter
 HOST-SUFFIX,sbhopicieqsmd.online,AdGuardSDNSFilter
+HOST-SUFFIX,sbidfokiwzzzp.site,AdGuardSDNSFilter
 HOST-SUFFIX,sbigiumsjduxd.site,AdGuardSDNSFilter
 HOST-SUFFIX,sbikm.mercimamanboutique.com,AdGuardSDNSFilter
 HOST-SUFFIX,sbikq.nextlevelnailsmiami.com,AdGuardSDNSFilter
@@ -136819,6 +136945,7 @@ HOST-SUFFIX,scrubchi.com,AdGuardSDNSFilter
 HOST-SUFFIX,scrubsrasceta.com,AdGuardSDNSFilter
 HOST-SUFFIX,scrubsrha.com,AdGuardSDNSFilter
 HOST-SUFFIX,scrubswim.com,AdGuardSDNSFilter
+HOST-SUFFIX,scruftjalapa.com,AdGuardSDNSFilter
 HOST-SUFFIX,scrupulousencodebrother.com,AdGuardSDNSFilter
 HOST-SUFFIX,scs.allsecur.nl,AdGuardSDNSFilter
 HOST-SUFFIX,scs.arcteryx.com,AdGuardSDNSFilter
@@ -137964,6 +138091,7 @@ HOST-SUFFIX,seppaglintgenson.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,seppndkhrmpcn.website,AdGuardSDNSFilter
 HOST-SUFFIX,sepsidmanjack.com,AdGuardSDNSFilter
 HOST-SUFFIX,sepsineparah.com,AdGuardSDNSFilter
+HOST-SUFFIX,septaent.com,AdGuardSDNSFilter
 HOST-SUFFIX,septbajri.com,AdGuardSDNSFilter
 HOST-SUFFIX,septemberbrightest.com,AdGuardSDNSFilter
 HOST-SUFFIX,septimetowcestos.cyou,AdGuardSDNSFilter
@@ -142702,6 +142830,7 @@ HOST-SUFFIX,sgs.justfit-workout.com,AdGuardSDNSFilter
 HOST-SUFFIX,sgs.justfit-yoga.com,AdGuardSDNSFilter
 HOST-SUFFIX,sgs.justfit.app,AdGuardSDNSFilter
 HOST-SUFFIX,sgs.justfitpro.com,AdGuardSDNSFilter
+HOST-SUFFIX,sgscxzijngdbi.site,AdGuardSDNSFilter
 HOST-SUFFIX,sgsdqt.ficalinda.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,sgshopee.top,AdGuardSDNSFilter
 HOST-SUFFIX,sgsojdpfjsk2.xyz,AdGuardSDNSFilter
@@ -146871,6 +147000,7 @@ HOST-SUFFIX,sicherheitsdienst-boettger.de,AdGuardSDNSFilter
 HOST-SUFFIX,sicie.ca.theinkeylist.com,AdGuardSDNSFilter
 HOST-SUFFIX,sicilywring.com,AdGuardSDNSFilter
 HOST-SUFFIX,sickbedjibboom.com,AdGuardSDNSFilter
+HOST-SUFFIX,sickclimate.pro,AdGuardSDNSFilter
 HOST-SUFFIX,sickleryamuns.com,AdGuardSDNSFilter
 HOST-SUFFIX,sicksakey.com,AdGuardSDNSFilter
 HOST-SUFFIX,sickshareping.com,AdGuardSDNSFilter
@@ -154016,6 +154146,7 @@ HOST-SUFFIX,soothingglade.com,AdGuardSDNSFilter
 HOST-SUFFIX,sootoarathus.net,AdGuardSDNSFilter
 HOST-SUFFIX,sop.thuisschoonmaken.nl,AdGuardSDNSFilter
 HOST-SUFFIX,sopalk.com,AdGuardSDNSFilter
+HOST-SUFFIX,sopasparsxxja.space,AdGuardSDNSFilter
 HOST-SUFFIX,sopdhkqywwzwn.site,AdGuardSDNSFilter
 HOST-SUFFIX,sophiaaccoladewest.com,AdGuardSDNSFilter
 HOST-SUFFIX,sophisticatedappearance.com,AdGuardSDNSFilter
@@ -154170,6 +154301,7 @@ HOST-SUFFIX,soxhyxhugzwez.website,AdGuardSDNSFilter
 HOST-SUFFIX,soxixygouwxup.space,AdGuardSDNSFilter
 HOST-SUFFIX,soxnhocmadklc.site,AdGuardSDNSFilter
 HOST-SUFFIX,soxofo.concursosnobrasil.com.br,AdGuardSDNSFilter
+HOST-SUFFIX,soxquxkxxdmfb.online,AdGuardSDNSFilter
 HOST-SUFFIX,soycdn.lol,AdGuardSDNSFilter
 HOST-SUFFIX,soyconfer.com,AdGuardSDNSFilter
 HOST-SUFFIX,soylrpvbnwrua.website,AdGuardSDNSFilter
@@ -154498,6 +154630,7 @@ HOST-SUFFIX,speedcount.de,AdGuardSDNSFilter
 HOST-SUFFIX,speedcounter.net,AdGuardSDNSFilter
 HOST-SUFFIX,speedcurve.com,AdGuardSDNSFilter
 HOST-SUFFIX,speederproshop-ss.checkoutera.com,AdGuardSDNSFilter
+HOST-SUFFIX,speedhelper.com,AdGuardSDNSFilter
 HOST-SUFFIX,speedingdeadlyplays.com,AdGuardSDNSFilter
 HOST-SUFFIX,speedingstale.com,AdGuardSDNSFilter
 HOST-SUFFIX,speedmethod.com,AdGuardSDNSFilter
@@ -176008,6 +176141,7 @@ HOST-SUFFIX,surfe.pro,AdGuardSDNSFilter
 HOST-SUFFIX,surfearner.com,AdGuardSDNSFilter
 HOST-SUFFIX,surferscarnet.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,surfform.com,AdGuardSDNSFilter
+HOST-SUFFIX,surfingfor.com,AdGuardSDNSFilter
 HOST-SUFFIX,surfshark.events,AdGuardSDNSFilter
 HOST-SUFFIX,surftogether.net,AdGuardSDNSFilter
 HOST-SUFFIX,surfy.space,AdGuardSDNSFilter
@@ -176573,6 +176707,7 @@ HOST-SUFFIX,swervemonkey.com,AdGuardSDNSFilter
 HOST-SUFFIX,swesomepop.com,AdGuardSDNSFilter
 HOST-SUFFIX,swetrix.org,AdGuardSDNSFilter
 HOST-SUFFIX,swevenseldommercy.cyou,AdGuardSDNSFilter
+HOST-SUFFIX,swgixovlmfva.com,AdGuardSDNSFilter
 HOST-SUFFIX,swhhgajjtpfee.site,AdGuardSDNSFilter
 HOST-SUFFIX,swhyspqaijpjp.online,AdGuardSDNSFilter
 HOST-SUFFIX,swiddenlantcha.click,AdGuardSDNSFilter
@@ -176869,6 +177004,7 @@ HOST-SUFFIX,sxzosoollowvm.online,AdGuardSDNSFilter
 HOST-SUFFIX,sxzrwvidonkqe.space,AdGuardSDNSFilter
 HOST-SUFFIX,syadxgyixxqhh.space,AdGuardSDNSFilter
 HOST-SUFFIX,syagypntcerhx.space,AdGuardSDNSFilter
+HOST-SUFFIX,syaxftrvbbvrt.online,AdGuardSDNSFilter
 HOST-SUFFIX,syb8jon4zb.com,AdGuardSDNSFilter
 HOST-SUFFIX,sybens.vechtsportonline.nl,AdGuardSDNSFilter
 HOST-SUFFIX,sybilevolver.shop,AdGuardSDNSFilter
@@ -178426,6 +178562,7 @@ HOST-SUFFIX,tadv.didestan.net,AdGuardSDNSFilter
 HOST-SUFFIX,taemhn.zamst-online.jp,AdGuardSDNSFilter
 HOST-SUFFIX,taenitebows.click,AdGuardSDNSFilter
 HOST-SUFFIX,taf9vs2wz.com,AdGuardSDNSFilter
+HOST-SUFFIX,tafbsdwfdfzga.website,AdGuardSDNSFilter
 HOST-SUFFIX,tafcaz.com,AdGuardSDNSFilter
 HOST-SUFFIX,tafccc.com,AdGuardSDNSFilter
 HOST-SUFFIX,tafdiywfnavss.site,AdGuardSDNSFilter
@@ -179975,6 +180112,7 @@ HOST-SUFFIX,taxytjotqvtlf.website,AdGuardSDNSFilter
 HOST-SUFFIX,tayassucrusily.rest,AdGuardSDNSFilter
 HOST-SUFFIX,tayiraglaosoose.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,tayjdbgoarzoh.website,AdGuardSDNSFilter
+HOST-SUFFIX,tayjrnsxodozu.website,AdGuardSDNSFilter
 HOST-SUFFIX,taylor.gladspring.com,AdGuardSDNSFilter
 HOST-SUFFIX,taylorbrining.com,AdGuardSDNSFilter
 HOST-SUFFIX,tayraoughted.com,AdGuardSDNSFilter
@@ -180046,6 +180184,7 @@ HOST-SUFFIX,tbsyaf.vtutor.com,AdGuardSDNSFilter
 HOST-SUFFIX,tbt.btb.info,AdGuardSDNSFilter
 HOST-SUFFIX,tbtgmqkpjvhzu.website,AdGuardSDNSFilter
 HOST-SUFFIX,tbthrfrgkqltpw.com,AdGuardSDNSFilter
+HOST-SUFFIX,tbtnygaroohkv.website,AdGuardSDNSFilter
 HOST-SUFFIX,tbunkv.chineselaundry.com,AdGuardSDNSFilter
 HOST-SUFFIX,tbuprmzn.gjusbazar.com,AdGuardSDNSFilter
 HOST-SUFFIX,tburybrcvclih.online,AdGuardSDNSFilter
@@ -181226,6 +181365,7 @@ HOST-SUFFIX,thasianwearily.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,thassos.clicknplay.to,AdGuardSDNSFilter
 HOST-SUFFIX,thatdguavina.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,thatmonkeybites3.com,AdGuardSDNSFilter
+HOST-SUFFIX,thatnsharger.com,AdGuardSDNSFilter
 HOST-SUFFIX,thatopenly.com,AdGuardSDNSFilter
 HOST-SUFFIX,thattowel.pro,AdGuardSDNSFilter
 HOST-SUFFIX,thawbootsamplitude.com,AdGuardSDNSFilter
@@ -181273,6 +181413,7 @@ HOST-SUFFIX,thedirecthor.com,AdGuardSDNSFilter
 HOST-SUFFIX,thedoc.doctronic.ai,AdGuardSDNSFilter
 HOST-SUFFIX,thedp.exhalewell.com,AdGuardSDNSFilter
 HOST-SUFFIX,thedrnore-ss.topashopo.com,AdGuardSDNSFilter
+HOST-SUFFIX,theelinatef.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,theetheks.com,AdGuardSDNSFilter
 HOST-SUFFIX,theeverydayplay.com,AdGuardSDNSFilter
 HOST-SUFFIX,thefarmclub.deltashore.uk,AdGuardSDNSFilter
@@ -182949,6 +183090,7 @@ HOST-SUFFIX,tnyueq4qb6njoc28.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,tnz3.carrefour-banque.fr,AdGuardSDNSFilter
 HOST-SUFFIX,tnz8mdste.com,AdGuardSDNSFilter
 HOST-SUFFIX,tnze.cn,AdGuardSDNSFilter
+HOST-SUFFIX,tnztsarfnkjnh.site,AdGuardSDNSFilter
 HOST-SUFFIX,tnzttwwahtkwb.website,AdGuardSDNSFilter
 HOST-SUFFIX,to.antsartstudio.com,AdGuardSDNSFilter
 HOST-SUFFIX,to.fringetoronto.com,AdGuardSDNSFilter
@@ -189153,6 +189295,7 @@ HOST-SUFFIX,trdewbwfdevoy.site,AdGuardSDNSFilter
 HOST-SUFFIX,trdezwtminfdy.space,AdGuardSDNSFilter
 HOST-SUFFIX,tread.firestonecompleteautocare.com,AdGuardSDNSFilter
 HOST-SUFFIX,treadbun.com,AdGuardSDNSFilter
+HOST-SUFFIX,treasdisownshorsey.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,treasonexplanation.com,AdGuardSDNSFilter
 HOST-SUFFIX,treasonmorallyinexpedient.com,AdGuardSDNSFilter
 HOST-SUFFIX,treasurealerts.com,AdGuardSDNSFilter
@@ -191012,6 +191155,7 @@ HOST-SUFFIX,tunneldata2.livahoteis.com.br,AdGuardSDNSFilter
 HOST-SUFFIX,tunningcajun.com,AdGuardSDNSFilter
 HOST-SUFFIX,tunosxicehwpb.space,AdGuardSDNSFilter
 HOST-SUFFIX,tuo.useblink.app,AdGuardSDNSFilter
+HOST-SUFFIX,tuofnivizzmcd.online,AdGuardSDNSFilter
 HOST-SUFFIX,tuograbyxjwuv.space,AdGuardSDNSFilter
 HOST-SUFFIX,tuoitre24h.info,AdGuardSDNSFilter
 HOST-SUFFIX,tuoqmnovlprbz.space,AdGuardSDNSFilter
@@ -192455,6 +192599,7 @@ HOST-SUFFIX,uibjh29vqc.com,AdGuardSDNSFilter
 HOST-SUFFIX,uibmlt.blankclothing.ca,AdGuardSDNSFilter
 HOST-SUFFIX,uibodt.bali-oh.com,AdGuardSDNSFilter
 HOST-SUFFIX,uibpd67j6.com,AdGuardSDNSFilter
+HOST-SUFFIX,uibqufonldmgd.space,AdGuardSDNSFilter
 HOST-SUFFIX,uicjnk.gumtree.co.za,AdGuardSDNSFilter
 HOST-SUFFIX,uid.mediacorp.sg,AdGuardSDNSFilter
 HOST-SUFFIX,uiddjbqqqjfku.online,AdGuardSDNSFilter
@@ -193203,6 +193348,7 @@ HOST-SUFFIX,unfaceusednt.com,AdGuardSDNSFilter
 HOST-SUFFIX,unfairgenelullaby.com,AdGuardSDNSFilter
 HOST-SUFFIX,unfairrennet.rest,AdGuardSDNSFilter
 HOST-SUFFIX,unfairshout.com,AdGuardSDNSFilter
+HOST-SUFFIX,unfalsegenipa.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,unfamedupside.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,unfamiillardates.net,AdGuardSDNSFilter
 HOST-SUFFIX,unfinished-plastic.pro,AdGuardSDNSFilter
@@ -193958,6 +194104,7 @@ HOST-SUFFIX,urploujzpctfi.online,AdGuardSDNSFilter
 HOST-SUFFIX,urpoypqvcxwkf.online,AdGuardSDNSFilter
 HOST-SUFFIX,urqpvwovevlni.site,AdGuardSDNSFilter
 HOST-SUFFIX,urr.kumamoto-food.com,AdGuardSDNSFilter
+HOST-SUFFIX,urrbiwtoaexleg.com,AdGuardSDNSFilter
 HOST-SUFFIX,urrfkabrkhxjat.com,AdGuardSDNSFilter
 HOST-SUFFIX,urssjrxrosknm.website,AdGuardSDNSFilter
 HOST-SUFFIX,urstats.de,AdGuardSDNSFilter
@@ -195376,6 +195523,7 @@ HOST-SUFFIX,v77yjwi1bu9nr1fz.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,v7d73e21yj.com,AdGuardSDNSFilter
 HOST-SUFFIX,v7lz1r586rh7eur3guthbj.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,v7mf6q1mx.com,AdGuardSDNSFilter
+HOST-SUFFIX,v7o73wu59c6xnjk5.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,v812.lakecountystar.com,AdGuardSDNSFilter
 HOST-SUFFIX,v84tz11w7.com,AdGuardSDNSFilter
 HOST-SUFFIX,v85ps46o4.com,AdGuardSDNSFilter
@@ -195949,6 +196097,7 @@ HOST-SUFFIX,vcmpilifksvdz.online,AdGuardSDNSFilter
 HOST-SUFFIX,vcndcazeifjzc.online,AdGuardSDNSFilter
 HOST-SUFFIX,vcnecasmrzrne.space,AdGuardSDNSFilter
 HOST-SUFFIX,vcnfxg.propertycloud.mu,AdGuardSDNSFilter
+HOST-SUFFIX,vcnkvaiszqtlp.space,AdGuardSDNSFilter
 HOST-SUFFIX,vcnliauiisazb.online,AdGuardSDNSFilter
 HOST-SUFFIX,vcommission.com,AdGuardSDNSFilter
 HOST-SUFFIX,vcoufi.as-1.co.jp,AdGuardSDNSFilter
@@ -196064,6 +196213,7 @@ HOST-SUFFIX,vdvho.theshoecareshop.com,AdGuardSDNSFilter
 HOST-SUFFIX,vdvkiu.rhein-ruhr-jobanzeiger.de,AdGuardSDNSFilter
 HOST-SUFFIX,vdxaxf.com,AdGuardSDNSFilter
 HOST-SUFFIX,vdxbpy.ozie.co.jp,AdGuardSDNSFilter
+HOST-SUFFIX,vdxqicpbvjhrk.site,AdGuardSDNSFilter
 HOST-SUFFIX,vdxsvladcihnm.online,AdGuardSDNSFilter
 HOST-SUFFIX,vdxu.cn,AdGuardSDNSFilter
 HOST-SUFFIX,vdyaxh.fiat.es,AdGuardSDNSFilter
@@ -196303,6 +196453,7 @@ HOST-SUFFIX,veskmyjmoiovz.website,AdGuardSDNSFilter
 HOST-SUFFIX,vespinemudroom.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,vespymedia.com,AdGuardSDNSFilter
 HOST-SUFFIX,vesseldoubts.com,AdGuardSDNSFilter
+HOST-SUFFIX,vesselposition.com,AdGuardSDNSFilter
 HOST-SUFFIX,vestigeholily.com,AdGuardSDNSFilter
 HOST-SUFFIX,vestralfoamers.rest,AdGuardSDNSFilter
 HOST-SUFFIX,vesuvinaqueity.top,AdGuardSDNSFilter
@@ -197123,6 +197274,7 @@ HOST-SUFFIX,vinsdilemmakistful.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,vinsgcs.com,AdGuardSDNSFilter
 HOST-SUFFIX,vinsight.de,AdGuardSDNSFilter
 HOST-SUFFIX,vintagerespectful.com,AdGuardSDNSFilter
+HOST-SUFFIX,vintryfinlanddiactin.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,vinub.com,AdGuardSDNSFilter
 HOST-SUFFIX,vinylanswer.net,AdGuardSDNSFilter
 HOST-SUFFIX,violandtested.cfd,AdGuardSDNSFilter
@@ -198142,6 +198294,7 @@ HOST-SUFFIX,vofufghi.parforte.ro,AdGuardSDNSFilter
 HOST-SUFFIX,vogcv.libelulatequila.com,AdGuardSDNSFilter
 HOST-SUFFIX,vogozae.ru,AdGuardSDNSFilter
 HOST-SUFFIX,vogueoval.com,AdGuardSDNSFilter
+HOST-SUFFIX,vogwrtuvtpikx.online,AdGuardSDNSFilter
 HOST-SUFFIX,vohhkihneg.icu,AdGuardSDNSFilter
 HOST-SUFFIX,voicedstart.com,AdGuardSDNSFilter
 HOST-SUFFIX,voicefive.com,AdGuardSDNSFilter
@@ -198535,6 +198688,7 @@ HOST-SUFFIX,vrixon.com,AdGuardSDNSFilter
 HOST-SUFFIX,vrizead.com,AdGuardSDNSFilter
 HOST-SUFFIX,vrjus.gamefacegrooming.com,AdGuardSDNSFilter
 HOST-SUFFIX,vrkneyohsvaht.online,AdGuardSDNSFilter
+HOST-SUFFIX,vrlyaxsohtiiu.site,AdGuardSDNSFilter
 HOST-SUFFIX,vrmpb.brewsterbelt.com,AdGuardSDNSFilter
 HOST-SUFFIX,vrnzbidmiesbl.site,AdGuardSDNSFilter
 HOST-SUFFIX,vroktu.dahong.co.kr,AdGuardSDNSFilter
@@ -198642,6 +198796,7 @@ HOST-SUFFIX,vssid.cc,AdGuardSDNSFilter
 HOST-SUFFIX,vssid.govvvn.com,AdGuardSDNSFilter
 HOST-SUFFIX,vssid.svgov.cc,AdGuardSDNSFilter
 HOST-SUFFIX,vssidgov.com,AdGuardSDNSFilter
+HOST-SUFFIX,vssnubile.com,AdGuardSDNSFilter
 HOST-SUFFIX,vssoelsr.com,AdGuardSDNSFilter
 HOST-SUFFIX,vsspdabuuewzo.space,AdGuardSDNSFilter
 HOST-SUFFIX,vst.dfn-network.pro,AdGuardSDNSFilter
@@ -198815,6 +198970,7 @@ HOST-SUFFIX,vudto.kingsize.com,AdGuardSDNSFilter
 HOST-SUFFIX,vueffikzsjewx.online,AdGuardSDNSFilter
 HOST-SUFFIX,vuevem.xloshop.ro,AdGuardSDNSFilter
 HOST-SUFFIX,vuevgiavjbplr.space,AdGuardSDNSFilter
+HOST-SUFFIX,vufexkwyffyvs.space,AdGuardSDNSFilter
 HOST-SUFFIX,vufskqjnnhnjt.site,AdGuardSDNSFilter
 HOST-SUFFIX,vugevonkywhih.space,AdGuardSDNSFilter
 HOST-SUFFIX,vuh7cm4t6g1xt7eyx4k87ru6f.rest,AdGuardSDNSFilter
@@ -198933,6 +199089,7 @@ HOST-SUFFIX,vvqc95xhtx.com,AdGuardSDNSFilter
 HOST-SUFFIX,vvqizy.witt-weiden.de,AdGuardSDNSFilter
 HOST-SUFFIX,vvqpgzbwrzsuh.space,AdGuardSDNSFilter
 HOST-SUFFIX,vvqyzi.odisel.com,AdGuardSDNSFilter
+HOST-SUFFIX,vvqzhfqcppxbm.site,AdGuardSDNSFilter
 HOST-SUFFIX,vvrbtw.martinexshop.com,AdGuardSDNSFilter
 HOST-SUFFIX,vvrjm.drench.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,vvs0eu66z.com,AdGuardSDNSFilter
@@ -200034,6 +200191,7 @@ HOST-SUFFIX,wctr.vitanova-kliniken.de,AdGuardSDNSFilter
 HOST-SUFFIX,wctr.westermann-lettershop.de,AdGuardSDNSFilter
 HOST-SUFFIX,wctsub.hostingcheck24.de,AdGuardSDNSFilter
 HOST-SUFFIX,wctsub.start24.nl,AdGuardSDNSFilter
+HOST-SUFFIX,wcttrpelqqcsy.website,AdGuardSDNSFilter
 HOST-SUFFIX,wcu79k85a.com,AdGuardSDNSFilter
 HOST-SUFFIX,wcumiqigmpkoc.site,AdGuardSDNSFilter
 HOST-SUFFIX,wcunhtgrhdkdt.online,AdGuardSDNSFilter
@@ -201349,6 +201507,7 @@ HOST-SUFFIX,wgpepw.boatoutfitters.com,AdGuardSDNSFilter
 HOST-SUFFIX,wgpmcqkzikckz.space,AdGuardSDNSFilter
 HOST-SUFFIX,wgpuztqgtniyh.online,AdGuardSDNSFilter
 HOST-SUFFIX,wgqloegbazxnv.site,AdGuardSDNSFilter
+HOST-SUFFIX,wgqmvzymdwsnk.online,AdGuardSDNSFilter
 HOST-SUFFIX,wgqvnhvxdfgoe.online,AdGuardSDNSFilter
 HOST-SUFFIX,wgrcoj.aizel.ru,AdGuardSDNSFilter
 HOST-SUFFIX,wgrhsifhwnugq.website,AdGuardSDNSFilter
@@ -201450,6 +201609,7 @@ HOST-SUFFIX,wheredoyoucomefrom.ovh,AdGuardSDNSFilter
 HOST-SUFFIX,wherepaup.com,AdGuardSDNSFilter
 HOST-SUFFIX,wheretill.com,AdGuardSDNSFilter
 HOST-SUFFIX,wherkr.trendhim.gr,AdGuardSDNSFilter
+HOST-SUFFIX,wherritnapes.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,wheswl.isaleti.com,AdGuardSDNSFilter
 HOST-SUFFIX,whetherhoodcap.com,AdGuardSDNSFilter
 HOST-SUFFIX,whetherragee.qpon,AdGuardSDNSFilter
@@ -201468,6 +201628,7 @@ HOST-SUFFIX,whickerkarates.com,AdGuardSDNSFilter
 HOST-SUFFIX,whiddedscaly.com,AdGuardSDNSFilter
 HOST-SUFFIX,whiffettambur.com,AdGuardSDNSFilter
 HOST-SUFFIX,whigpaoslqr.com,AdGuardSDNSFilter
+HOST-SUFFIX,whilkutbulbuls.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,whimmedamies.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,whimsicalcanyon.com,AdGuardSDNSFilter
 HOST-SUFFIX,whimsicalcoat.com,AdGuardSDNSFilter
@@ -201709,6 +201870,7 @@ HOST-SUFFIX,wifytd4tlq.com,AdGuardSDNSFilter
 HOST-SUFFIX,wigapvofjar.com,AdGuardSDNSFilter
 HOST-SUFFIX,wigetmedia.com,AdGuardSDNSFilter
 HOST-SUFFIX,wiggergossips.com,AdGuardSDNSFilter
+HOST-SUFFIX,wiggismknoweth.com,AdGuardSDNSFilter
 HOST-SUFFIX,wigglegloatshrill.com,AdGuardSDNSFilter
 HOST-SUFFIX,wigglylikin.com,AdGuardSDNSFilter
 HOST-SUFFIX,wigglyquit.pro,AdGuardSDNSFilter
@@ -204244,6 +204406,7 @@ HOST-SUFFIX,xdcpfs.shopdoen.com,AdGuardSDNSFilter
 HOST-SUFFIX,xdcxjbptkyzol.space,AdGuardSDNSFilter
 HOST-SUFFIX,xdeiaf.elleshop.jp,AdGuardSDNSFilter
 HOST-SUFFIX,xdfgxy.savethechildren.it,AdGuardSDNSFilter
+HOST-SUFFIX,xdftypptjwwwp.online,AdGuardSDNSFilter
 HOST-SUFFIX,xdgcta.boboonline.dk,AdGuardSDNSFilter
 HOST-SUFFIX,xdguwdgqoquoh.website,AdGuardSDNSFilter
 HOST-SUFFIX,xdhdubnhaymal.site,AdGuardSDNSFilter
@@ -204618,6 +204781,7 @@ HOST-SUFFIX,xikprjbbp.com,AdGuardSDNSFilter
 HOST-SUFFIX,xikxomyzutsto.site,AdGuardSDNSFilter
 HOST-SUFFIX,xilpcschzrgnp.site,AdGuardSDNSFilter
 HOST-SUFFIX,ximad.com,AdGuardSDNSFilter
+HOST-SUFFIX,ximobbdz.de,AdGuardSDNSFilter
 HOST-SUFFIX,ximtfhywwwwbs.online,AdGuardSDNSFilter
 HOST-SUFFIX,ximtmikqubrlo.space,AdGuardSDNSFilter
 HOST-SUFFIX,ximybkpxwu.com,AdGuardSDNSFilter
@@ -206010,6 +206174,7 @@ HOST-SUFFIX,xms.theoundemma.com,AdGuardSDNSFilter
 HOST-SUFFIX,xmskvgwt.salaam.com.au,AdGuardSDNSFilter
 HOST-SUFFIX,xmtrading.com,AdGuardSDNSFilter
 HOST-SUFFIX,xmtsh.levenger.com,AdGuardSDNSFilter
+HOST-SUFFIX,xmuczhmlqwiye.space,AdGuardSDNSFilter
 HOST-SUFFIX,xmuwxndzrvaqy.site,AdGuardSDNSFilter
 HOST-SUFFIX,xmvawickdvmhc.online,AdGuardSDNSFilter
 HOST-SUFFIX,xmvlep.toposoutdoor.com,AdGuardSDNSFilter
@@ -206072,6 +206237,7 @@ HOST-SUFFIX,xnrptxnbixotn.online,AdGuardSDNSFilter
 HOST-SUFFIX,xnsdayearqlpo.space,AdGuardSDNSFilter
 HOST-SUFFIX,xntlhvmcfqdxf.website,AdGuardSDNSFilter
 HOST-SUFFIX,xntncz.shopskinnygirl.com,AdGuardSDNSFilter
+HOST-SUFFIX,xntrmpnqmdckj.website,AdGuardSDNSFilter
 HOST-SUFFIX,xnukcp.cpcompany.com,AdGuardSDNSFilter
 HOST-SUFFIX,xnulzohhyelat.site,AdGuardSDNSFilter
 HOST-SUFFIX,xnurnqmhkkmfe.online,AdGuardSDNSFilter
@@ -206237,6 +206403,7 @@ HOST-SUFFIX,xqfunbytbjfgu.site,AdGuardSDNSFilter
 HOST-SUFFIX,xqhfb9hzrs.com,AdGuardSDNSFilter
 HOST-SUFFIX,xqiitw.brasty.ro,AdGuardSDNSFilter
 HOST-SUFFIX,xqirlbojexnvw.online,AdGuardSDNSFilter
+HOST-SUFFIX,xqixfsinpjjpt.site,AdGuardSDNSFilter
 HOST-SUFFIX,xqjlpo.kasanova.it,AdGuardSDNSFilter
 HOST-SUFFIX,xqjxuo.fuelforfans.com,AdGuardSDNSFilter
 HOST-SUFFIX,xqkawrafpewuz.online,AdGuardSDNSFilter
@@ -206695,6 +206862,7 @@ HOST-SUFFIX,xwxgjtxsrnkrh.space,AdGuardSDNSFilter
 HOST-SUFFIX,xwxkorepqjcnt.site,AdGuardSDNSFilter
 HOST-SUFFIX,xwyctvdsjtezh.site,AdGuardSDNSFilter
 HOST-SUFFIX,xwykyqfj.com,AdGuardSDNSFilter
+HOST-SUFFIX,xwylmqcgkbfey.site,AdGuardSDNSFilter
 HOST-SUFFIX,xwymcnvm.toucansolution.co.uk,AdGuardSDNSFilter
 HOST-SUFFIX,xwzbpkku-i.site,AdGuardSDNSFilter
 HOST-SUFFIX,xwzebw.waja.co.jp,AdGuardSDNSFilter
@@ -207225,6 +207393,7 @@ HOST-SUFFIX,ybzazyjbqgvsu.site,AdGuardSDNSFilter
 HOST-SUFFIX,ybzcmz.momoshop.com.tw,AdGuardSDNSFilter
 HOST-SUFFIX,ybzdctapkjfaj.website,AdGuardSDNSFilter
 HOST-SUFFIX,ybzeafuujc.com,AdGuardSDNSFilter
+HOST-SUFFIX,ybzvfyolfwkue.space,AdGuardSDNSFilter
 HOST-SUFFIX,yc-ads.s3.amazonaws.com,AdGuardSDNSFilter
 HOST-SUFFIX,yc2gn9ctbvweqn6qehp.rest,AdGuardSDNSFilter
 HOST-SUFFIX,yc2n4u7s.monsterbilligt.com,AdGuardSDNSFilter
@@ -207450,6 +207619,7 @@ HOST-SUFFIX,yespbkpharqoo.site,AdGuardSDNSFilter
 HOST-SUFFIX,yespetor.com,AdGuardSDNSFilter
 HOST-SUFFIX,yesrgknlkyshd.online,AdGuardSDNSFilter
 HOST-SUFFIX,yessearches.com,AdGuardSDNSFilter
+HOST-SUFFIX,yessqnquavtzt.site,AdGuardSDNSFilter
 HOST-SUFFIX,yesss-a1at.mno.link,AdGuardSDNSFilter
 HOST-SUFFIX,yesterdaydefinitelycorrespondence.com,AdGuardSDNSFilter
 HOST-SUFFIX,yeszrgtanxjup.website,AdGuardSDNSFilter
@@ -207503,6 +207673,7 @@ HOST-SUFFIX,yfjfmx.scahealth.com,AdGuardSDNSFilter
 HOST-SUFFIX,yfkbdckdvrjvm.space,AdGuardSDNSFilter
 HOST-SUFFIX,yfldcanampeev.online,AdGuardSDNSFilter
 HOST-SUFFIX,yfmspbyxuljgs.site,AdGuardSDNSFilter
+HOST-SUFFIX,yfmuvqztbgbdf.site,AdGuardSDNSFilter
 HOST-SUFFIX,yfmwnkd1ti.com,AdGuardSDNSFilter
 HOST-SUFFIX,yfndvbod.docebo.com,AdGuardSDNSFilter
 HOST-SUFFIX,yfopaf.imwalking.de,AdGuardSDNSFilter
@@ -207894,6 +208065,7 @@ HOST-SUFFIX,ylakmr.expressionscatalog.com,AdGuardSDNSFilter
 HOST-SUFFIX,ylbcwkazxnmjp.online,AdGuardSDNSFilter
 HOST-SUFFIX,ylbikd.celefit.co.kr,AdGuardSDNSFilter
 HOST-SUFFIX,ylblrqhpurxxo.website,AdGuardSDNSFilter
+HOST-SUFFIX,yldcbiuwybuuf.online,AdGuardSDNSFilter
 HOST-SUFFIX,yldjcz.traditions-perigord.com,AdGuardSDNSFilter
 HOST-SUFFIX,yldmgrimg.net,AdGuardSDNSFilter
 HOST-SUFFIX,yldxtcgvchrck.site,AdGuardSDNSFilter
@@ -208590,6 +208762,7 @@ HOST-SUFFIX,yuppyads.com,AdGuardSDNSFilter
 HOST-SUFFIX,yurbefixblar.com,AdGuardSDNSFilter
 HOST-SUFFIX,yurivideo.com,AdGuardSDNSFilter
 HOST-SUFFIX,yurobl.rw-co.com,AdGuardSDNSFilter
+HOST-SUFFIX,yurunaeaglet.rest,AdGuardSDNSFilter
 HOST-SUFFIX,yuvgqzqyryszd.website,AdGuardSDNSFilter
 HOST-SUFFIX,yuvzqykxovtsg.website,AdGuardSDNSFilter
 HOST-SUFFIX,yuwbmzjqimdmn.space,AdGuardSDNSFilter
@@ -210266,6 +210439,7 @@ HOST-SUFFIX,znypnplxeanxw.online,AdGuardSDNSFilter
 HOST-SUFFIX,znzkcgjognscp.space,AdGuardSDNSFilter
 HOST-SUFFIX,znzoyrrgraazi.online,AdGuardSDNSFilter
 HOST-SUFFIX,znzuzc.ggagganara.com,AdGuardSDNSFilter
+HOST-SUFFIX,znzvqmmuvjufm.site,AdGuardSDNSFilter
 HOST-SUFFIX,zo.zeitgeist-outdoor.de,AdGuardSDNSFilter
 HOST-SUFFIX,zo7eijbeo2k.2o7fn6gvj2c6l971mhx88okj8x5.cyou,AdGuardSDNSFilter
 HOST-SUFFIX,zoaavvumyukwq.site,AdGuardSDNSFilter
@@ -211004,6 +211178,7 @@ HOST-SUFFIX,zxkzwcrsumucc.website,AdGuardSDNSFilter
 HOST-SUFFIX,zxlxb.12thman.com,AdGuardSDNSFilter
 HOST-SUFFIX,zxmivqazwtbxr.online,AdGuardSDNSFilter
 HOST-SUFFIX,zxmkhbsmmuikc.online,AdGuardSDNSFilter
+HOST-SUFFIX,zxobhtdmtlvem.site,AdGuardSDNSFilter
 HOST-SUFFIX,zxphiz.tech,AdGuardSDNSFilter
 HOST-SUFFIX,zxqdqf.rengas-online.com,AdGuardSDNSFilter
 HOST-SUFFIX,zxqpsa.lojasjckids.com.br,AdGuardSDNSFilter
@@ -211069,6 +211244,7 @@ HOST-SUFFIX,zymominachierastrose.cfd,AdGuardSDNSFilter
 HOST-SUFFIX,zymwr.warstic.com,AdGuardSDNSFilter
 HOST-SUFFIX,zynazcswjjssp.website,AdGuardSDNSFilter
 HOST-SUFFIX,zyokkt.sunnydazedecor.com,AdGuardSDNSFilter
+HOST-SUFFIX,zypclqtiairdj.online,AdGuardSDNSFilter
 HOST-SUFFIX,zypdunyryonff.online,AdGuardSDNSFilter
 HOST-SUFFIX,zypenetwork.com,AdGuardSDNSFilter
 HOST-SUFFIX,zyphylo.com,AdGuardSDNSFilter

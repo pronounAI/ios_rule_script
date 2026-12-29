@@ -1,11 +1,11 @@
 # NAME: Gemini
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-29 08:57:50
 # DOMAIN: 30
-# DOMAIN-SUFFIX: 32
+# DOMAIN-SUFFIX: 35
 # PROCESS-NAME: 3
-# TOTAL: 65
+# TOTAL: 68
 DOMAIN,aicode.clients.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN,aicode.googleapis.com
@@ -48,6 +48,7 @@ DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,flowmusic.app
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
@@ -67,6 +68,8 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,producer.ai
+DOMAIN-SUFFIX,riffusion.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe

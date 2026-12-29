@@ -1,14 +1,14 @@
 # NAME: Claude
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-29 08:57:50
 # DOMAIN: 8
-# DOMAIN-SUFFIX: 26
+# DOMAIN-SUFFIX: 24
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 1
 # IP-CIDR6: 1
 # IP-ASN: 1
-# TOTAL: 39
+# TOTAL: 37
 no_resolve: true
 domain_set:
   - anthropic-com.ghost.io
@@ -39,8 +39,6 @@ domain_suffix_set:
   - claudepages.dev
   - claudestudio.com
   - claudeusercontent.com
-  - intercom.io
-  - intercomcdn.com
   - modelcontextprotocol.com
   - modelcontextprotocol.io
   - modelcontextprotocol.net

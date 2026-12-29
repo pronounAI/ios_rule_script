@@ -8,18 +8,18 @@ Claude 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-27 06:46:44
+最后更新时间：2026-12-29 08:57:50
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 8 |
-| DOMAIN-SUFFIX | 26 |
+| DOMAIN-SUFFIX | 24 |
 | DOMAIN-KEYWORD | 2 |
 | IP-CIDR | 1 |
 | IP-CIDR6 | 1 |
 | IP-ASN | 1 |
 | PROCESS-NAME | 5 |
-| TOTAL | 44 |
+| TOTAL | 42 |
 
 ## QuantumultX
 

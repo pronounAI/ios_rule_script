@@ -1,10 +1,10 @@
 # NAME: Gemini
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-29 08:57:50
 # DOMAIN: 30
-# DOMAIN-SUFFIX: 32
-# TOTAL: 62
+# DOMAIN-SUFFIX: 35
+# TOTAL: 65
 domain_set:
   - aicode.clients.google.com
   - aicode.clients6.google.com
@@ -49,6 +49,7 @@ domain_suffix_set:
   - deepmind.google
   - flow.google
   - flow.google.com
+  - flowmusic.app
   - g.ai
   - gemini.google
   - gemini.google.com
@@ -68,4 +69,6 @@ domain_suffix_set:
   - opal.google
   - opal.google.com
   - proactivebackend-pa.googleapis.com
+  - producer.ai
+  - riffusion.com
   - stitch.withgoogle.com
