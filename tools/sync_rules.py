@@ -9,6 +9,9 @@ merges/dedupes them into a canonical rule set per category, and renders
 the four maintained clients in the original directory layout.
 
 Safety rules:
+- QuantumultX rendering drops IP-prefix domain keywords (for example
+  117.41.224.), which can never match there because pure-IP requests
+  skip host rules; Surge keeps them, where they match IP hostnames.
 - A category whose sources partly fail keeps its previous data merged in,
   so a dead upstream never silently deletes rules.
 - A category that would shrink below half of its previous size keeps the
