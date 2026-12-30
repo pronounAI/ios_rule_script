@@ -1,11 +1,12 @@
 # NAME: GitHub
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-30 08:36:09
 # DOMAIN: 28
 # DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 1
-# TOTAL: 65
+# DOMAIN-REGEX: 1
+# TOTAL: 66
 domain_set:
   - copilotprodattachments.blob.core.windows.net
   - github-api.arkoselabs.com
@@ -74,3 +75,5 @@ domain_suffix_set:
   - thegithubshop.com
 domain_keyword_set:
   - github
+domain_regex_set:
+  - ^productionresultssa\d+\.blob\.core\.windows\.net$

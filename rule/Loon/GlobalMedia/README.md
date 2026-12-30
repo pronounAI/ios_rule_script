@@ -8,12 +8,12 @@ GlobalMedia 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:22:03
+最后更新时间：2026-12-30 08:36:09
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 31 |
-| DOMAIN-SUFFIX | 1258 |
+| DOMAIN | 32 |
+| DOMAIN-SUFFIX | 1272 |
 | DOMAIN-KEYWORD | 29 |
 | DOMAIN-WILDCARD | 10 |
 | IP-CIDR | 918 |
@@ -21,7 +21,7 @@ GlobalMedia 规则由同步脚本自动生成，数据来自互联网公开的�
 | PROCESS-NAME | 3 |
 | USER-AGENT | 69 |
 | URL-REGEX | 1 |
-| TOTAL | 2325 |
+| TOTAL | 2340 |
 
 ## Loon
 

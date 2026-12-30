@@ -1,16 +1,16 @@
 # NAME: GlobalMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
-# HOST: 31
-# HOST-SUFFIX: 1258
+# UPDATED: 2026-12-30 08:36:09
+# HOST: 32
+# HOST-SUFFIX: 1272
 # HOST-KEYWORD: 29
 # HOST-WILDCARD: 10
 # IP-CIDR: 918
 # IP6-CIDR: 6
 # USER-AGENT: 69
 # URL-REGEX: 1
-# TOTAL: 2322
+# TOTAL: 2337
 HOST,akmcdnoversea-tw.inter.ptqy.gitv.tv,GlobalMedia
 HOST,api.okzy.tv,GlobalMedia
 HOST,apm-misaka.biliapi.net,GlobalMedia
@@ -31,6 +31,7 @@ HOST,hulu.com.c.footprint.net,GlobalMedia
 HOST,hulu.map.fastly.net,GlobalMedia
 HOST,images-daznservices-com.cdn.ampproject.org,GlobalMedia
 HOST,itvpnpmobile-a.akamaihd.net,GlobalMedia
+HOST,jnn-pa.googleapis.com,GlobalMedia
 HOST,ktpx.amazon.com,GlobalMedia
 HOST,news-client.apple.com,GlobalMedia
 HOST,news-edge.apple.com,GlobalMedia
@@ -1145,11 +1146,16 @@ HOST-SUFFIX,youtube.co.hu,GlobalMedia
 HOST-SUFFIX,youtube.co.id,GlobalMedia
 HOST-SUFFIX,youtube.co.il,GlobalMedia
 HOST-SUFFIX,youtube.co.in,GlobalMedia
+HOST-SUFFIX,youtube.co.it,GlobalMedia
 HOST-SUFFIX,youtube.co.jp,GlobalMedia
 HOST-SUFFIX,youtube.co.ke,GlobalMedia
 HOST-SUFFIX,youtube.co.kr,GlobalMedia
 HOST-SUFFIX,youtube.co.ma,GlobalMedia
+HOST-SUFFIX,youtube.co.me,GlobalMedia
+HOST-SUFFIX,youtube.co.ni,GlobalMedia
+HOST-SUFFIX,youtube.co.nl,GlobalMedia
 HOST-SUFFIX,youtube.co.nz,GlobalMedia
+HOST-SUFFIX,youtube.co.rs,GlobalMedia
 HOST-SUFFIX,youtube.co.th,GlobalMedia
 HOST-SUFFIX,youtube.co.tz,GlobalMedia
 HOST-SUFFIX,youtube.co.ug,GlobalMedia
@@ -1167,6 +1173,7 @@ HOST-SUFFIX,youtube.com.bo,GlobalMedia
 HOST-SUFFIX,youtube.com.br,GlobalMedia
 HOST-SUFFIX,youtube.com.by,GlobalMedia
 HOST-SUFFIX,youtube.com.co,GlobalMedia
+HOST-SUFFIX,youtube.com.cy,GlobalMedia
 HOST-SUFFIX,youtube.com.do,GlobalMedia
 HOST-SUFFIX,youtube.com.ec,GlobalMedia
 HOST-SUFFIX,youtube.com.ee,GlobalMedia
@@ -1180,6 +1187,7 @@ HOST-SUFFIX,youtube.com.hn,GlobalMedia
 HOST-SUFFIX,youtube.com.hr,GlobalMedia
 HOST-SUFFIX,youtube.com.jm,GlobalMedia
 HOST-SUFFIX,youtube.com.jo,GlobalMedia
+HOST-SUFFIX,youtube.com.kh,GlobalMedia
 HOST-SUFFIX,youtube.com.kw,GlobalMedia
 HOST-SUFFIX,youtube.com.lb,GlobalMedia
 HOST-SUFFIX,youtube.com.lv,GlobalMedia
@@ -1212,6 +1220,7 @@ HOST-SUFFIX,youtube.cr,GlobalMedia
 HOST-SUFFIX,youtube.cz,GlobalMedia
 HOST-SUFFIX,youtube.de,GlobalMedia
 HOST-SUFFIX,youtube.dk,GlobalMedia
+HOST-SUFFIX,youtube.ec,GlobalMedia
 HOST-SUFFIX,youtube.ee,GlobalMedia
 HOST-SUFFIX,youtube.es,GlobalMedia
 HOST-SUFFIX,youtube.fi,GlobalMedia
@@ -1221,8 +1230,10 @@ HOST-SUFFIX,youtube.googleapis.com,GlobalMedia
 HOST-SUFFIX,youtube.gr,GlobalMedia
 HOST-SUFFIX,youtube.gt,GlobalMedia
 HOST-SUFFIX,youtube.hk,GlobalMedia
+HOST-SUFFIX,youtube.hn,GlobalMedia
 HOST-SUFFIX,youtube.hr,GlobalMedia
 HOST-SUFFIX,youtube.hu,GlobalMedia
+HOST-SUFFIX,youtube.id,GlobalMedia
 HOST-SUFFIX,youtube.ie,GlobalMedia
 HOST-SUFFIX,youtube.in,GlobalMedia
 HOST-SUFFIX,youtube.iq,GlobalMedia
@@ -1233,6 +1244,7 @@ HOST-SUFFIX,youtube.jp,GlobalMedia
 HOST-SUFFIX,youtube.kr,GlobalMedia
 HOST-SUFFIX,youtube.kz,GlobalMedia
 HOST-SUFFIX,youtube.la,GlobalMedia
+HOST-SUFFIX,youtube.li,GlobalMedia
 HOST-SUFFIX,youtube.lk,GlobalMedia
 HOST-SUFFIX,youtube.lt,GlobalMedia
 HOST-SUFFIX,youtube.lu,GlobalMedia
@@ -1274,6 +1286,7 @@ HOST-SUFFIX,youtube.ua,GlobalMedia
 HOST-SUFFIX,youtube.ug,GlobalMedia
 HOST-SUFFIX,youtube.uy,GlobalMedia
 HOST-SUFFIX,youtube.vn,GlobalMedia
+HOST-SUFFIX,youtubebrandcast.com,GlobalMedia
 HOST-SUFFIX,youtubeeducation.com,GlobalMedia
 HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,GlobalMedia
 HOST-SUFFIX,youtubefanfest.com,GlobalMedia
@@ -1287,6 +1300,8 @@ HOST-SUFFIX,youtubego.in,GlobalMedia
 HOST-SUFFIX,youtubei.googleapis.com,GlobalMedia
 HOST-SUFFIX,youtubekids.com,GlobalMedia
 HOST-SUFFIX,youtubemobilesupport.com,GlobalMedia
+HOST-SUFFIX,youtubemusic.com,GlobalMedia
+HOST-SUFFIX,youtubetv.com,GlobalMedia
 HOST-SUFFIX,yt.be,GlobalMedia
 HOST-SUFFIX,ytimg.com,GlobalMedia
 HOST-SUFFIX,z5.app,GlobalMedia

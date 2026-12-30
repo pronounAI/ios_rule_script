@@ -1,15 +1,15 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-29 10:23:50
+# UPDATED: 2026-12-30 08:36:09
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29487
+# DOMAIN-SUFFIX: 29491
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # PROCESS-NAME: 1
 # USER-AGENT: 46
-# TOTAL: 29709
+# TOTAL: 29713
 DOMAIN,api.together.xyz
 DOMAIN,api.waqi.info
 DOMAIN,aqi.aqicn.org
@@ -13746,6 +13746,7 @@ DOMAIN-SUFFIX,institut-tibetain.org
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,instructables.com
 DOMAIN-SUFFIX,insuyo.xyz
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,intagram.com
 DOMAIN-SUFFIX,intagrm.com
 DOMAIN-SUFFIX,intc.com
@@ -15808,7 +15809,6 @@ DOMAIN-SUFFIX,louisvuitton.com
 DOMAIN-SUFFIX,lovable.app
 DOMAIN-SUFFIX,lovable.dev
 DOMAIN-SUFFIX,lovableproject.com
-DOMAIN-SUFFIX,lovart.ai
 DOMAIN-SUFFIX,love-sextoys.co.uk
 DOMAIN-SUFFIX,love4porn.com
 DOMAIN-SUFFIX,love6.tv
@@ -17998,6 +17998,7 @@ DOMAIN-SUFFIX,namgyalmonastery.org
 DOMAIN-SUFFIX,namsisi.com
 DOMAIN-SUFFIX,namu.wiki
 DOMAIN-SUFFIX,nan-net.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nanonamad.com
 DOMAIN-SUFFIX,nanopool.org
 DOMAIN-SUFFIX,nantobank.co.jp
@@ -21629,6 +21630,7 @@ DOMAIN-SUFFIX,regex101.com
 DOMAIN-SUFFIX,regiongold.com
 DOMAIN-SUFFIX,registerhulu.com
 DOMAIN-SUFFIX,registeridm.com
+DOMAIN-SUFFIX,regprivate.ru
 DOMAIN-SUFFIX,reimu.net
 DOMAIN-SUFFIX,reiporno.com
 DOMAIN-SUFFIX,relateiq.com
@@ -26004,6 +26006,7 @@ DOMAIN-SUFFIX,usus.cc
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
 DOMAIN-SUFFIX,utdstc.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,utopianpal.com
 DOMAIN-SUFFIX,uu-gg.com
 DOMAIN-SUFFIX,uug22.com
@@ -27600,6 +27603,7 @@ DOMAIN-SUFFIX,willyporn.com
 DOMAIN-SUFFIX,wilsoncenter.org
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,windows-int.net
+DOMAIN-SUFFIX,windows-ppe.net
 DOMAIN-SUFFIX,windows.nl
 DOMAIN-SUFFIX,windows8.hk
 DOMAIN-SUFFIX,windowsazure.com

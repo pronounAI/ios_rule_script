@@ -1,9 +1,9 @@
 # NAME: GlobalMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 16:17:39
-# DOMAIN: 31
-# DOMAIN-SUFFIX: 1258
+# UPDATED: 2026-12-30 08:36:09
+# DOMAIN: 32
+# DOMAIN-SUFFIX: 1272
 # DOMAIN-KEYWORD: 29
 # DOMAIN-WILDCARD: 10
 # IP-CIDR: 918
@@ -11,7 +11,7 @@
 # PROCESS-NAME: 3
 # USER-AGENT: 69
 # URL-REGEX: 1
-# TOTAL: 2325
+# TOTAL: 2340
 .112263.com
 .20thcenturystudios.com.au
 .20thcenturystudios.com.br
@@ -1115,11 +1115,16 @@
 .youtube.co.id
 .youtube.co.il
 .youtube.co.in
+.youtube.co.it
 .youtube.co.jp
 .youtube.co.ke
 .youtube.co.kr
 .youtube.co.ma
+.youtube.co.me
+.youtube.co.ni
+.youtube.co.nl
 .youtube.co.nz
+.youtube.co.rs
 .youtube.co.th
 .youtube.co.tz
 .youtube.co.ug
@@ -1137,6 +1142,7 @@
 .youtube.com.br
 .youtube.com.by
 .youtube.com.co
+.youtube.com.cy
 .youtube.com.do
 .youtube.com.ec
 .youtube.com.ee
@@ -1150,6 +1156,7 @@
 .youtube.com.hr
 .youtube.com.jm
 .youtube.com.jo
+.youtube.com.kh
 .youtube.com.kw
 .youtube.com.lb
 .youtube.com.lv
@@ -1182,6 +1189,7 @@
 .youtube.cz
 .youtube.de
 .youtube.dk
+.youtube.ec
 .youtube.ee
 .youtube.es
 .youtube.fi
@@ -1191,8 +1199,10 @@
 .youtube.gr
 .youtube.gt
 .youtube.hk
+.youtube.hn
 .youtube.hr
 .youtube.hu
+.youtube.id
 .youtube.ie
 .youtube.in
 .youtube.iq
@@ -1203,6 +1213,7 @@
 .youtube.kr
 .youtube.kz
 .youtube.la
+.youtube.li
 .youtube.lk
 .youtube.lt
 .youtube.lu
@@ -1244,6 +1255,7 @@
 .youtube.ug
 .youtube.uy
 .youtube.vn
+.youtubebrandcast.com
 .youtubeeducation.com
 .youtubeembeddedplayer.googleapis.com
 .youtubefanfest.com
@@ -1257,6 +1269,8 @@
 .youtubei.googleapis.com
 .youtubekids.com
 .youtubemobilesupport.com
+.youtubemusic.com
+.youtubetv.com
 .yt.be
 .ytimg.com
 .z5.app
@@ -1290,6 +1304,7 @@ hulu.com.c.footprint.net
 hulu.map.fastly.net
 images-daznservices-com.cdn.ampproject.org
 itvpnpmobile-a.akamaihd.net
+jnn-pa.googleapis.com
 ktpx.amazon.com
 news-client.apple.com
 news-edge.apple.com

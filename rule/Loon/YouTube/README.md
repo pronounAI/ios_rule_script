@@ -8,18 +8,18 @@ YouTube 规则由同步脚本自动生成，数据来自互联网公开的开源
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:17:39
+最后更新时间：2026-12-30 08:36:09
 
 | 类型 | 数量(条) |
 | ---- | ---- |
-| DOMAIN | 1 |
-| DOMAIN-SUFFIX | 179 |
+| DOMAIN | 3 |
+| DOMAIN-SUFFIX | 192 |
 | DOMAIN-KEYWORD | 1 |
 | DOMAIN-WILDCARD | 3 |
 | IP-CIDR | 2 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 7 |
-| TOTAL | 194 |
+| TOTAL | 209 |
 
 ## Loon
 

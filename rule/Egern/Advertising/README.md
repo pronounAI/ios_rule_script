@@ -8,18 +8,18 @@ Advertising 规则由同步脚本自动生成，数据来自互联网公开的�
 
 ## 规则统计
 
-最后更新时间：2026-12-29 10:23:50
+最后更新时间：2026-12-30 08:36:09
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 3582 |
-| DOMAIN-SUFFIX | 299248 |
+| DOMAIN-SUFFIX | 299664 |
 | DOMAIN-KEYWORD | 122 |
 | IP-CIDR | 450 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 303419 |
+| TOTAL | 303835 |
 
 ## Egern
 

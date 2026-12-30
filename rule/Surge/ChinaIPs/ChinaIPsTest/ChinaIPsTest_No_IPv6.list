@@ -1,10 +1,10 @@
 # NAME: ChinaIPsTest
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-28 23:55:27
-# IP-CIDR: 7182
+# UPDATED: 2026-12-30 08:36:09
+# IP-CIDR: 7179
 # IP-ASN: 5231
-# TOTAL: 12413
+# TOTAL: 12410
 IP-CIDR,1.0.1.0/24,no-resolve
 IP-CIDR,1.0.2.0/23,no-resolve
 IP-CIDR,1.0.32.0/19,no-resolve
@@ -3165,7 +3165,6 @@ IP-CIDR,122.10.240.0/22,no-resolve
 IP-CIDR,122.10.244.0/23,no-resolve
 IP-CIDR,122.10.247.0/24,no-resolve
 IP-CIDR,122.10.250.0/23,no-resolve
-IP-CIDR,122.10.91.0/24,no-resolve
 IP-CIDR,122.102.0.0/20,no-resolve
 IP-CIDR,122.102.64.0/19,no-resolve
 IP-CIDR,122.11.0.0/17,no-resolve
@@ -4137,8 +4136,6 @@ IP-CIDR,175.24.0.0/14,no-resolve
 IP-CIDR,175.30.0.0/15,no-resolve
 IP-CIDR,175.42.0.0/15,no-resolve
 IP-CIDR,175.44.0.0/16,no-resolve
-IP-CIDR,175.45.177.0/24,no-resolve
-IP-CIDR,175.45.179.0/24,no-resolve
 IP-CIDR,175.46.0.0/15,no-resolve
 IP-CIDR,175.48.0.0/12,no-resolve
 IP-CIDR,175.64.0.0/11,no-resolve

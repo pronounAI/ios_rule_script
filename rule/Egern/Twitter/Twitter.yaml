@@ -1,12 +1,15 @@
 # NAME: Twitter
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-30 08:36:09
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 27
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 8
-# TOTAL: 36
+# TOTAL: 37
 no_resolve: true
+domain_set:
+  - o30969.ingest.us.sentry.io
 domain_suffix_set:
   - ads-twitter.com
   - cms-twdigitalassets.com

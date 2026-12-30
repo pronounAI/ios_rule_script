@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoIP
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-28 23:55:27
+# UPDATED: 2026-12-30 08:36:09
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115474
+# DOMAIN-SUFFIX: 115510
 # DOMAIN-KEYWORD: 249
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8304
@@ -11,7 +11,7 @@
 # IP-ASN: 5231
 # USER-AGENT: 68
 # URL-REGEX: 1
-# TOTAL: 134143
+# TOTAL: 134179
 no_resolve: true
 domain_set:
   - 1-fss24-s0.streamhoster.com
@@ -5088,6 +5088,7 @@ domain_suffix_set:
   - 4007123123.com
   - 4007777958.com
   - 4008-197-197.com
+  - 4008-517-517.cn
   - 4008000000.com
   - 4008005216.com
   - 4008075595.com
@@ -10510,6 +10511,7 @@ domain_suffix_set:
   - acwlkj.com
   - acxk.net
   - acxxg.com
+  - ad-cdn.qtfm.cn
   - ad-cn.net
   - ad-diamond.cn
   - ad-diamond.com
@@ -10518,6 +10520,7 @@ domain_suffix_set:
   - ad-squirrel.com
   - ad-survey.com
   - ad-young.com
+  - ad.qtfm.cn
   - ad2b0298510251.beer
   - ad321.cc
   - ad5.com
@@ -10598,6 +10601,7 @@ domain_suffix_set:
   - adl163.com
   - adl888.com
   - adlainortye.com
+  - adlaunch.qtfm.cn
   - adlefee.com
   - adlefei.com
   - adlingsi.com
@@ -10654,6 +10658,7 @@ domain_suffix_set:
   - adqtt.net
   - adquan.com
   - adrkwai.com
+  - ads.unitychina.cn
   - ads.wteam.xyz
   - ads1.lfengmobile.com
   - ads66.com
@@ -12307,6 +12312,10 @@ domain_suffix_set:
   - allrace.com
   - allred.vip
   - allsafeip.com
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsm.com
   - allsaintsmusic.com
   - allschool.com
   - allschoolcdn.com
@@ -12410,6 +12419,7 @@ domain_suffix_set:
   - amazonnow.com.cn
   - amazonprimevideo.cn
   - amazonprimevideo.com.cn
+  - amazonwebservices.cn
   - amazonwebservices.com.cn
   - amazonworkdocs.cn
   - amazonworkdocs.com.cn
@@ -12497,6 +12507,7 @@ domain_suffix_set:
   - amzkeys.com
   - amzmm.com
   - amzndns-cn.biz
+  - amzndns-cn.cn
   - amzndns-cn.com
   - amzndns-cn.net
   - amzqazc.com
@@ -13639,6 +13650,9 @@ domain_suffix_set:
   - aso114.com
   - aso120.com
   - asoasm.com
+  - asofme.com
+  - asofone.com
+  - asofone.xyz
   - asosde.com
   - asosoaiid.com
   - asp168.com
@@ -14615,6 +14629,7 @@ domain_suffix_set:
   - baiduxiaodai.com
   - baiduxiaoshuo.com
   - baiduyangguang.org
+  - baiduyijian.com
   - baiduyun.com
   - baiduyun.wiki
   - baiduyuncdn.cn
@@ -20337,6 +20352,7 @@ domain_suffix_set:
   - cddscj.com
   - cddsgk.com
   - cddwlkj.com
+  - cddyjy.com
   - cdea4d2cb10261.beer
   - cdeaa.com
   - cded23c0b11011.beer
@@ -21079,6 +21095,8 @@ domain_suffix_set:
   - cftcredit.com
   - cftea.com
   - cftecgroup.com
+  - cftest5.cn
+  - cftest6.cn
   - cftest7.com
   - cftest8.com
   - cftsupport.com
@@ -21164,6 +21182,7 @@ domain_suffix_set:
   - cgris.net
   - cgrpark.com
   - cgrzzl.com
+  - cgsan.com
   - cgsec.com
   - cgsfusion.com
   - cgsoft.net
@@ -24182,6 +24201,7 @@ domain_suffix_set:
   - cloudflare-cn.com
   - cloudflare.fun
   - cloudflareanycast.net
+  - cloudflarechina.cn
   - cloudflarecn.net
   - cloudflareglobal.net
   - cloudflareinsights-cn.com
@@ -27926,6 +27946,7 @@ domain_suffix_set:
   - cyservice.cn
   - cysq.com
   - cystool.com
+  - cysuo.com
   - cyswkj.com
   - cyswxa.com
   - cysy-cn.com
@@ -31325,6 +31346,7 @@ domain_suffix_set:
   - doubao-dev.com
   - doubao.cn
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubaozhidao.com
@@ -59733,6 +59755,7 @@ domain_suffix_set:
   - kdclub.net
   - kdcnu.com
   - kdf.ink
+  - kdgalaxy.com
   - kdgcsoft.com
   - kdhaf.com
   - kdhj-edu.net
@@ -64471,6 +64494,7 @@ domain_suffix_set:
   - log-research.com
   - logacg.com
   - logclub.com
+  - logger.qmai.cn
   - logi.im
   - logi100.com
   - logicdsp.com
@@ -64763,6 +64787,7 @@ domain_suffix_set:
   - lousj.com
   - lousw.com
   - louyue.com
+  - lovart.ai
   - lovcuty.com
   - love-freedom.com
   - love-math-edu.com
@@ -66909,8 +66934,10 @@ domain_suffix_set:
   - mcchcdn.com
   - mccshhospital.com
   - mcd.cc
+  - mcd.cn
   - mcdchina.net
   - mcdemo.show
+  - mcdonalds.com.cn
   - mcdsusan.com
   - mcdvisa.com
   - mcearnmore.com
@@ -72741,6 +72768,8 @@ domain_suffix_set:
   - ntmlxm.com
   - ntmyexp.com
   - ntp.felixc.at
+  - ntp.ntsc.ac.cn
+  - ntp.org.cn
   - ntp123.com
   - ntpcb.com
   - ntpcn.com
@@ -77239,6 +77268,7 @@ domain_suffix_set:
   - qianwanku.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - qianxiangbank.com
   - qianxibj.net
   - qianximiye.com
@@ -87326,6 +87356,8 @@ domain_suffix_set:
   - spisec.com
   - spiwcn.com
   - spjiance.com
+  - splash-ads.cdn.unity.cn
+  - splash-ads.unitychina.cn
   - splaybow.com
   - splayer.work
   - spldlkj.com
@@ -87681,6 +87713,7 @@ domain_suffix_set:
   - starbaby.cc
   - starbaby.com
   - starbaysoft.com
+  - starbucks.com.cn
   - starcharge.com
   - stardata360.com
   - starde.net
@@ -91425,6 +91458,7 @@ domain_suffix_set:
   - tencentcloudlab.com
   - tencentcloudlive.cn
   - tencentcloudlive.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudmq.cn
   - tencentcloudmq.com
@@ -95613,6 +95647,8 @@ domain_suffix_set:
   - unitree.work
   - unittec.com
   - unitweld.com
+  - unityads.unity.cn
+  - unityads.unitychina.cn
   - unitymanual.com
   - univ-bio.com
   - university-hr.com

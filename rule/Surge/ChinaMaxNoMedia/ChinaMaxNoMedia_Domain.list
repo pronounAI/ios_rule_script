@@ -1,9 +1,9 @@
 # NAME: ChinaMaxNoMedia
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-28 23:55:27
+# UPDATED: 2026-12-30 08:36:09
 # DOMAIN: 502
-# DOMAIN-SUFFIX: 115239
+# DOMAIN-SUFFIX: 115275
 # DOMAIN-KEYWORD: 247
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8314
@@ -13,7 +13,7 @@
 # PROCESS-NAME: 14
 # USER-AGENT: 67
 # URL-REGEX: 1
-# TOTAL: 133901
+# TOTAL: 133937
 .0.zone
 .00.net
 .000.link
@@ -4582,6 +4582,7 @@
 .4007123123.com
 .4007777958.com
 .4008-197-197.com
+.4008-517-517.cn
 .4008000000.com
 .4008005216.com
 .4008075595.com
@@ -9992,6 +9993,7 @@
 .acwlkj.com
 .acxk.net
 .acxxg.com
+.ad-cdn.qtfm.cn
 .ad-cn.net
 .ad-diamond.cn
 .ad-diamond.com
@@ -10000,6 +10002,7 @@
 .ad-squirrel.com
 .ad-survey.com
 .ad-young.com
+.ad.qtfm.cn
 .ad2b0298510251.beer
 .ad321.cc
 .ad5.com
@@ -10080,6 +10083,7 @@
 .adl163.com
 .adl888.com
 .adlainortye.com
+.adlaunch.qtfm.cn
 .adlefee.com
 .adlefei.com
 .adlingsi.com
@@ -10136,6 +10140,7 @@
 .adqtt.net
 .adquan.com
 .adrkwai.com
+.ads.unitychina.cn
 .ads.wteam.xyz
 .ads66.com
 .ads8.com
@@ -11782,6 +11787,10 @@
 .allrace.com
 .allred.vip
 .allsafeip.com
+.allsaints.group
+.allsaints.site
+.allsaints.tv
+.allsaintsm.com
 .allsaintsmusic.com
 .allschool.com
 .allschoolcdn.com
@@ -11885,6 +11894,7 @@
 .amazonnow.com.cn
 .amazonprimevideo.cn
 .amazonprimevideo.com.cn
+.amazonwebservices.cn
 .amazonwebservices.com.cn
 .amazonworkdocs.cn
 .amazonworkdocs.com.cn
@@ -11972,6 +11982,7 @@
 .amzkeys.com
 .amzmm.com
 .amzndns-cn.biz
+.amzndns-cn.cn
 .amzndns-cn.com
 .amzndns-cn.net
 .amzqazc.com
@@ -13110,6 +13121,9 @@
 .aso114.com
 .aso120.com
 .asoasm.com
+.asofme.com
+.asofone.com
+.asofone.xyz
 .asosde.com
 .asosoaiid.com
 .asp168.com
@@ -14084,6 +14098,7 @@
 .baiduxiaodai.com
 .baiduxiaoshuo.com
 .baiduyangguang.org
+.baiduyijian.com
 .baiduyun.com
 .baiduyun.wiki
 .baiduyuncdn.cn
@@ -19755,6 +19770,7 @@
 .cddscj.com
 .cddsgk.com
 .cddwlkj.com
+.cddyjy.com
 .cdea4d2cb10261.beer
 .cdeaa.com
 .cded23c0b11011.beer
@@ -20497,6 +20513,8 @@
 .cftcredit.com
 .cftea.com
 .cftecgroup.com
+.cftest5.cn
+.cftest6.cn
 .cftest7.com
 .cftest8.com
 .cftsupport.com
@@ -20582,6 +20600,7 @@
 .cgris.net
 .cgrpark.com
 .cgrzzl.com
+.cgsan.com
 .cgsec.com
 .cgsfusion.com
 .cgsoft.net
@@ -23595,6 +23614,7 @@
 .cloudflare-cn.com
 .cloudflare.fun
 .cloudflareanycast.net
+.cloudflarechina.cn
 .cloudflarecn.net
 .cloudflareglobal.net
 .cloudflareinsights-cn.com
@@ -27332,6 +27352,7 @@
 .cyservice.cn
 .cysq.com
 .cystool.com
+.cysuo.com
 .cyswkj.com
 .cyswxa.com
 .cysy-cn.com
@@ -30719,6 +30740,7 @@
 .doubao-dev.com
 .doubao.cn
 .doubao.com
+.doubao.link
 .doubaoapps.com
 .doubaocdn.com
 .doubaozhidao.com
@@ -59093,6 +59115,7 @@
 .kdclub.net
 .kdcnu.com
 .kdf.ink
+.kdgalaxy.com
 .kdgcsoft.com
 .kdhaf.com
 .kdhj-edu.net
@@ -63818,6 +63841,7 @@
 .log-research.com
 .logacg.com
 .logclub.com
+.logger.qmai.cn
 .logi.im
 .logi100.com
 .logicdsp.com
@@ -64110,6 +64134,7 @@
 .lousj.com
 .lousw.com
 .louyue.com
+.lovart.ai
 .lovcuty.com
 .love-freedom.com
 .love-math-edu.com
@@ -66253,8 +66278,10 @@
 .mcchcdn.com
 .mccshhospital.com
 .mcd.cc
+.mcd.cn
 .mcdchina.net
 .mcdemo.show
+.mcdonalds.com.cn
 .mcdsusan.com
 .mcdvisa.com
 .mcearnmore.com
@@ -72078,6 +72105,8 @@
 .ntmlxm.com
 .ntmyexp.com
 .ntp.felixc.at
+.ntp.ntsc.ac.cn
+.ntp.org.cn
 .ntp123.com
 .ntpcb.com
 .ntpcn.com
@@ -76562,6 +76591,7 @@
 .qianwanku.com
 .qianwen.com
 .qianwenai.com
+.qianwenaiapi.com
 .qianxiangbank.com
 .qianxibj.net
 .qianximiye.com
@@ -86636,6 +86666,8 @@
 .spisec.com
 .spiwcn.com
 .spjiance.com
+.splash-ads.cdn.unity.cn
+.splash-ads.unitychina.cn
 .splaybow.com
 .splayer.work
 .spldlkj.com
@@ -86991,6 +87023,7 @@
 .starbaby.cc
 .starbaby.com
 .starbaysoft.com
+.starbucks.com.cn
 .starcharge.com
 .stardata360.com
 .starde.net
@@ -90732,6 +90765,7 @@
 .tencentcloudlab.com
 .tencentcloudlive.cn
 .tencentcloudlive.com
+.tencentcloudmaas.com
 .tencentcloudmarket.com
 .tencentcloudmq.cn
 .tencentcloudmq.com
@@ -94915,6 +94949,8 @@
 .unitree.work
 .unittec.com
 .unitweld.com
+.unityads.unity.cn
+.unityads.unitychina.cn
 .unitymanual.com
 .univ-bio.com
 .university-hr.com

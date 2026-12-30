@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-29 10:23:50
+# UPDATED: 2026-12-30 08:36:09
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29487
+# DOMAIN-SUFFIX: 29491
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 29708
+# TOTAL: 29712
 no_resolve: true
 domain_set:
   - api.together.xyz
@@ -13748,6 +13748,7 @@ domain_suffix_set:
   - instituteofwar.org
   - instructables.com
   - insuyo.xyz
+  - int-azure-api.net
   - intagram.com
   - intagrm.com
   - intc.com
@@ -15810,7 +15811,6 @@ domain_suffix_set:
   - lovable.app
   - lovable.dev
   - lovableproject.com
-  - lovart.ai
   - love-sextoys.co.uk
   - love4porn.com
   - love6.tv
@@ -18000,6 +18000,7 @@ domain_suffix_set:
   - namsisi.com
   - namu.wiki
   - nan-net.com
+  - nano.org
   - nanonamad.com
   - nanopool.org
   - nantobank.co.jp
@@ -21631,6 +21632,7 @@ domain_suffix_set:
   - regiongold.com
   - registerhulu.com
   - registeridm.com
+  - regprivate.ru
   - reimu.net
   - reiporno.com
   - relateiq.com
@@ -26006,6 +26008,7 @@ domain_suffix_set:
   - usvimosquito.com
   - usvimosquitoproject.com
   - utdstc.com
+  - utopia.cool
   - utopianpal.com
   - uu-gg.com
   - uug22.com
@@ -27602,6 +27605,7 @@ domain_suffix_set:
   - wilsoncenter.org
   - wimpmusic.com
   - windows-int.net
+  - windows-ppe.net
   - windows.nl
   - windows8.hk
   - windowsazure.com

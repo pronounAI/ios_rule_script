@@ -1,11 +1,13 @@
 # NAME: Twitter
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-30 08:36:09
+# HOST: 1
 # HOST-SUFFIX: 27
 # HOST-KEYWORD: 1
 # IP-CIDR: 8
-# TOTAL: 36
+# TOTAL: 37
+HOST,o30969.ingest.us.sentry.io,Twitter
 HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter

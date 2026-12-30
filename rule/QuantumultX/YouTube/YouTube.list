@@ -1,15 +1,17 @@
 # NAME: YouTube
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
-# HOST: 1
-# HOST-SUFFIX: 179
+# UPDATED: 2026-12-30 08:36:09
+# HOST: 3
+# HOST-SUFFIX: 192
 # HOST-KEYWORD: 1
 # HOST-WILDCARD: 3
 # IP-CIDR: 2
 # IP6-CIDR: 1
 # USER-AGENT: 7
-# TOTAL: 194
+# TOTAL: 209
+HOST,jnn-pa.googleapis.com,YouTube
+HOST,wide-youtube.l.google.com,YouTube
 HOST,yt3.googleusercontent.com,YouTube
 HOST-SUFFIX,ggpht.cn,YouTube
 HOST-SUFFIX,ggpht.com,YouTube
@@ -17,7 +19,6 @@ HOST-SUFFIX,googlevideo.com,YouTube
 HOST-SUFFIX,gvt1.com,YouTube
 HOST-SUFFIX,gvt2.com,YouTube
 HOST-SUFFIX,video.google.com,YouTube
-HOST-SUFFIX,wide-youtube.l.google.com,YouTube
 HOST-SUFFIX,withyoutube.com,YouTube
 HOST-SUFFIX,youtu.be,YouTube
 HOST-SUFFIX,youtube-3rd-party.com,YouTube
@@ -46,11 +47,16 @@ HOST-SUFFIX,youtube.co.hu,YouTube
 HOST-SUFFIX,youtube.co.id,YouTube
 HOST-SUFFIX,youtube.co.il,YouTube
 HOST-SUFFIX,youtube.co.in,YouTube
+HOST-SUFFIX,youtube.co.it,YouTube
 HOST-SUFFIX,youtube.co.jp,YouTube
 HOST-SUFFIX,youtube.co.ke,YouTube
 HOST-SUFFIX,youtube.co.kr,YouTube
 HOST-SUFFIX,youtube.co.ma,YouTube
+HOST-SUFFIX,youtube.co.me,YouTube
+HOST-SUFFIX,youtube.co.ni,YouTube
+HOST-SUFFIX,youtube.co.nl,YouTube
 HOST-SUFFIX,youtube.co.nz,YouTube
+HOST-SUFFIX,youtube.co.rs,YouTube
 HOST-SUFFIX,youtube.co.th,YouTube
 HOST-SUFFIX,youtube.co.tz,YouTube
 HOST-SUFFIX,youtube.co.ug,YouTube
@@ -68,6 +74,7 @@ HOST-SUFFIX,youtube.com.bo,YouTube
 HOST-SUFFIX,youtube.com.br,YouTube
 HOST-SUFFIX,youtube.com.by,YouTube
 HOST-SUFFIX,youtube.com.co,YouTube
+HOST-SUFFIX,youtube.com.cy,YouTube
 HOST-SUFFIX,youtube.com.do,YouTube
 HOST-SUFFIX,youtube.com.ec,YouTube
 HOST-SUFFIX,youtube.com.ee,YouTube
@@ -81,6 +88,7 @@ HOST-SUFFIX,youtube.com.hn,YouTube
 HOST-SUFFIX,youtube.com.hr,YouTube
 HOST-SUFFIX,youtube.com.jm,YouTube
 HOST-SUFFIX,youtube.com.jo,YouTube
+HOST-SUFFIX,youtube.com.kh,YouTube
 HOST-SUFFIX,youtube.com.kw,YouTube
 HOST-SUFFIX,youtube.com.lb,YouTube
 HOST-SUFFIX,youtube.com.lv,YouTube
@@ -113,6 +121,7 @@ HOST-SUFFIX,youtube.cr,YouTube
 HOST-SUFFIX,youtube.cz,YouTube
 HOST-SUFFIX,youtube.de,YouTube
 HOST-SUFFIX,youtube.dk,YouTube
+HOST-SUFFIX,youtube.ec,YouTube
 HOST-SUFFIX,youtube.ee,YouTube
 HOST-SUFFIX,youtube.es,YouTube
 HOST-SUFFIX,youtube.fi,YouTube
@@ -122,8 +131,10 @@ HOST-SUFFIX,youtube.googleapis.com,YouTube
 HOST-SUFFIX,youtube.gr,YouTube
 HOST-SUFFIX,youtube.gt,YouTube
 HOST-SUFFIX,youtube.hk,YouTube
+HOST-SUFFIX,youtube.hn,YouTube
 HOST-SUFFIX,youtube.hr,YouTube
 HOST-SUFFIX,youtube.hu,YouTube
+HOST-SUFFIX,youtube.id,YouTube
 HOST-SUFFIX,youtube.ie,YouTube
 HOST-SUFFIX,youtube.in,YouTube
 HOST-SUFFIX,youtube.iq,YouTube
@@ -134,6 +145,7 @@ HOST-SUFFIX,youtube.jp,YouTube
 HOST-SUFFIX,youtube.kr,YouTube
 HOST-SUFFIX,youtube.kz,YouTube
 HOST-SUFFIX,youtube.la,YouTube
+HOST-SUFFIX,youtube.li,YouTube
 HOST-SUFFIX,youtube.lk,YouTube
 HOST-SUFFIX,youtube.lt,YouTube
 HOST-SUFFIX,youtube.lu,YouTube
@@ -175,6 +187,7 @@ HOST-SUFFIX,youtube.ua,YouTube
 HOST-SUFFIX,youtube.ug,YouTube
 HOST-SUFFIX,youtube.uy,YouTube
 HOST-SUFFIX,youtube.vn,YouTube
+HOST-SUFFIX,youtubebrandcast.com,YouTube
 HOST-SUFFIX,youtubeeducation.com,YouTube
 HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,YouTube
 HOST-SUFFIX,youtubefanfest.com,YouTube
@@ -188,6 +201,8 @@ HOST-SUFFIX,youtubego.in,YouTube
 HOST-SUFFIX,youtubei.googleapis.com,YouTube
 HOST-SUFFIX,youtubekids.com,YouTube
 HOST-SUFFIX,youtubemobilesupport.com,YouTube
+HOST-SUFFIX,youtubemusic.com,YouTube
+HOST-SUFFIX,youtubetv.com,YouTube
 HOST-SUFFIX,yt.be,YouTube
 HOST-SUFFIX,ytimg.com,YouTube
 HOST-KEYWORD,youtube,YouTube
