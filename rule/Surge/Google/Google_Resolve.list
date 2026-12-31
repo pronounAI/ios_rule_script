@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-27 06:46:44
+# UPDATED: 2026-12-31 08:27:52
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 744
+# DOMAIN-SUFFIX: 745
 # DOMAIN-KEYWORD: 8
 # IP-CIDR: 2
 # PROCESS-NAME: 8
 # USER-AGENT: 3
-# TOTAL: 768
+# TOTAL: 769
 DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
 DOMAIN,voice.telephony.goog
@@ -296,6 +296,7 @@ DOMAIN-SUFFIX,google-analytics.com
 DOMAIN-SUFFIX,google-syndication.com
 DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,google.ae
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.al
 DOMAIN-SUFFIX,google.am
 DOMAIN-SUFFIX,google.as

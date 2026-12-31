@@ -1,13 +1,13 @@
 # NAME: Microsoft
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-20 12:14:32
+# UPDATED: 2026-12-31 08:27:52
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 713
+# DOMAIN-SUFFIX: 715
 # DOMAIN-KEYWORD: 49
 # DOMAIN-WILDCARD: 2
 # USER-AGENT: 3
-# TOTAL: 769
+# TOTAL: 771
 domain_set:
   - aurora-customization-usw2.lithium.com
   - vsmarketplacebadge.apphb.com
@@ -108,6 +108,7 @@ domain_suffix_set:
   - azurecosmosdb.net
   - azurecr-test.cn
   - azurecr.cn
+  - azurecr.io
   - azuredatabricks.net
   - azuredevopslaunch.com
   - azuredigitaltwin.com
@@ -275,6 +276,7 @@ domain_suffix_set:
   - img-s-msn-com.akamaized.net
   - ingads.com
   - insiderdevtour.com
+  - int-azure-api.net
   - internetexplorer.co
   - internetexplorer.com
   - intunewiki.com

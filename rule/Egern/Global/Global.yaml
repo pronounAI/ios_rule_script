@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-30 08:36:09
+# UPDATED: 2026-12-31 08:27:52
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29491
+# DOMAIN-SUFFIX: 29497
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 29712
+# TOTAL: 29718
 no_resolve: true
 domain_set:
   - api.together.xyz
@@ -1044,6 +1044,7 @@ domain_suffix_set:
   - adpornu.xyz
   - ads.yandex
   - adsadvisor.io
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -4199,6 +4200,7 @@ domain_suffix_set:
   - blurams.com
   - blylq.buzz
   - blz-contentstack.com
+  - blzstatic.com
   - bm-bank.ru
   - bmdru.com
   - bmfinn.com
@@ -18897,6 +18899,7 @@ domain_suffix_set:
   - nudelive.com
   - nudematurewomenpics.com
   - nudemilfporn.com
+  - nudeov.com
   - nudes7.com
   - nudespree.com
   - nudeteen.org
@@ -20972,6 +20975,7 @@ domain_suffix_set:
   - prostores.com
   - prostudiobeatscybersale.com
   - prothots.com
+  - protobuf.dev
   - proton.me
   - protondb.com
   - protonmail.ch
@@ -22345,6 +22349,7 @@ domain_suffix_set:
   - screenwisetrendspanel.com
   - screw-my-wife.com
   - scribd.com
+  - scriptcat.org
   - scripts-for-ucoz.ru
   - scriptspot.com
   - scrolller.com
@@ -26765,6 +26770,7 @@ domain_suffix_set:
   - vmwservices.com
   - vmwxw.com
   - vnanchoi.ca
+  - vneshtbank.ru
   - vnet.link
   - vnware.net
   - voa.gov

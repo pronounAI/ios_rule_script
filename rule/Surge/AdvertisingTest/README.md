@@ -8,18 +8,18 @@ AdvertisingTest 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-30 08:36:09
+最后更新时间：2026-12-31 08:27:52
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 1905 |
-| DOMAIN-SUFFIX | 345662 |
+| DOMAIN-SUFFIX | 346065 |
 | DOMAIN-KEYWORD | 128 |
 | IP-CIDR | 473 |
 | IP-CIDR6 | 1 |
 | USER-AGENT | 1 |
 | URL-REGEX | 15 |
-| TOTAL | 348185 |
+| TOTAL | 348588 |
 
 ## Surge
 

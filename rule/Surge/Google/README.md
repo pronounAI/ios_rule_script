@@ -8,18 +8,18 @@ Google 规则由同步脚本自动生成，数据来自互联网公开的开源�
 
 ## 规则统计
 
-最后更新时间：2026-12-27 06:46:44
+最后更新时间：2026-12-31 08:27:52
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 3 |
-| DOMAIN-SUFFIX | 744 |
+| DOMAIN-SUFFIX | 745 |
 | DOMAIN-KEYWORD | 8 |
 | DOMAIN-REGEX | 2 |
 | IP-CIDR | 2 |
 | PROCESS-NAME | 8 |
 | USER-AGENT | 3 |
-| TOTAL | 770 |
+| TOTAL | 771 |
 
 ## Surge
 

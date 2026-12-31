@@ -8,17 +8,17 @@ Microsoft 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-20 16:17:39
+最后更新时间：2026-12-31 08:27:52
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 2 |
-| DOMAIN-SUFFIX | 713 |
+| DOMAIN-SUFFIX | 715 |
 | DOMAIN-KEYWORD | 49 |
 | DOMAIN-WILDCARD | 2 |
 | PROCESS-NAME | 2 |
 | USER-AGENT | 3 |
-| TOTAL | 771 |
+| TOTAL | 773 |
 
 ## QuantumultX
 

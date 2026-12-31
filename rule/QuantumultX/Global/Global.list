@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-30 08:36:09
+# UPDATED: 2026-12-31 08:27:52
 # HOST: 15
-# HOST-SUFFIX: 29491
+# HOST-SUFFIX: 29497
 # HOST-KEYWORD: 43
 # IP-CIDR: 113
 # IP6-CIDR: 4
 # USER-AGENT: 46
-# TOTAL: 29712
+# TOTAL: 29718
 HOST,api.together.xyz,Global
 HOST,api.waqi.info,Global
 HOST,aqi.aqicn.org,Global
@@ -1041,6 +1041,7 @@ HOST-SUFFIX,adporn.cc,Global
 HOST-SUFFIX,adpornu.xyz,Global
 HOST-SUFFIX,ads.yandex,Global
 HOST-SUFFIX,adsadvisor.io,Global
+HOST-SUFFIX,adsbygoogle.com,Global
 HOST-SUFFIX,adsense.com,Global
 HOST-SUFFIX,adsensecustomsearchads.com,Global
 HOST-SUFFIX,adsenseformobileapps.com,Global
@@ -4196,6 +4197,7 @@ HOST-SUFFIX,blurams.app,Global
 HOST-SUFFIX,blurams.com,Global
 HOST-SUFFIX,blylq.buzz,Global
 HOST-SUFFIX,blz-contentstack.com,Global
+HOST-SUFFIX,blzstatic.com,Global
 HOST-SUFFIX,bm-bank.ru,Global
 HOST-SUFFIX,bmdru.com,Global
 HOST-SUFFIX,bmfinn.com,Global
@@ -18894,6 +18896,7 @@ HOST-SUFFIX,nudekenya.com,Global
 HOST-SUFFIX,nudelive.com,Global
 HOST-SUFFIX,nudematurewomenpics.com,Global
 HOST-SUFFIX,nudemilfporn.com,Global
+HOST-SUFFIX,nudeov.com,Global
 HOST-SUFFIX,nudes7.com,Global
 HOST-SUFFIX,nudespree.com,Global
 HOST-SUFFIX,nudeteen.org,Global
@@ -20969,6 +20972,7 @@ HOST-SUFFIX,prostoporno.net,Global
 HOST-SUFFIX,prostores.com,Global
 HOST-SUFFIX,prostudiobeatscybersale.com,Global
 HOST-SUFFIX,prothots.com,Global
+HOST-SUFFIX,protobuf.dev,Global
 HOST-SUFFIX,proton.me,Global
 HOST-SUFFIX,protondb.com,Global
 HOST-SUFFIX,protonmail.ch,Global
@@ -22342,6 +22346,7 @@ HOST-SUFFIX,screenwisetrends.com,Global
 HOST-SUFFIX,screenwisetrendspanel.com,Global
 HOST-SUFFIX,screw-my-wife.com,Global
 HOST-SUFFIX,scribd.com,Global
+HOST-SUFFIX,scriptcat.org,Global
 HOST-SUFFIX,scripts-for-ucoz.ru,Global
 HOST-SUFFIX,scriptspot.com,Global
 HOST-SUFFIX,scrolller.com,Global
@@ -26762,6 +26767,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Global
 HOST-SUFFIX,vmwservices.com,Global
 HOST-SUFFIX,vmwxw.com,Global
 HOST-SUFFIX,vnanchoi.ca,Global
+HOST-SUFFIX,vneshtbank.ru,Global
 HOST-SUFFIX,vnet.link,Global
 HOST-SUFFIX,vnware.net,Global
 HOST-SUFFIX,voa.gov,Global
