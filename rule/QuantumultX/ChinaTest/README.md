@@ -8,19 +8,19 @@ ChinaTest 规则由同步脚本自动生成，数据来自互联网公开的开�
 
 ## 规则统计
 
-最后更新时间：2026-12-30 08:36:09
+最后更新时间：2027-01-01 08:30:09
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 13 |
-| DOMAIN-SUFFIX | 108291 |
+| DOMAIN-SUFFIX | 108338 |
 | DOMAIN-KEYWORD | 10 |
 | DOMAIN-WILDCARD | 1 |
 | IP-CIDR | 11 |
 | IP-CIDR6 | 4 |
 | GEOIP | 1 |
 | USER-AGENT | 33 |
-| TOTAL | 108364 |
+| TOTAL | 108411 |
 
 ## QuantumultX
 

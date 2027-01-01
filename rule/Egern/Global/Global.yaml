@@ -1,14 +1,14 @@
 # NAME: Global
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-31 08:27:52
+# UPDATED: 2027-01-01 08:30:09
 # DOMAIN: 15
-# DOMAIN-SUFFIX: 29497
+# DOMAIN-SUFFIX: 29498
 # DOMAIN-KEYWORD: 43
 # IP-CIDR: 113
 # IP-CIDR6: 4
 # USER-AGENT: 46
-# TOTAL: 29718
+# TOTAL: 29719
 no_resolve: true
 domain_set:
   - api.together.xyz
@@ -25396,6 +25396,7 @@ domain_suffix_set:
   - tsuradou.noonvob.com
   - tsyum.com
   - tt-rss.org
+  - tt.ru
   - tt1069.com
   - tteshop.com
   - ttl.com.tw

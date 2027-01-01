@@ -1,10 +1,10 @@
 # NAME: Gemini
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-29 08:57:50
-# HOST: 30
-# HOST-SUFFIX: 35
-# TOTAL: 65
+# UPDATED: 2027-01-01 08:30:09
+# HOST: 34
+# HOST-SUFFIX: 37
+# TOTAL: 71
 HOST,aicode.clients.google.com,Gemini
 HOST,aicode.clients6.google.com,Gemini
 HOST,aicode.googleapis.com,Gemini
@@ -17,6 +17,7 @@ HOST,alkalimakersuite-pa.clients.google.com,Gemini
 HOST,alkalimakersuite-pa.clients6.google.com,Gemini
 HOST,alkalimakersuiteapplets.pa.clients.google.com,Gemini
 HOST,alkalimakersuiteapplets.pa.clients6.google.com,Gemini
+HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,Gemini
 HOST,antigravity-pa.googleapis.com,Gemini
 HOST,antigravity.googleapis.com,Gemini
 HOST,antigravity.static.usercontent.goog,Gemini
@@ -29,10 +30,13 @@ HOST,daily-cloudcode-pa.googleapis.com,Gemini
 HOST,geller-pa.googleapis.com,Gemini
 HOST,geminiweb-pa.clients.google.com,Gemini
 HOST,geminiweb-pa.clients6.google.com,Gemini
+HOST,jetski-webchannel.googleapis.com,Gemini
 HOST,labstailwind.pa.googleapis.com,Gemini
+HOST,lh3.googleusercontent.com,Gemini
 HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
 HOST,robinfrontend-pa.googleapis.com,Gemini
+HOST,stitch.googleapis.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
 HOST-SUFFIX,ai.dev,Gemini
@@ -55,6 +59,7 @@ HOST-SUFFIX,gemini.gstatic.com,Gemini
 HOST-SUFFIX,gemma.ai,Gemini
 HOST-SUFFIX,generativeai.google,Gemini
 HOST-SUFFIX,generativelanguage.googleapis.com,Gemini
+HOST-SUFFIX,google.ai,Gemini
 HOST-SUFFIX,jules.google,Gemini
 HOST-SUFFIX,jules.google.com,Gemini
 HOST-SUFFIX,labs.google,Gemini
@@ -69,4 +74,5 @@ HOST-SUFFIX,opal.google.com,Gemini
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,Gemini
 HOST-SUFFIX,producer.ai,Gemini
 HOST-SUFFIX,riffusion.com,Gemini
+HOST-SUFFIX,stitch.google.com,Gemini
 HOST-SUFFIX,stitch.withgoogle.com,Gemini

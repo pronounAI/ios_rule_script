@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-30 08:36:09
-# DOMAIN-SUFFIX: 46336
-# TOTAL: 46336
+# UPDATED: 2027-01-01 08:30:09
+# DOMAIN-SUFFIX: 46338
+# TOTAL: 46338
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -9202,6 +9202,7 @@ DOMAIN-SUFFIX,cdn-staging.delivr.ai
 DOMAIN-SUFFIX,cdn-vitals.com
 DOMAIN-SUFFIX,cdn.9gtb.com
 DOMAIN-SUFFIX,cdn.app.cfigroup.com
+DOMAIN-SUFFIX,cdn.arborai.xyz
 DOMAIN-SUFFIX,cdn.arcstudiopro.com
 DOMAIN-SUFFIX,cdn.brevo.com
 DOMAIN-SUFFIX,cdn.c-i.as
@@ -26582,6 +26583,7 @@ DOMAIN-SUFFIX,nude.hu
 DOMAIN-SUFFIX,nuggad.net
 DOMAIN-SUFFIX,nukktn.dorko.hu
 DOMAIN-SUFFIX,nullitics.com
+DOMAIN-SUFFIX,nullpoantenna.com
 DOMAIN-SUFFIX,nuloox.com
 DOMAIN-SUFFIX,numative.com
 DOMAIN-SUFFIX,numbers.monthlyphotos.com

@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-30 08:36:09
-# HOST-SUFFIX: 46336
-# TOTAL: 46336
+# UPDATED: 2027-01-01 08:30:09
+# HOST-SUFFIX: 46338
+# TOTAL: 46338
 HOST-SUFFIX,0.0.0.0,EasyPrivacy
 HOST-SUFFIX,0.0.0.1,EasyPrivacy
 HOST-SUFFIX,0.myikas.com,EasyPrivacy
@@ -9202,6 +9202,7 @@ HOST-SUFFIX,cdn-staging.delivr.ai,EasyPrivacy
 HOST-SUFFIX,cdn-vitals.com,EasyPrivacy
 HOST-SUFFIX,cdn.9gtb.com,EasyPrivacy
 HOST-SUFFIX,cdn.app.cfigroup.com,EasyPrivacy
+HOST-SUFFIX,cdn.arborai.xyz,EasyPrivacy
 HOST-SUFFIX,cdn.arcstudiopro.com,EasyPrivacy
 HOST-SUFFIX,cdn.brevo.com,EasyPrivacy
 HOST-SUFFIX,cdn.c-i.as,EasyPrivacy
@@ -26582,6 +26583,7 @@ HOST-SUFFIX,nude.hu,EasyPrivacy
 HOST-SUFFIX,nuggad.net,EasyPrivacy
 HOST-SUFFIX,nukktn.dorko.hu,EasyPrivacy
 HOST-SUFFIX,nullitics.com,EasyPrivacy
+HOST-SUFFIX,nullpoantenna.com,EasyPrivacy
 HOST-SUFFIX,nuloox.com,EasyPrivacy
 HOST-SUFFIX,numative.com,EasyPrivacy
 HOST-SUFFIX,numbers.monthlyphotos.com,EasyPrivacy

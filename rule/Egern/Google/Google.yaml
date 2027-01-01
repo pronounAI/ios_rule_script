@@ -1,14 +1,14 @@
 # NAME: Google
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-31 08:27:52
+# UPDATED: 2027-01-01 08:30:09
 # DOMAIN: 3
-# DOMAIN-SUFFIX: 745
+# DOMAIN-SUFFIX: 747
 # DOMAIN-KEYWORD: 8
 # DOMAIN-REGEX: 2
 # IP-CIDR: 2
 # USER-AGENT: 3
-# TOTAL: 763
+# TOTAL: 765
 no_resolve: true
 domain_set:
   - antigravity.static.usercontent.goog
@@ -28,6 +28,7 @@ domain_suffix_set:
   - admeld.com
   - admob-cn.com
   - admob.com
+  - adsbygoogle.com
   - adsense.com
   - adsensecustomsearchads.com
   - adsenseformobileapps.com
@@ -526,6 +527,7 @@ domain_suffix_set:
   - googlefiber.net
   - googlefinland.com
   - googleflights-cn.net
+  - googlegroups.com
   - googlemail.com
   - googlemaps.com
   - googlemashups.com

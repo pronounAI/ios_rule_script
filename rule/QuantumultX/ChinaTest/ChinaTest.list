@@ -1,15 +1,15 @@
 # NAME: ChinaTest
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2026-12-30 08:36:09
+# UPDATED: 2027-01-01 08:30:09
 # HOST: 13
-# HOST-SUFFIX: 108291
+# HOST-SUFFIX: 108338
 # HOST-KEYWORD: 10
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # USER-AGENT: 33
-# TOTAL: 108363
+# TOTAL: 108410
 HOST,analytics.strava.com,ChinaTest
 HOST,api.blipsandchitz.me,ChinaTest
 HOST,client.amplifi.com,ChinaTest
@@ -5876,6 +5876,7 @@ HOST-SUFFIX,5ddd.com,ChinaTest
 HOST-SUFFIX,5dfp.com,ChinaTest
 HOST-SUFFIX,5dfsd2.com,ChinaTest
 HOST-SUFFIX,5dgz.com,ChinaTest
+HOST-SUFFIX,5dinc.com,ChinaTest
 HOST-SUFFIX,5ding.com,ChinaTest
 HOST-SUFFIX,5dmail.net,ChinaTest
 HOST-SUFFIX,5dplay.net,ChinaTest
@@ -9069,6 +9070,7 @@ HOST-SUFFIX,adv-sv-stat.focus.cn,ChinaTest
 HOST-SUFFIX,advance.ai,ChinaTest
 HOST-SUFFIX,advanced-microsemi.com,ChinaTest
 HOST-SUFFIX,advanced-pneumatics.com,ChinaTest
+HOST-SUFFIX,advantagex.co,ChinaTest
 HOST-SUFFIX,advertcn.com,ChinaTest
 HOST-SUFFIX,adveteran.com,ChinaTest
 HOST-SUFFIX,advich.com,ChinaTest
@@ -9213,6 +9215,7 @@ HOST-SUFFIX,agel-tech.com,ChinaTest
 HOST-SUFFIX,agelocer.com,ChinaTest
 HOST-SUFFIX,agenge.com,ChinaTest
 HOST-SUFFIX,agenow.com,ChinaTest
+HOST-SUFFIX,agentos-worker.net,ChinaTest
 HOST-SUFFIX,agentscope.io,ChinaTest
 HOST-SUFFIX,agentyun.com,ChinaTest
 HOST-SUFFIX,agentzh.org,ChinaTest
@@ -11952,6 +11955,7 @@ HOST-SUFFIX,attomotion.com,ChinaTest
 HOST-SUFFIX,attop.com,ChinaTest
 HOST-SUFFIX,attri.mobi,ChinaTest
 HOST-SUFFIX,attribuly.com,ChinaTest
+HOST-SUFFIX,attrifytech.com,ChinaTest
 HOST-SUFFIX,atuoyi.com,ChinaTest
 HOST-SUFFIX,atwbz.com,ChinaTest
 HOST-SUFFIX,atyomi.com,ChinaTest
@@ -14385,6 +14389,7 @@ HOST-SUFFIX,bidianbao.com,ChinaTest
 HOST-SUFFIX,bidianer.com,ChinaTest
 HOST-SUFFIX,bidingxing.com,ChinaTest
 HOST-SUFFIX,bidizhaobiao.com,ChinaTest
+HOST-SUFFIX,bidmatrixdsp.com,ChinaTest
 HOST-SUFFIX,bidns.net,ChinaTest
 HOST-SUFFIX,bidtoolads.com,ChinaTest
 HOST-SUFFIX,biduo.cc,ChinaTest
@@ -14429,6 +14434,7 @@ HOST-SUFFIX,bigdatacq.com,ChinaTest
 HOST-SUFFIX,bigdatasafe.org,ChinaTest
 HOST-SUFFIX,bigdatastudy.net,ChinaTest
 HOST-SUFFIX,bigdatawuhan.com,ChinaTest
+HOST-SUFFIX,bigdataxy.com,ChinaTest
 HOST-SUFFIX,bigddg.com,ChinaTest
 HOST-SUFFIX,bige0.com,ChinaTest
 HOST-SUFFIX,bigecko.com,ChinaTest
@@ -17528,6 +17534,7 @@ HOST-SUFFIX,cat-cn.com,ChinaTest
 HOST-SUFFIX,cat898.com,ChinaTest
 HOST-SUFFIX,catalike.com,ChinaTest
 HOST-SUFFIX,catalyst-loading.com,ChinaTest
+HOST-SUFFIX,catarc.tech,ChinaTest
 HOST-SUFFIX,catcat321.com,ChinaTest
 HOST-SUFFIX,catchingdoll.com,ChinaTest
 HOST-SUFFIX,catchyrime.com,ChinaTest
@@ -19536,6 +19543,7 @@ HOST-SUFFIX,chiefmore.com,ChinaTest
 HOST-SUFFIX,chiefpharma.com,ChinaTest
 HOST-SUFFIX,chieftin.org,ChinaTest
 HOST-SUFFIX,chietom.com,ChinaTest
+HOST-SUFFIX,chiffonmai.cloud,ChinaTest
 HOST-SUFFIX,chihao.com,ChinaTest
 HOST-SUFFIX,chihealbio.com,ChinaTest
 HOST-SUFFIX,chiheba.com,ChinaTest
@@ -23226,6 +23234,7 @@ HOST-SUFFIX,comnergy.com,ChinaTest
 HOST-SUFFIX,comocloud.net,ChinaTest
 HOST-SUFFIX,compal.com,ChinaTest
 HOST-SUFFIX,companydns.com,ChinaTest
+HOST-SUFFIX,compass-fit.jp,ChinaTest
 HOST-SUFFIX,compassedu.hk,ChinaTest
 HOST-SUFFIX,compevt.com,ChinaTest
 HOST-SUFFIX,compgoo.com,ChinaTest
@@ -29194,6 +29203,7 @@ HOST-SUFFIX,dwyunparking.com,ChinaTest
 HOST-SUFFIX,dwywood.com,ChinaTest
 HOST-SUFFIX,dwywooden.com,ChinaTest
 HOST-SUFFIX,dwz.lc,ChinaTest
+HOST-SUFFIX,dwz0.cc,ChinaTest
 HOST-SUFFIX,dwzhs.com,ChinaTest
 HOST-SUFFIX,dwzjd.com,ChinaTest
 HOST-SUFFIX,dx-job.com,ChinaTest
@@ -30798,6 +30808,7 @@ HOST-SUFFIX,eoacc2.com,ChinaTest
 HOST-SUFFIX,eoacme-dev.com,ChinaTest
 HOST-SUFFIX,eoaluminium.com,ChinaTest
 HOST-SUFFIX,eobuwieplonline.com,ChinaTest
+HOST-SUFFIX,eodeliver.com,ChinaTest
 HOST-SUFFIX,eoeandroid.com,ChinaTest
 HOST-SUFFIX,eoemarket.com,ChinaTest
 HOST-SUFFIX,eoemarket.net,ChinaTest
@@ -31572,6 +31583,7 @@ HOST-SUFFIX,ezhousetech.com,ChinaTest
 HOST-SUFFIX,ezhu.com,ChinaTest
 HOST-SUFFIX,ezhun.com,ChinaTest
 HOST-SUFFIX,ezhupei.com,ChinaTest
+HOST-SUFFIX,ezijing.com,ChinaTest
 HOST-SUFFIX,eziot.com,ChinaTest
 HOST-SUFFIX,ezjhw.com,ChinaTest
 HOST-SUFFIX,ezlippi.com,ChinaTest
@@ -40727,6 +40739,7 @@ HOST-SUFFIX,hainanlecheng.com,ChinaTest
 HOST-SUFFIX,hainanruiyuan.com,ChinaTest
 HOST-SUFFIX,hainanwangdai.com,ChinaTest
 HOST-SUFFIX,hainanyouxi.com,ChinaTest
+HOST-SUFFIX,hainanyuanyu.com,ChinaTest
 HOST-SUFFIX,hainanyuyue.com,ChinaTest
 HOST-SUFFIX,hainanzuojia.com,ChinaTest
 HOST-SUFFIX,hainawater.com,ChinaTest
@@ -42197,6 +42210,7 @@ HOST-SUFFIX,healthcareol.net,ChinaTest
 HOST-SUFFIX,healthcareyun.com,ChinaTest
 HOST-SUFFIX,healthcn.com,ChinaTest
 HOST-SUFFIX,healthjd.com,ChinaTest
+HOST-SUFFIX,healthlinkiot.com,ChinaTest
 HOST-SUFFIX,healthr.com,ChinaTest
 HOST-SUFFIX,healthybaike.com,ChinaTest
 HOST-SUFFIX,healthych.com,ChinaTest
@@ -42749,6 +42763,7 @@ HOST-SUFFIX,heytapdownload.com,ChinaTest
 HOST-SUFFIX,heytapimage.com,ChinaTest
 HOST-SUFFIX,heytapmobi.com,ChinaTest
 HOST-SUFFIX,heytapugc.com,ChinaTest
+HOST-SUFFIX,heytapvideomode.com,ChinaTest
 HOST-SUFFIX,heytea-co.com,ChinaTest
 HOST-SUFFIX,heytea.com,ChinaTest
 HOST-SUFFIX,heythings-iot.com,ChinaTest
@@ -45628,6 +45643,7 @@ HOST-SUFFIX,huayulandmarkhotel.com,ChinaTest
 HOST-SUFFIX,huayun.com,ChinaTest
 HOST-SUFFIX,huayunfl.com,ChinaTest
 HOST-SUFFIX,huayuzj.com,ChinaTest
+HOST-SUFFIX,huazan.com,ChinaTest
 HOST-SUFFIX,huazhangautomation.com,ChinaTest
 HOST-SUFFIX,huazhanggroup.com,ChinaTest
 HOST-SUFFIX,huazhen-gs.com,ChinaTest
@@ -48060,6 +48076,7 @@ HOST-SUFFIX,iflying.com,ChinaTest
 HOST-SUFFIX,iflyink.com,ChinaTest
 HOST-SUFFIX,iflyiot.com,ChinaTest
 HOST-SUFFIX,iflynote.com,ChinaTest
+HOST-SUFFIX,iflypix.com,ChinaTest
 HOST-SUFFIX,iflyread.com,ChinaTest
 HOST-SUFFIX,iflyrec.com,ChinaTest
 HOST-SUFFIX,iflyresearch.com,ChinaTest
@@ -54981,6 +54998,7 @@ HOST-SUFFIX,kanshuge.com,ChinaTest
 HOST-SUFFIX,kanshuhai.com,ChinaTest
 HOST-SUFFIX,kanshushi.com,ChinaTest
 HOST-SUFFIX,kansp.com,ChinaTest
+HOST-SUFFIX,kantai8.com,ChinaTest
 HOST-SUFFIX,kantao.net,ChinaTest
 HOST-SUFFIX,kantianqi.net,ChinaTest
 HOST-SUFFIX,kantsuu.com,ChinaTest
@@ -55161,6 +55179,7 @@ HOST-SUFFIX,kdcloud.com,ChinaTest
 HOST-SUFFIX,kdclub.net,ChinaTest
 HOST-SUFFIX,kdcnu.com,ChinaTest
 HOST-SUFFIX,kdf.ink,ChinaTest
+HOST-SUFFIX,kdfpy.com,ChinaTest
 HOST-SUFFIX,kdgalaxy.com,ChinaTest
 HOST-SUFFIX,kdgcsoft.com,ChinaTest
 HOST-SUFFIX,kdhaf.com,ChinaTest
@@ -55604,6 +55623,8 @@ HOST-SUFFIX,kingdee-soft.com,ChinaTest
 HOST-SUFFIX,kingdee.com,ChinaTest
 HOST-SUFFIX,kingdee.com.tw,ChinaTest
 HOST-SUFFIX,kingdee.org,ChinaTest
+HOST-SUFFIX,kingdeect.com,ChinaTest
+HOST-SUFFIX,kingdeepay.com,ChinaTest
 HOST-SUFFIX,kingdeestar.com,ChinaTest
 HOST-SUFFIX,kingdeeyun.com,ChinaTest
 HOST-SUFFIX,kingdelgc.com,ChinaTest
@@ -57881,6 +57902,7 @@ HOST-SUFFIX,leisoon.com,ChinaTest
 HOST-SUFFIX,leisu.com,ChinaTest
 HOST-SUFFIX,leisu123.com,ChinaTest
 HOST-SUFFIX,leisuapi.com,ChinaTest
+HOST-SUFFIX,leisudata.com,ChinaTest
 HOST-SUFFIX,leisurelypanda.com,ChinaTest
 HOST-SUFFIX,leitaibio.com,ChinaTest
 HOST-SUFFIX,leiting.com,ChinaTest
@@ -62903,6 +62925,8 @@ HOST-SUFFIX,micro-bridge.com,ChinaTest
 HOST-SUFFIX,micro-game-client.com,ChinaTest
 HOST-SUFFIX,micro-x.net,ChinaTest
 HOST-SUFFIX,microad-cn.com,ChinaTest
+HOST-SUFFIX,microad.jp,ChinaTest
+HOST-SUFFIX,microad.net,ChinaTest
 HOST-SUFFIX,microaiav.com,ChinaTest
 HOST-SUFFIX,microbeee.com,ChinaTest
 HOST-SUFFIX,microbell.com,ChinaTest
@@ -63196,6 +63220,7 @@ HOST-SUFFIX,mingjinglu.com,ChinaTest
 HOST-SUFFIX,mingjiudu.com,ChinaTest
 HOST-SUFFIX,mingjuyoupin.com,ChinaTest
 HOST-SUFFIX,minglian.com,ChinaTest
+HOST-SUFFIX,mingluji.com,ChinaTest
 HOST-SUFFIX,minglunlaw.com,ChinaTest
 HOST-SUFFIX,minglv.cc,ChinaTest
 HOST-SUFFIX,minglv.com,ChinaTest
@@ -63280,6 +63305,7 @@ HOST-SUFFIX,minip-service.com,ChinaTest
 HOST-SUFFIX,minipacs.com,ChinaTest
 HOST-SUFFIX,miniprogramadmin.com,ChinaTest
 HOST-SUFFIX,minirizhi.com,ChinaTest
+HOST-SUFFIX,miniscloud.com,ChinaTest
 HOST-SUFFIX,minisforum.com,ChinaTest
 HOST-SUFFIX,minishops.co,ChinaTest
 HOST-SUFFIX,miniso.com,ChinaTest
@@ -64133,6 +64159,7 @@ HOST-SUFFIX,moxiu.net,ChinaTest
 HOST-SUFFIX,moxuangenet.com,ChinaTest
 HOST-SUFFIX,moyangmoyang.com,ChinaTest
 HOST-SUFFIX,moyann.com,ChinaTest
+HOST-SUFFIX,moyincloud.com,ChinaTest
 HOST-SUFFIX,moyoyo.com,ChinaTest
 HOST-SUFFIX,moypk.com,ChinaTest
 HOST-SUFFIX,moyubuluo.com,ChinaTest
@@ -65298,6 +65325,7 @@ HOST-SUFFIX,nasgetinfo.com,ChinaTest
 HOST-SUFFIX,nasimobi.com,ChinaTest
 HOST-SUFFIX,nasinet.com,ChinaTest
 HOST-SUFFIX,naslab.club,ChinaTest
+HOST-SUFFIX,nassch.com,ChinaTest
 HOST-SUFFIX,nastcorp.com,ChinaTest
 HOST-SUFFIX,nasuiyile.com,ChinaTest
 HOST-SUFFIX,nasyeo.com,ChinaTest
@@ -66114,6 +66142,7 @@ HOST-SUFFIX,nightcity.pub,ChinaTest
 HOST-SUFFIX,nightmare.press,ChinaTest
 HOST-SUFFIX,nihao.net,ChinaTest
 HOST-SUFFIX,nihaoafrica.org,ChinaTest
+HOST-SUFFIX,nihaocdn.com,ChinaTest
 HOST-SUFFIX,nihaodd.com,ChinaTest
 HOST-SUFFIX,nihaotv.net,ChinaTest
 HOST-SUFFIX,nihaotw.com,ChinaTest
@@ -68917,6 +68946,7 @@ HOST-SUFFIX,packetmania.net,ChinaTest
 HOST-SUFFIX,packsky.com,ChinaTest
 HOST-SUFFIX,packtom.com,ChinaTest
 HOST-SUFFIX,packty.com,ChinaTest
+HOST-SUFFIX,packyapi.com,ChinaTest
 HOST-SUFFIX,pacmantwo.com,ChinaTest
 HOST-SUFFIX,pacs-plus.com,ChinaTest
 HOST-SUFFIX,pactera.com,ChinaTest
@@ -72131,6 +72161,7 @@ HOST-SUFFIX,qingyun-it.com,ChinaTest
 HOST-SUFFIX,qingyun.com,ChinaTest
 HOST-SUFFIX,qingyuntrip.com,ChinaTest
 HOST-SUFFIX,qingyunzu.com,ChinaTest
+HOST-SUFFIX,qingyxr.com,ChinaTest
 HOST-SUFFIX,qingzhanshi.com,ChinaTest
 HOST-SUFFIX,qingzhicheng.com,ChinaTest
 HOST-SUFFIX,qingzhiwenku.com,ChinaTest
@@ -74654,6 +74685,7 @@ HOST-SUFFIX,roadqu.com,ChinaTest
 HOST-SUFFIX,roadsignads.com,ChinaTest
 HOST-SUFFIX,roadtoempress.com,ChinaTest
 HOST-SUFFIX,roadwaygroup.com,ChinaTest
+HOST-SUFFIX,roai.cloud,ChinaTest
 HOST-SUFFIX,roai.shop,ChinaTest
 HOST-SUFFIX,roaing.com,ChinaTest
 HOST-SUFFIX,robam.com,ChinaTest
@@ -74989,6 +75021,7 @@ HOST-SUFFIX,rtfzfl.com,ChinaTest
 HOST-SUFFIX,rthpc.com,ChinaTest
 HOST-SUFFIX,rtmap.com,ChinaTest
 HOST-SUFFIX,rtmobi.cc,ChinaTest
+HOST-SUFFIX,rtnsvc.com,ChinaTest
 HOST-SUFFIX,rtprc.org,ChinaTest
 HOST-SUFFIX,rtrrx.com,ChinaTest
 HOST-SUFFIX,rtsaas.com,ChinaTest
@@ -77645,6 +77678,7 @@ HOST-SUFFIX,shangluo.co,ChinaTest
 HOST-SUFFIX,shanglushan.com,ChinaTest
 HOST-SUFFIX,shanglv51.com,ChinaTest
 HOST-SUFFIX,shangnaxue.net,ChinaTest
+HOST-SUFFIX,shangou.com,ChinaTest
 HOST-SUFFIX,shangpin.com,ChinaTest
 HOST-SUFFIX,shangpinshou.com,ChinaTest
 HOST-SUFFIX,shangpo.com,ChinaTest
@@ -81358,6 +81392,7 @@ HOST-SUFFIX,spsb114.com,ChinaTest
 HOST-SUFFIX,spsicloudport.com,ChinaTest
 HOST-SUFFIX,spsisctgroup.com,ChinaTest
 HOST-SUFFIX,spsisncl.com,ChinaTest
+HOST-SUFFIX,spsspro.com,ChinaTest
 HOST-SUFFIX,spst1.com,ChinaTest
 HOST-SUFFIX,spst2.com,ChinaTest
 HOST-SUFFIX,spsy.org,ChinaTest
@@ -84827,6 +84862,7 @@ HOST-SUFFIX,tebie6.com,ChinaTest
 HOST-SUFFIX,tebiefuza.cloud,ChinaTest
 HOST-SUFFIX,tebiezhuan.com,ChinaTest
 HOST-SUFFIX,teboncapital.com,ChinaTest
+HOST-SUFFIX,tec-do.com,ChinaTest
 HOST-SUFFIX,tec73.com,ChinaTest
 HOST-SUFFIX,tecbbs.com,ChinaTest
 HOST-SUFFIX,tecenet.com,ChinaTest
@@ -85704,6 +85740,7 @@ HOST-SUFFIX,tianhejiayi.com,ChinaTest
 HOST-SUFFIX,tianheoil.com,ChinaTest
 HOST-SUFFIX,tianhepiano.com,ChinaTest
 HOST-SUFFIX,tianheplaza.com,ChinaTest
+HOST-SUFFIX,tianheshiye.com,ChinaTest
 HOST-SUFFIX,tianhetech.com,ChinaTest
 HOST-SUFFIX,tianhongchina.com,ChinaTest
 HOST-SUFFIX,tianhonglaser.com,ChinaTest
@@ -93040,6 +93077,7 @@ HOST-SUFFIX,wkddkyy.com,ChinaTest
 HOST-SUFFIX,wkdimg.com,ChinaTest
 HOST-SUFFIX,wkdty.com,ChinaTest
 HOST-SUFFIX,wkepu.com,ChinaTest
+HOST-SUFFIX,wkfm.net,ChinaTest
 HOST-SUFFIX,wkhub.com,ChinaTest
 HOST-SUFFIX,wkimg.com,ChinaTest
 HOST-SUFFIX,wklken.me,ChinaTest
@@ -95105,6 +95143,7 @@ HOST-SUFFIX,xfadx.com,ChinaTest
 HOST-SUFFIX,xfannix.com,ChinaTest
 HOST-SUFFIX,xfaqwlw.com,ChinaTest
 HOST-SUFFIX,xfb315.com,ChinaTest
+HOST-SUFFIX,xfb365.com,ChinaTest
 HOST-SUFFIX,xfbst.com,ChinaTest
 HOST-SUFFIX,xfcjn.com,ChinaTest
 HOST-SUFFIX,xfcn.com,ChinaTest
@@ -95522,6 +95561,7 @@ HOST-SUFFIX,xianxwzj.com,ChinaTest
 HOST-SUFFIX,xianyang888.com,ChinaTest
 HOST-SUFFIX,xianyongyong.com,ChinaTest
 HOST-SUFFIX,xianyouhe.com,ChinaTest
+HOST-SUFFIX,xianyu.com,ChinaTest
 HOST-SUFFIX,xianyuange.com,ChinaTest
 HOST-SUFFIX,xianyudanji.net,ChinaTest
 HOST-SUFFIX,xianyugame.com,ChinaTest
@@ -95842,6 +95882,7 @@ HOST-SUFFIX,xiaopaitech.com,ChinaTest
 HOST-SUFFIX,xiaopaotec.com,ChinaTest
 HOST-SUFFIX,xiaopeiqing.com,ChinaTest
 HOST-SUFFIX,xiaopeng.com,ChinaTest
+HOST-SUFFIX,xiaopeng.link,ChinaTest
 HOST-SUFFIX,xiaophy.com,ChinaTest
 HOST-SUFFIX,xiaopi.com,ChinaTest
 HOST-SUFFIX,xiaopinchuxing.com,ChinaTest
@@ -98137,6 +98178,7 @@ HOST-SUFFIX,xundns.net,ChinaTest
 HOST-SUFFIX,xundupdf.com,ChinaTest
 HOST-SUFFIX,xunfan.net,ChinaTest
 HOST-SUFFIX,xunfang.com,ChinaTest
+HOST-SUFFIX,xunfeihealthcare.com,ChinaTest
 HOST-SUFFIX,xunfeivr.com,ChinaTest
 HOST-SUFFIX,xunfeixxj.com,ChinaTest
 HOST-SUFFIX,xungejiang.com,ChinaTest
@@ -101400,6 +101442,7 @@ HOST-SUFFIX,yonho.com,ChinaTest
 HOST-SUFFIX,yonjan.com,ChinaTest
 HOST-SUFFIX,yonkersz.com,ChinaTest
 HOST-SUFFIX,yonlive.com,ChinaTest
+HOST-SUFFIX,yonsuite.com,ChinaTest
 HOST-SUFFIX,yonthin.com,ChinaTest
 HOST-SUFFIX,yonyou.com,ChinaTest
 HOST-SUFFIX,yonyouaud.com,ChinaTest
@@ -102675,6 +102718,7 @@ HOST-SUFFIX,yundaltl.com,ChinaTest
 HOST-SUFFIX,yundangnet.com,ChinaTest
 HOST-SUFFIX,yundaomen.com,ChinaTest
 HOST-SUFFIX,yundasys.com,ChinaTest
+HOST-SUFFIX,yundeeiot.com,ChinaTest
 HOST-SUFFIX,yundianseo.com,ChinaTest
 HOST-SUFFIX,yundiantech.com,ChinaTest
 HOST-SUFFIX,yundingdun.com,ChinaTest
@@ -102811,6 +102855,7 @@ HOST-SUFFIX,yunmengdata.com,ChinaTest
 HOST-SUFFIX,yunmianqian.com,ChinaTest
 HOST-SUFFIX,yunmoseo.com,ChinaTest
 HOST-SUFFIX,yunmoxing.com,ChinaTest
+HOST-SUFFIX,yunmu.plus,ChinaTest
 HOST-SUFFIX,yunn-tech.com,ChinaTest
 HOST-SUFFIX,yunna.me,ChinaTest
 HOST-SUFFIX,yunnan.vip,ChinaTest
@@ -103284,6 +103329,7 @@ HOST-SUFFIX,yxt.com,ChinaTest
 HOST-SUFFIX,yxtidc.com,ChinaTest
 HOST-SUFFIX,yxtk.xyz,ChinaTest
 HOST-SUFFIX,yxttzb.com,ChinaTest
+HOST-SUFFIX,yxtv.online,ChinaTest
 HOST-SUFFIX,yxtvg.com,ChinaTest
 HOST-SUFFIX,yxuankeji.com,ChinaTest
 HOST-SUFFIX,yxun.net,ChinaTest
@@ -107048,6 +107094,7 @@ HOST-SUFFIX,zmnedu.com,ChinaTest
 HOST-SUFFIX,zmnh.com,ChinaTest
 HOST-SUFFIX,zmnjtwx.com,ChinaTest
 HOST-SUFFIX,zmnoa.com,ChinaTest
+HOST-SUFFIX,zmoyun.com,ChinaTest
 HOST-SUFFIX,zmpal.com,ChinaTest
 HOST-SUFFIX,zmqdez.ru,ChinaTest
 HOST-SUFFIX,zmqh.com,ChinaTest

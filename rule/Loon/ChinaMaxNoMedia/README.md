@@ -8,12 +8,12 @@ ChinaMaxNoMedia 规则由同步脚本自动生成，数据来自互联网公开�
 
 ## 规则统计
 
-最后更新时间：2026-12-30 08:36:09
+最后更新时间：2027-01-01 08:30:09
 
 | 类型 | 数量(条) |
 | ---- | ---- |
 | DOMAIN | 502 |
-| DOMAIN-SUFFIX | 115275 |
+| DOMAIN-SUFFIX | 115322 |
 | DOMAIN-KEYWORD | 247 |
 | DOMAIN-WILDCARD | 1 |
 | IP-CIDR | 8314 |
@@ -23,7 +23,7 @@ ChinaMaxNoMedia 规则由同步脚本自动生成，数据来自互联网公开�
 | PROCESS-NAME | 14 |
 | USER-AGENT | 67 |
 | URL-REGEX | 1 |
-| TOTAL | 133937 |
+| TOTAL | 133984 |
 
 ## Loon
 
