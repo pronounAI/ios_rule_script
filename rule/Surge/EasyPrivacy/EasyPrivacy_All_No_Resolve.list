@@ -1,9 +1,9 @@
 # NAME: EasyPrivacy
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2027-01-01 08:30:09
-# DOMAIN-SUFFIX: 46338
-# TOTAL: 46338
+# UPDATED: 2027-01-02 08:41:55
+# DOMAIN-SUFFIX: 46339
+# TOTAL: 46339
 DOMAIN-SUFFIX,0.0.0.0
 DOMAIN-SUFFIX,0.0.0.1
 DOMAIN-SUFFIX,0.myikas.com
@@ -27685,6 +27685,7 @@ DOMAIN-SUFFIX,pbbl.co
 DOMAIN-SUFFIX,pbc.programbrokerage.com
 DOMAIN-SUFFIX,pbecrm.aquanet.ru
 DOMAIN-SUFFIX,pbgrd.com
+DOMAIN-SUFFIX,pbjs.mobkoi.com
 DOMAIN-SUFFIX,pbm-email.rightwayhealthcare.com
 DOMAIN-SUFFIX,pbox.photobox.at
 DOMAIN-SUFFIX,pbox.photobox.be

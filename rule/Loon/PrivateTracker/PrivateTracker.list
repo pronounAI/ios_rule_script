@@ -1,17 +1,18 @@
 # NAME: PrivateTracker
 # AUTHOR: pronounAI (fork of blackmatrix7/ios_rule_script)
 # REPO: https://github.com/pronounAI/ios_rule_script
-# UPDATED: 2027-01-01 08:30:09
-# DOMAIN: 52
+# UPDATED: 2027-01-02 08:41:55
+# DOMAIN: 54
 # DOMAIN-SUFFIX: 119
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 2
-# TOTAL: 176
+# TOTAL: 178
 DOMAIN,004430.xyz
 DOMAIN,1.tracker.eu.org
 DOMAIN,1337.abcvg.info
 DOMAIN,bt1.archive.org
 DOMAIN,bt2.archive.org
+DOMAIN,freepbx-saltocasa.ddns.net
 DOMAIN,ht.therarbg.to
 DOMAIN,nyaa.tracker.wf
 DOMAIN,open.ftorrent.com
@@ -32,6 +33,7 @@ DOMAIN,tracker.23794.top
 DOMAIN,tracker.2550505.my
 DOMAIN,tracker.7471.top
 DOMAIN,tracker.aburaya.live
+DOMAIN,tracker.augrains.com
 DOMAIN,tracker.bittor.pw
 DOMAIN,tracker.dler.com
 DOMAIN,tracker.dler.org
